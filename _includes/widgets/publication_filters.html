@@ -1,8 +1,7 @@
-{% assign selected = site.publications | where: "selected", true %}
 <nav class="publication-filters" aria-label="Filter publications" data-default-view="{{ include.default_view }}" hidden>
     <div class="publication-views">
-        <a href="?pubs=selected#publications" data-view="selected">Selected Publications <span>({{ selected.size }})</span></a>
-        <a href="?pubs=all#publications" data-view="all">All Publications <span>({{ site.publications.size }})</span></a>
+        <a href="?pubs=selected#publications" data-view="selected">Selected Publications</a>
+        <a href="?pubs=all#publications" data-view="all">All Publications</a>
     </div>
     <div class="publication-topics" role="group" aria-label="Browse all publications by topic">
         {% for topic in site.data.publication_topics %}

@@ -239,9 +239,3 @@ div.lazy {
         font-size: .875rem;
     }
 }
-
-@media (max-width: 374.98px) {
-    .publication-views span {
-        display: none;
-    }
-}
