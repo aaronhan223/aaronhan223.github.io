@@ -13,7 +13,7 @@ authors:
   - "Suchi Saria"
   - "Joydeep Ghosh"
 pub: "International Conference on Learning Representations (ICLR) 2027"
-tldr: "With test results hidden, MILM first learns how changes in testing frequency predict patient outcomes."
+tldr: "MILM uses changes in the care environment, such as more frequent lab tests, to better predict patient outcomes."
 abstract: "Encodes irregular multimodal clinical series as time-ordered XML triplets and fine-tunes an LLM in two stages, starting from value-redacted data, so the model learns from when and what clinicians choose to measure rather than recorded values alone."
 links:
   Arxiv:

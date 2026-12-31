@@ -17,7 +17,7 @@ authors:
   - "Robert Stevens"
   - "Paul Pu Liang"
 pub: "npj Digital Medicine"
-tldr: "QoQ-Med3 gives underrepresented scans extra weight to improve learning across medical imaging types."
+tldr: "QoQ-Med3 uses domain-aware reinforcement learning to capture patterns in underrepresented modalities and support differential diagnosis of rare diseases."
 abstract: "A robust multimodal clinical foundation model with reasoning that integrates a wide range of clinical modalities and amplifies underrepresented ones such as ultrasound and mammography, yielding transferable performance across modalities, tasks, and institutions."
 links:
   Journal:
