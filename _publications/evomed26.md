@@ -1,18 +1,25 @@
 ---
-title: "EvoMed-Agent: Self-Evolving Reasoners for Multimodal Clinical Sequences via Active Counterfactual Verification"
-date: 2026-06-01
+title: "Counterfactual Self-Evolving Agents for Evidence-Grounded Reasoning"
+date: 2026-09-26
 id: evomed26
-topics: [agents, healthcare]
+selected: true
+cover: /images/paper_images/CF-Evolve-logo.png
+topics: [agents, healthcare, trustworthy]
 authors:
   - "Xing Han"
   - "Yuxin Wang"
-  - "Cara Chen"
-  - "Hsing-Huan Chung"
+  - "Chen Chen"
+  - "Wei Dai"
+  - "Gautham Krishna Gudur"
   - "Shijun Li"
-  - "Gautham Gudur"
-  - "Weichen Dai"
+  - "Hsing-Huan Chung"
+  - "Gregory D. Hager"
+  - "Joydeep Ghosh"
   - "Paul Pu Liang"
   - "Suchi Saria"
-pub: "In submission"
-abstract: "A self-evolving, multi-agent clinical decision-support system in which a Solver, Proposer, and retrieval-based Verifier share one LLM backbone. It becomes process-aware by generating counterfactual what-if stress-tests from its own memory of past patients and improving on the resulting signal, with no external oracle model."
+pub: "In submission to ICML 2027"
+abstract: "A trained agent proposes small changes to the evidence in a case and explains how each change could affect the answer. A second agent uses verified examples from memory to reconsider its decisions in clinical reasoning, fact verification, and business analysis."
+links:
+  arXiv:
+    url: "https://arxiv.org/abs/2609.32870"
 ---

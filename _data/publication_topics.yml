@@ -1,7 +1,7 @@
 # Use these keys in the topics list in each _publications entry.
 multimodal: Multimodal Foundation Models
+healthcare: AI for Healthcare
 agents: Agents & Reasoning
 trustworthy: Trustworthy ML
 foundations: ML Foundations
 sequences: Time Series & Sequences
-healthcare: AI for Healthcare
