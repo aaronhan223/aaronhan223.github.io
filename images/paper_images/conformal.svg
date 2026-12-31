@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Local prediction intervals</title>
+  <desc>The orange interval is narrow where observations cluster together and widens as the local spread increases.</desc>
+  <defs>
+    <linearGradient id="band" x2="0" y2="1">
+      <stop stop-color="#8be2d4"/><stop offset=".55" stop-color="#b9f0e8"/><stop offset="1" stop-color="#dcf8f5"/>
+    </linearGradient>
+    <circle id="observation" r="4.6" fill="#234466"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .interval { animation: measure 6s linear infinite; }
+      svg:not(:target) .span { animation: band 6s linear infinite; }
+      svg:not(:target) .cap { animation: end 6s linear infinite; }
+    }
+    @keyframes measure {
+      0%, 9%, 100% { transform: translate(48px, 165px); }
+      16%, 97% { transform: translate(69px, 151px); }
+      22%, 95% { transform: translate(90px, 126px); }
+      28%, 93% { transform: translate(111px, 112px); }
+      34%, 91% { transform: translate(142px, 118px); }
+      40%, 89% { transform: translate(173px, 128px); }
+      46%, 87% { transform: translate(204px, 134px); }
+      52%, 85% { transform: translate(241px, 122px); }
+      58%, 83% { transform: translate(278px, 98px); }
+      65%, 81% { transform: translate(315px, 86px); }
+    }
+    @keyframes band {
+      0%, 9%, 100% { transform: scaleY(0.1875); }
+      16%, 97% { transform: scaleY(0.21875); }
+      22%, 95% { transform: scaleY(0.25); }
+      28%, 93% { transform: scaleY(0.28125); }
+      34%, 91% { transform: scaleY(0.390625); }
+      40%, 89% { transform: scaleY(0.484375); }
+      46%, 87% { transform: scaleY(0.59375); }
+      52%, 85% { transform: scaleY(0.734375); }
+      58%, 83% { transform: scaleY(0.859375); }
+      65%, 81% { transform: scaleY(1); }
+    }
+    @keyframes end {
+      0%, 9%, 100% { transform: translateY(12px); }
+      16%, 97% { transform: translateY(14px); }
+      22%, 95% { transform: translateY(16px); }
+      28%, 93% { transform: translateY(18px); }
+      34%, 91% { transform: translateY(25px); }
+      40%, 89% { transform: translateY(31px); }
+      46%, 87% { transform: translateY(38px); }
+      52%, 85% { transform: translateY(47px); }
+      58%, 83% { transform: translateY(55px); }
+      65%, 81% { transform: translateY(64px); }
+    }
+  </style>
+  <rect width="360" height="240" fill="white"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M24 18V213H348m-12-11 12 11-12 11M12 31l12-13 12 13" stroke="#102744" stroke-width="5.5"/>
+    <path d="M42 153H48C69 151 90 96 111 94S173 103 204 96 278 31 315 22L332 18V151L315 150C278 141 241 179 204 172S142 132 111 130 69 179 48 177H42Z" fill="url(#band)"/>
+    <path d="M42 153H48C69 151 90 96 111 94S173 103 204 96 278 31 315 22L332 18M42 177H48C69 179 90 128 111 130S173 165 204 172 278 141 315 150L332 151" stroke="#0b988e" stroke-width="5"/>
+    <g>
+      <use xlink:href="#observation" x="48" y="165"/><use xlink:href="#observation" x="59" y="157"/>
+      <use xlink:href="#observation" x="67" y="162"/><use xlink:href="#observation" x="69" y="148"/>
+      <use xlink:href="#observation" x="81" y="139"/><use xlink:href="#observation" x="86" y="122"/>
+      <use xlink:href="#observation" x="94" y="130"/><use xlink:href="#observation" x="104" y="110"/>
+      <use xlink:href="#observation" x="115" y="122"/><use xlink:href="#observation" x="127" y="107"/>
+      <use xlink:href="#observation" x="136" y="126"/><use xlink:href="#observation" x="146" y="112"/>
+      <use xlink:href="#observation" x="153" y="134"/><use xlink:href="#observation" x="165" y="145"/>
+      <use xlink:href="#observation" x="168" y="118"/><use xlink:href="#observation" x="182" y="129"/>
+      <use xlink:href="#observation" x="191" y="154"/><use xlink:href="#observation" x="202" y="111"/>
+      <use xlink:href="#observation" x="209" y="137"/><use xlink:href="#observation" x="221" y="159"/>
+      <use xlink:href="#observation" x="225" y="105"/><use xlink:href="#observation" x="236" y="127"/>
+      <use xlink:href="#observation" x="241" y="84"/><use xlink:href="#observation" x="252" y="151"/>
+      <use xlink:href="#observation" x="258" y="94"/><use xlink:href="#observation" x="267" y="119"/>
+      <use xlink:href="#observation" x="274" y="63"/><use xlink:href="#observation" x="283" y="138"/>
+      <use xlink:href="#observation" x="286" y="82"/><use xlink:href="#observation" x="294" y="50"/>
+      <use xlink:href="#observation" x="299" y="113"/><use xlink:href="#observation" x="310" y="72"/>
+      <use xlink:href="#observation" x="316" y="132"/><use xlink:href="#observation" x="324" y="44"/>
+      <use xlink:href="#observation" x="326" y="95"/>
+    </g>
+    <g class="interval" transform="translate(315 86)">
+      <g stroke="white" stroke-width="11">
+        <path class="span" d="M0-64V64"/>
+        <path class="cap" transform="translate(0 64)" d="M-11 0h22"/>
+        <g transform="scale(1 -1)"><path class="cap" transform="translate(0 64)" d="M-11 0h22"/></g>
+      </g>
+      <g stroke="#ff801b" stroke-width="7">
+        <path class="span" d="M0-64V64"/>
+        <path class="cap" transform="translate(0 64)" d="M-11 0h22"/>
+        <g transform="scale(1 -1)"><path class="cap" transform="translate(0 64)" d="M-11 0h22"/></g>
+      </g>
+    </g>
+    <path d="M52 24h16m-8 0v31m-8 0h16" stroke="#ff801b" stroke-width="6"/>
+    <text x="80" y="49" font-family="Arial, sans-serif" font-weight="bold" font-size="25" fill="#102744">Interval</text>
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Sorting tasks by how their inputs work together</title>
+  <desc>Tasks go into separate folders when two sources share information, one carries the relevant signal, or both are needed to solve the task.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .task { animation: sort 6s ease-in-out infinite; }
+    }
+    @keyframes sort {
+      0%,9%,100% {transform:translate(var(--dx),-47px) rotate(var(--tilt))}
+      32% {transform:translate(0,-44px) rotate(0deg)}
+      46% {transform:translate(0,7px)}
+      51%,79% {transform:translate(0,0)}
+      88% {transform:translate(0,-46px)}
+    }
+  </style>
+  <defs>
+    <linearGradient id="sheet" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#d4e7f4"/>
+    </linearGradient>
+    <linearGradient id="shine" x2=".15" y2="1">
+      <stop stop-color="#fff" stop-opacity=".42"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="folder">
+      <ellipse cy="211" rx="51" ry="7" fill="#dfeaf4" stroke="none"/>
+      <path d="M-47 181V101Q-47 94-40 94H-14L-3 105H39Q47 105 47 112V181Z" fill="currentColor"/>
+      <rect x="-40" y="75" width="80" height="104" rx="9" fill="#ebf4fe" transform="rotate(-8 0 129)" stroke-width="4"/>
+      <path d="M-25 95H20M-25 109H0" stroke="#99b3cf" stroke-width="4" transform="rotate(-8 0 129)"/>
+    </g>
+    <path id="face" d="M-52 151Q-53 143-44 143H44Q53 143 52 151L46 199Q45 206 37 206H-37Q-45 206-46 199Z"/>
+    <g id="file">
+      <use href="#face" fill="currentColor"/>
+      <use href="#face" fill="url(#shine)"/>
+    </g>
+    <g id="card">
+      <rect x="-41" y="-38" width="82" height="106" rx="10" fill="url(#sheet)"/>
+      <path d="M-27 14H27M-27 27H6" stroke="#92abc3" stroke-width="4.5"/>
+    </g>
+    <g id="signal" stroke-width="4" fill="none">
+      <path d="M-12-8H-8L-4-19 3 0 7-8H12"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g stroke="#102744" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#folder" x="61" color="#20b9ac"/>
+    <use href="#folder" x="180" color="#ff9b38"/>
+    <use href="#folder" x="299" color="#79aff6"/>
+    <g transform="translate(61 102)">
+      <g class="task" style="--dx:34px;--tilt:-12deg">
+        <use href="#card"/>
+        <use href="#signal" x="-17" stroke="#099c8d"/>
+        <use href="#signal" x="17" stroke="#ee8023"/>
+      </g>
+    </g>
+    <g transform="translate(299 102)">
+      <g class="task" style="--dx:-34px;--tilt:12deg">
+        <use href="#card"/>
+        <path d="M-28-23H0V-14C15-22 15 5 0-3V6H-28Z" fill="#48ccba" stroke-width="3.6"/>
+        <path d="M0-23H28V6H0V-3C15 5 15-22 0-14Z" fill="#ffac55" stroke-width="3.6"/>
+      </g>
+    </g>
+    <g transform="translate(180 102)">
+      <g class="task" style="--dx:0px;--tilt:0deg">
+        <use href="#card"/>
+        <path d="M-27-8H-9" stroke="#91a7bd" stroke-width="4"/>
+        <use href="#signal" x="17" stroke="#ee8023"/>
+      </g>
+    </g>
+    <use href="#file" x="61" color="#30c9b7"/>
+    <use href="#file" x="180" color="#ffac49"/>
+    <use href="#file" x="299" color="#83bcff"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="bold" fill="#102744" font-size="22" text-anchor="middle">
+    <text x="61" y="182">Shared</text><text x="180" y="182">Unique</text><text x="299" y="182">Joint</text>
+  </g>
+</svg>

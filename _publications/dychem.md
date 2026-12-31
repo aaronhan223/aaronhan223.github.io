@@ -2,8 +2,9 @@
 title: "Dynamic Combination of Heterogeneous Models for Hierarchical Time Series"
 date: 2022-11-01
 id: dychem
-cover: /images/paper_images/dychem.png  # arXiv:2112.11669, Fig. 1
-cover_alt: "A gating network combines LSTM, DLM and ARIMA forecasts to produce a prediction and interval."
+cover: /images/paper_images/dychem.svg
+cover_alt: "Sliders adjust the weight of each forecasting model, changing the combined forecast and its prediction band."
+cover_animated: true
 topics: [sequences]
 authors:
   - "Xing Han"

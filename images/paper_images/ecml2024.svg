@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Spotting a new class in a changing graph</title>
+  <desc>As the relative sizes of two known groups change, a third group of linked nodes is identified as a new class.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .fewer { animation: shrink 6s ease-in-out infinite; }
+      svg:not(:target) .more { animation: grow 6s ease-in-out infinite; }
+      svg:not(:target) .target { animation: find 6s ease-in-out infinite; transform-origin: 271px 104px; }
+      svg:not(:target) .new { animation: label 6s ease-in-out infinite; }
+    }
+    @keyframes shrink {
+      0%, 9%, 97%, 100% { opacity: 1; }
+      18%, 88% { opacity: 0; }
+    }
+    @keyframes grow {
+      0%, 15%, 97%, 100% { opacity: 0; }
+      26%, 88% { opacity: 1; }
+    }
+    @keyframes find {
+      0%, 34%, 87%, 100% { transform: scale(1.12); opacity: 0; }
+      45%, 78% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes label {
+      0%, 44%, 88%, 100% { opacity: 0; }
+      52%, 80% { opacity: 1; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="teal" x2="0" y2="1">
+      <stop stop-color="#77e4cd"/><stop offset="1" stop-color="#0cab9c"/>
+    </linearGradient>
+    <linearGradient id="blue" x2="0" y2="1">
+      <stop stop-color="#a6d6ff"/><stop offset="1" stop-color="#659ee7"/>
+    </linearGradient>
+    <linearGradient id="orange" x2="0" y2="1">
+      <stop stop-color="#ffbd5b"/><stop offset="1" stop-color="#ff781b"/>
+    </linearGradient>
+    <circle id="dot" r="15" fill="url(#teal)"/>
+    <rect id="square" x="-14" y="-14" width="28" height="28" rx="5" fill="url(#blue)"/>
+    <path id="diamond" d="M0-19 19 0 0 19-19 0Z" fill="url(#orange)"/>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="5.2" fill="none">
+    <g stroke="#758fa6">
+      <path d="M37 47 97 29 149 68 37 47 58 127 120 167 107 111 149 68M58 127 107 111M97 29 107 111"/>
+      <path class="fewer" opacity="0" d="M149 68 170 27 97 29M37 47 23 98 58 127"/>
+      <path class="more" d="M58 127 30 171 120 167 168 148 107 111M168 148 149 68"/>
+      <path d="M149 68 247 76M107 111 262 137" stroke-dasharray="7 10"/>
+      <path d="M247 76 307 95 262 137Z"/>
+    </g>
+    <g stroke="#102744" stroke-width="4.8">
+      <use xlink:href="#dot" x="37" y="47"/>
+      <use xlink:href="#dot" x="97" y="29"/>
+      <use xlink:href="#dot" x="149" y="68"/>
+      <g class="fewer" opacity="0">
+        <use xlink:href="#dot" x="170" y="27"/>
+        <use xlink:href="#dot" x="23" y="98"/>
+      </g>
+      <use xlink:href="#square" x="58" y="127"/>
+      <use xlink:href="#square" x="107" y="111"/>
+      <use xlink:href="#square" x="120" y="167"/>
+      <g class="more">
+        <use xlink:href="#square" x="30" y="171"/>
+        <use xlink:href="#square" x="168" y="148"/>
+      </g>
+      <g fill="#e2edf5" stroke="#7791a7">
+        <circle cx="247" cy="76" r="13"/><circle cx="307" cy="95" r="13"/><circle cx="262" cy="137" r="13"/>
+      </g>
+      <g class="new">
+        <use xlink:href="#diamond" x="247" y="76"/>
+        <use xlink:href="#diamond" x="307" y="95"/>
+        <use xlink:href="#diamond" x="262" y="137"/>
+      </g>
+    </g>
+    <path class="target" d="M210 64V50Q210 37 223 37H238M313 37H328Q341 37 341 50V64M341 146V160Q341 173 328 173H313M238 173H223Q210 173 210 160V146" stroke="#ff902c" stroke-width="7"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">
+    <text x="96" y="221" fill="#102744">Known classes</text>
+    <text class="new" x="276" y="221" fill="#ac4800">New class</text>
+  </g>
+</svg>

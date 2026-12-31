@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Mixing expert forecasts</title>
+  <desc>Each slider controls a different forecasting model. Changing their weights changes the combined forecast and its prediction band.</desc>
+  <defs>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#f5faff"/><stop offset=".8" stop-color="#e0eaf6"/><stop offset="1" stop-color="#c5d5e7"/>
+    </linearGradient>
+    <linearGradient id="range">
+      <stop stop-color="#70d2c3"/><stop offset="1" stop-color="#c3f1e9"/>
+    </linearGradient>
+    <g id="slider">
+      <path d="M0 65V154" stroke-width="9"/>
+      <path d="M0 66V153" stroke="#6e869f" stroke-width="3"/>
+    </g>
+    <g id="weight">
+      <rect x="-16" y="-8" width="32" height="24" rx="6" stroke="none" fill="#92a9c3"/>
+      <rect x="-16" y="-12" width="32" height="24" rx="6" stroke-width="4.5"/>
+      <path d="M-8-5H7" stroke="#fff" opacity=".66" stroke-width="3.5"/>
+    </g>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @supports (d: path("M0 0L1 1")) {
+        svg:not(:target) .up { animation: up 6s ease-in-out infinite; }
+        svg:not(:target) .down { animation: down 6s ease-in-out infinite; }
+        svg:not(:target) .wave { animation: wave 6s ease-in-out infinite; }
+        svg:not(:target) .band { animation: band 6s ease-in-out infinite; }
+        svg:not(:target) .line { animation: line 6s ease-in-out infinite; }
+      }
+    }
+    @keyframes up {
+      0%, 16%, 95%, 100% { transform: translateY(70px); }
+      32%, 48% { transform: translateY(141px); }
+      64%, 80% { transform: translateY(140px); }
+    }
+    @keyframes down {
+      0%, 16%, 95%, 100% { transform: translateY(140px); }
+      32%, 48% { transform: translateY(71px); }
+      64%, 80% { transform: translateY(143px); }
+    }
+    @keyframes wave {
+      0%, 16%, 95%, 100% { transform: translateY(146px); }
+      32%, 48% { transform: translateY(144px); }
+      64%, 80% { transform: translateY(73px); }
+    }
+    @keyframes band {
+      0%, 16%, 95%, 100% { d: path("M216 85 234 64 252 72 270 47 288 52 306 32 324 38 342 22 342 74 324 84 306 72 288 86 270 75 252 94 234 80 216 95Z"); }
+      32%, 48% { d: path("M216 85 234 89 252 88 270 92 288 85 306 99 324 91 342 100 342 152 324 137 306 139 288 119 270 120 252 110 234 105 216 95Z"); }
+      64%, 80% { d: path("M216 85 234 57 252 92 270 53 288 83 306 58 324 83 342 56 342 108 324 129 306 98 288 117 270 81 252 114 234 73 216 95Z"); }
+    }
+    @keyframes line {
+      0%, 16%, 95%, 100% { d: path("M216 90 234 72 252 83 270 61 288 69 306 52 324 61 342 48"); }
+      32%, 48% { d: path("M216 90 234 97 252 99 270 106 288 102 306 119 324 114 342 126"); }
+      64%, 80% { d: path("M216 90 234 65 252 103 270 67 288 100 306 78 324 106 342 82"); }
+    }
+  </style>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="81" cy="179" rx="75" ry="8" fill="#e1eaf3"/>
+  <g stroke="#102744" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="10" y="13" width="143" height="165" rx="13" fill="url(#panel)"/>
+    <path d="M20 42V30Q20 22 28 22H135" stroke="white" stroke-width="4"/>
+    <path d="m22 47 11-13 7 4 11-12" stroke="#0c9f93"/>
+    <path d="m67 28 9 11 8-5 12 13" stroke="#f5841b"/>
+    <path d="m111 41 8-12 8 17 12-14" stroke="#4274ca"/>
+    <g transform="translate(36 0)">
+      <use xlink:href="#slider"/>
+      <use xlink:href="#weight" class="up" fill="#27c5b2" transform="translate(0 69)"/>
+    </g>
+    <g transform="translate(81 0)">
+      <use xlink:href="#slider"/>
+      <use xlink:href="#weight" class="down" fill="#ff962c" transform="translate(0 140)"/>
+    </g>
+    <g transform="translate(126 0)">
+      <use xlink:href="#slider"/>
+      <use xlink:href="#weight" class="wave" fill="#79acfd" transform="translate(0 146)"/>
+    </g>
+    <path d="M166 97h24m-11-11 11 11-11 11" stroke-width="6"/>
+    <path d="M207 54H342M207 94H342M207 134H342" stroke="#e1e9f3" stroke-width="3.5"/>
+    <path class="band" d="M216 85 234 64 252 72 270 47 288 52 306 32 324 38 342 22 342 74 324 84 306 72 288 86 270 75 252 94 234 80 216 95Z" fill="url(#range)" stroke="none"/>
+    <path class="line" d="M216 90 234 72 252 83 270 61 288 69 306 52 324 61 342 48" stroke="#0b8e86" stroke-width="7.5"/>
+    <circle cx="216" cy="90" r="6.5" fill="#25bcae" stroke-width="4"/>
+    <path d="M202 21V174H348"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#102744">
+    <text x="81" y="220">Models</text><text x="277" y="220">Forecast</text>
+  </g>
+</svg>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Two levels of expert routing</title>
+  <desc>A first gate weights two groups of experts. Each group’s gate adjusts how much to rely on each of its two experts.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .selector { animation: steer 6s ease-in-out infinite; }
+      svg:not(:target) .secondary { animation: choose 6s ease-in-out infinite; }
+      svg:not(:target) .group { animation: branch 6s ease-in-out var(--delay) infinite; }
+      svg:not(:target) .wire { animation: route 6s ease-in-out var(--delay) infinite; }
+      svg:not(:target) .expert { animation: respond 6s ease-in-out var(--delay) infinite; }
+    }
+    @keyframes steer {
+      0%, 44%, 100% { transform: rotate(50deg); }
+      50%, 94% { transform: rotate(-50deg); }
+    }
+    @keyframes choose {
+      0%, 18%, 48%, 68%, 98%, 100% { transform: rotate(38deg); }
+      24%, 42%, 74%, 92% { transform: rotate(-38deg); }
+    }
+    @keyframes branch {
+      0%, 44%, 100% { opacity: 1; }
+      50%, 94% { opacity: .1; }
+    }
+    @keyframes route {
+      0%, 19%, 100% { opacity: 1; }
+      25%, 94% { opacity: .1; }
+    }
+    @keyframes respond {
+      0%, 22%, 100% { transform: translateY(0); }
+      6%, 16% { transform: translateY(-7px); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="white" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#ccdae7"/>
+    </linearGradient>
+    <g id="gate">
+      <circle r="27" fill="url(#white)"/>
+      <circle r="18" fill="#244663" stroke-width="3.5"/>
+    </g>
+    <path id="pointer" d="M0-4V12" stroke-width="7.5" stroke="white"/>
+    <path id="left" d="M180 40C155 78 112 47 87 100"/>
+    <path id="right" d="M180 40C205 78 248 47 273 100"/>
+    <path id="a" d="M87 100C64 129 42 113 42 163"/>
+    <path id="b" d="M87 100C110 129 132 113 132 163"/>
+    <path id="c" d="M273 100C250 129 228 113 228 163"/>
+    <path id="d" d="M273 100C296 129 318 113 318 163"/>
+    <g id="robot" stroke-width="4.5">
+      <rect x="-35" y="-12" width="70" height="27" rx="10" fill="currentColor"/>
+      <rect x="-29" y="-22" width="58" height="48" rx="15" fill="url(#white)"/>
+      <rect x="-22" y="-13" width="44" height="29" rx="10" fill="#102744" stroke="none"/>
+      <path d="M-9-2V5M9-2V5" stroke="currentColor" stroke-width="6"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g fill="#e0eaf2">
+    <ellipse cx="42" cy="225" rx="32" ry="5"/><ellipse cx="132" cy="225" rx="32" ry="5"/>
+    <ellipse cx="228" cy="225" rx="32" ry="5"/><ellipse cx="318" cy="225" rx="32" ry="5"/>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="5" stroke="#102744">
+    <g fill="none" stroke-width="8">
+      <g stroke="#c6d7e4">
+        <use xlink:href="#left"/><use xlink:href="#right"/>
+        <use xlink:href="#a"/><use xlink:href="#b"/><use xlink:href="#c"/><use xlink:href="#d"/>
+      </g>
+      <g stroke="#13b1a2">
+        <use xlink:href="#left" class="group" style="--delay:0s"/>
+        <use xlink:href="#a" class="wire" style="--delay:0s"/>
+        <use xlink:href="#b" class="wire" style="--delay:-4.5s" opacity=".1"/>
+      </g>
+      <g stroke="#ff8d21">
+        <use xlink:href="#right" class="group" style="--delay:-3s" opacity=".1"/>
+        <use xlink:href="#c" class="wire" style="--delay:-3s" opacity=".1"/>
+        <use xlink:href="#d" class="wire" style="--delay:-1.5s" opacity=".1"/>
+      </g>
+    </g>
+    <g transform="translate(180 40) scale(1.14)">
+      <use xlink:href="#gate"/>
+      <use xlink:href="#pointer" class="selector" transform="rotate(50)"/>
+    </g>
+    <g transform="translate(87 100)">
+      <use xlink:href="#gate"/>
+      <use xlink:href="#pointer" class="secondary" transform="rotate(38)"/>
+    </g>
+    <g transform="translate(273 100)">
+      <use xlink:href="#gate"/>
+      <use xlink:href="#pointer" class="secondary" transform="rotate(38)"/>
+    </g>
+    <g transform="translate(42 196)" color="#54e4ca">
+      <g class="expert" style="--delay:0s">
+        <path d="M0-22V-34"/><circle cy="-35" r="6" fill="currentColor"/>
+        <use xlink:href="#robot"/>
+      </g>
+    </g>
+    <g transform="translate(132 196)" color="#54e4ca">
+      <g class="expert" style="--delay:-4.5s">
+        <path d="M-14-20-9-34H9L14-20" fill="currentColor"/>
+        <use xlink:href="#robot"/>
+      </g>
+    </g>
+    <g transform="translate(228 196)" color="#ffaf4c">
+      <g class="expert" style="--delay:-3s">
+        <path d="M-14-20-9-34H9L14-20" fill="currentColor"/>
+        <use xlink:href="#robot"/>
+      </g>
+    </g>
+    <g transform="translate(318 196)" color="#ffaf4c">
+      <g class="expert" style="--delay:-1.5s">
+        <path d="M0-22V-34"/><circle cy="-35" r="6" fill="currentColor"/>
+        <use xlink:href="#robot"/>
+      </g>
+    </g>
+  </g>
+</svg>

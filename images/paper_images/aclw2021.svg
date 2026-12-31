@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 360 240">
+  <title>One model learns common and rare writing styles</title>
+  <desc>A robot learns from a large stack of examples in one style and a single example in another.</desc>
+  <defs>
+    <linearGradient id="shell" x2=".1" y2="1">
+      <stop stop-color="#fff"/><stop offset=".58" stop-color="#e5eff8"/><stop offset="1" stop-color="#adbed2"/>
+    </linearGradient>
+    <linearGradient id="aqua" x2=".4" y2="1">
+      <stop stop-color="#8deada"/><stop offset="1" stop-color="#23b5a7"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".55" y2="1">
+      <stop stop-color="#ffe2a4"/><stop offset="1" stop-color="#ff922e"/>
+    </linearGradient>
+    <path id="page" d="M0 0V-51Q0-61 11-61H75Q86-61 86-51V0Q86 10 75 10H11Q0 10 0 0Z"/>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="180" cy="184" rx="150" ry="9" fill="#e4ecf4"/>
+  <g stroke="#102744" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M153 161Q117 198 79 152M207 161Q243 198 281 152" fill="none" stroke-width="21"/>
+    <path d="M153 161Q117 198 79 152M207 161Q243 198 281 152" fill="none" stroke="#b1c7da" stroke-width="11"/>
+    <path d="M133 184V170Q133 132 180 133Q227 132 227 170V184Z" fill="url(#shell)"/>
+    <path d="M155 158 180 164 205 158V175L180 181 155 175Z" fill="#567fa4" stroke-width="3.5"/>
+    <path d="M180 164V179" stroke-width="3.5"/>
+    <g transform="translate(180 98) rotate(5)">
+      <rect x="-71" y="-14" width="142" height="36" rx="11" fill="url(#aqua)"/>
+      <rect x="-57" y="-39" width="114" height="88" rx="29" fill="url(#shell)"/>
+      <rect x="-46" y="-21" width="92" height="54" rx="20" fill="#102744" stroke="none"/>
+      <path d="M-16-3V9M22-3V9" stroke="#6debd8" stroke-width="11"/>
+      <path d="M-3 16Q3 23 10 16" stroke="#6debd8" stroke-width="3.5" fill="none"/>
+      <path d="M-41-59V-32Q0-48 41-32V-59" fill="#345579"/>
+      <path d="M-71-63 0-83 71-63 0-42Z" fill="#213c61"/>
+      <path d="M0-63 57-52V-25" fill="none" stroke="#ffb340"/>
+      <path d="M52-26Q57-35 62-26L66-12H48Z" fill="#ffb340" stroke-width="3.5"/>
+    </g>
+    <g transform="translate(12 134)">
+      <g fill="#c7f2ea" stroke-width="4.5">
+        <use href="#page" y="-52"/><use href="#page" y="-39"/>
+        <use href="#page" y="-26"/><use href="#page" y="-13"/>
+      </g>
+      <use href="#page" fill="url(#aqua)"/>
+      <rect x="40" y="3" width="36" height="23" rx="11" fill="url(#shell)"/>
+    </g>
+    <g transform="translate(262 134)">
+      <use href="#page" fill="url(#gold)"/>
+      <rect x="10" y="3" width="36" height="23" rx="11" fill="url(#shell)"/>
+    </g>
+  </g>
+  <g text-anchor="middle" fill="#102744" font-family="Arial, sans-serif" font-weight="bold">
+    <text x="54" y="119" font-size="42">Aa</text>
+    <text x="304" y="119" font-family="Georgia, serif" font-style="italic" font-size="46">Aa</text>
+    <g font-size="23"><text x="61" y="218">Common</text><text x="302" y="218">Rare</text></g>
+  </g>
+</svg>

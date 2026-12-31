@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Signaling intent through motion</title>
+  <desc>The robot tips its teal cup toward the left bin. Its human partner follows with the orange cup.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .grip { animation: signal 6s ease-in-out infinite; }
+      svg:not(:target) .hand { animation: follow 6s ease-in-out infinite; }
+      svg:not(:target) .hint { animation: point 6s ease-out infinite; }
+      svg:not(:target) .ball { animation: drop 6s linear infinite backwards; }
+    }
+    @keyframes signal {
+      0%,6%,49%,100% { transform:rotate(-68deg) }
+      21%,37% { transform:rotate(-124deg) }
+    }
+    @keyframes follow {
+      0%,35%,91%,100% { transform:translate(0,0) rotate(0deg) }
+      43% { transform:translate(6px,-6px) rotate(4deg) }
+      61%,75% { transform:translate(48px,-44px) rotate(96deg) }
+    }
+    @keyframes point {
+      0%,31%,51%,100% { opacity:0 }
+      38%,45% { opacity:1 }
+    }
+    @keyframes drop {
+      0% { opacity:0; transform:translate(0,0) }
+      1% { opacity:1 }
+      5% { transform:translate(var(--mid),14px) }
+      10% { transform:translate(var(--end),77px); opacity:1 }
+      11%,100% { transform:translate(var(--end),83px); opacity:0 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="metal" x2=".2" y2="1">
+      <stop stop-color="#fff"/><stop offset=".65" stop-color="#e9f1f9"/><stop offset="1" stop-color="#b1c4d9"/>
+    </linearGradient>
+    <linearGradient id="teal">
+      <stop stop-color="#12978f"/><stop offset=".65" stop-color="#43cbbb"/><stop offset="1" stop-color="#85ecda"/>
+    </linearGradient>
+    <linearGradient id="orange">
+      <stop stop-color="#e77927"/><stop offset=".75" stop-color="#ffa130"/><stop offset="1" stop-color="#ffca63"/>
+    </linearGradient>
+    <g id="cup">
+      <path d="M-23-29H23L17 26C16 34-16 34-17 26Z"/>
+      <ellipse cy="-29" rx="23" ry="6.5" fill="#fff8e7"/>
+      <path d="M14-14 12 4" fill="none" stroke="white" opacity=".55" stroke-width="3.5"/>
+    </g>
+    <g id="bin">
+      <path d="M0 0 10-24H74L84 0V32H0Z" fill="#d7e3ee"/>
+      <path d="M12-21V0H72V-21" stroke="#94aec5" stroke-width="3" fill="#eef6fb"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="186" cy="224" rx="99" ry="7" fill="#e1ebf4"/>
+  <ellipse cx="314" cy="182" rx="40" ry="6" fill="#e1ebf4"/>
+  <g stroke="#102744" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#bin" x="96" y="190"/>
+    <use href="#bin" x="190" y="190"/>
+    <g fill="url(#metal)">
+      <path d="M282 158H345V174C345 185 282 185 282 174Z"/>
+      <ellipse cx="313.5" cy="158" rx="31.5" ry="8"/>
+      <path d="M294 156Q293 119 316 104L332 111V156Q315 163 294 156Z"/>
+      <path d="M311 124 285 49 315 35 345 111Z"/>
+      <circle cx="329" cy="118" r="20"/>
+      <circle cx="329" cy="118" r="10" stroke-width="3.5" fill="#91a9c3"/>
+      <path d="M223 68 291 26 308 54 243 95Z"/>
+      <circle cx="300" cy="40" r="21"/>
+      <circle cx="300" cy="40" r="10" stroke-width="3.5" fill="#91a9c3"/>
+      <circle cx="236" cy="81" r="17"/>
+    </g>
+    <g transform="translate(236 81)">
+      <g class="grip" transform="rotate(-124)">
+        <use href="#cup" y="-54" fill="url(#teal)"/>
+        <path d="M-6-2-24-20-24-44Q-24-48-20-48H-15V-25L0-13 15-25V-48H20Q24-48 24-44V-20L6-2Z" fill="#51677f" stroke-width="4"/>
+        <rect x="-13" y="-13" width="26" height="20" rx="7" fill="url(#metal)"/>
+      </g>
+    </g>
+    <g transform="translate(42 94)">
+      <g class="hand">
+        <path d="M-16-14H-6C9-13 14-37 39-25L44 20Q30 26 11 19Q6 17-16 18Z" fill="#ffdab6"/>
+        <use href="#cup" transform="translate(49 -6) rotate(13) scale(1 1.10)" fill="url(#orange)"/>
+        <path d="M-16-14H-7C8-13 10-21 25-20H47C57-20 58-9 50-8Q61-7 58 1Q57 4 52 4Q58 13 47 15Q52 23 38 23H29C15 23 12 17-4 18H-16" fill="#ffdab6"/>
+        <path d="M27-8H50M26 4H52M24 15H47" fill="none" stroke-width="4"/>
+        <path d="M-151-29-9-22Q-15-5-10 23L-151 31" fill="#51bcb4"/>
+        <path d="M-19-22Q-24 1-20 23" stroke-width="4" stroke="#258781" fill="none"/>
+      </g>
+    </g>
+    <g class="hint" fill="none" stroke="#f08422" stroke-width="5.5">
+      <path d="M89 131Q91 145 111 150T134 172" stroke-dasharray="6 10"/>
+      <path d="M121 165 135 173 137 158"/>
+    </g>
+    <g stroke-width="3.4">
+      <g transform="translate(172 136)" fill="url(#teal)">
+        <circle class="ball" r="6.5" transform="translate(-25 47)" style="--mid:-14px;--end:-30px;animation-delay:1.26s"/>
+        <circle class="ball" r="6.5" transform="translate(-16 29)" style="--mid:-11px;--end:-24px;animation-delay:1.53s"/>
+        <circle class="ball" r="6.5" transform="translate(-5 11)" style="--mid:-9px;--end:-20px;animation-delay:1.8s"/>
+      </g>
+      <g transform="translate(120 123)" fill="url(#orange)">
+        <circle class="ball" r="6.5" opacity="0" style="--mid:13px;--end:27px;animation-delay:3.66s"/>
+        <circle class="ball" r="6.5" opacity="0" style="--mid:10px;--end:22px;animation-delay:3.93s"/>
+        <circle class="ball" r="6.5" opacity="0" style="--mid:8px;--end:18px;animation-delay:4.2s"/>
+      </g>
+    </g>
+    <path d="M96 190H180V222H96ZM190 190H274V222H190Z" fill="url(#metal)"/>
+  </g>
+</svg>

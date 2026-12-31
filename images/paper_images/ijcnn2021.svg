@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>A small change in the training set flips a decision</title>
+  <desc>Removing two teal training examples shifts the boundary across the star, changing its predicted class from teal to orange.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .boundary { animation: shift 6s ease-in-out infinite; }
+      svg:not(:target) .removed { animation: remove 6s ease-in-out infinite; }
+      svg:not(:target) .former { animation: guide 6s ease-in-out infinite; }
+      svg:not(:target) .mark { animation: strike 6s ease-in-out infinite; }
+      svg:not(:target) .query { transform-origin: 179px 119px; animation: flip 6s ease-in-out infinite; }
+    }
+    @keyframes shift {
+      0%, 40%, 94%, 100% { transform: translateX(100px); }
+      60%, 82% { transform: translateX(0); }
+    }
+    @keyframes remove {
+      0%, 29%, 91%, 100% { opacity: 1; }
+      38%, 84% { opacity: 0; }
+    }
+    @keyframes strike {
+      0%, 18%, 89%, 100% { opacity: 0; }
+      25%, 83% { opacity: 1; }
+    }
+    @keyframes guide {
+      0%, 37%, 94%, 100% { opacity: 0; }
+      44%, 82% { opacity: 1; }
+    }
+    @keyframes flip {
+      0%, 49%, 89%, 100% { fill: #23c2ae; }
+      51%, 87% { fill: #ff9729; }
+      0%, 48%, 62%, 85%, 94%, 100% { transform: scale(1); }
+      54%, 90% { transform: scale(1.2); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="teal" x2="0" y2="1">
+      <stop stop-color="#63ddc7"/><stop offset="1" stop-color="#0ca398"/>
+    </linearGradient>
+    <linearGradient id="orange" x2="0" y2="1">
+      <stop stop-color="#ffc35a"/><stop offset="1" stop-color="#ff8025"/>
+    </linearGradient>
+    <clipPath id="plot"><rect x="14" y="17" width="332" height="204" rx="22"/></clipPath>
+    <circle id="example" r="12.5" fill="url(#teal)" stroke-width="4"/>
+    <rect id="other" x="-12" y="-12" width="24" height="24" rx="5" fill="url(#orange)" stroke-width="4"/>
+    <g id="knockout">
+      <circle r="16" fill="white" stroke="#66bdb9" stroke-width="3.5" stroke-dasharray="4 6"/>
+    </g>
+    <g id="cross">
+      <path d="M-10-10 10 10M-10 10 10-10" stroke="white" stroke-width="12"/>
+      <path d="M-10-10 10 10M-10 10 10-10" stroke="#e44734" stroke-width="6.5"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke="#102744">
+    <g clip-path="url(#plot)">
+      <rect width="360" height="240" fill="#ffefdb" stroke="none"/>
+      <path class="boundary" d="M-110 0H168L88 240H-110" fill="#d8f5f1" stroke-width="6"/>
+      <path class="former" d="M268 0 188 240" fill="none" stroke="#7690a5" stroke-width="4" stroke-dasharray="9 11"/>
+    </g>
+    <rect x="14" y="17" width="332" height="204" rx="22" fill="none" stroke-width="5"/>
+    <use xlink:href="#example" x="56" y="53"/>
+    <use xlink:href="#example" x="112" y="67"/>
+    <use xlink:href="#example" x="45" y="112"/>
+    <use xlink:href="#example" x="90" y="136"/>
+    <use xlink:href="#example" x="57" y="182"/>
+    <use xlink:href="#other" x="300" y="60"/>
+    <use xlink:href="#other" x="263" y="103"/>
+    <use xlink:href="#other" x="313" y="128"/>
+    <use xlink:href="#other" x="248" y="177"/>
+    <use xlink:href="#other" x="294" y="188"/>
+    <use xlink:href="#knockout" x="213" y="54"/>
+    <use xlink:href="#knockout" x="159" y="182"/>
+    <g class="removed" opacity="0">
+      <use xlink:href="#example" x="213" y="54"/>
+      <use xlink:href="#example" x="159" y="182"/>
+    </g>
+    <g class="mark">
+      <use xlink:href="#cross" x="213" y="54"/>
+      <use xlink:href="#cross" x="159" y="182"/>
+    </g>
+    <path class="query" d="M179 89 189 108 211 111 195 127 199 149 179 138 159 149 163 127 147 111 169 108Z" stroke-width="5" fill="#ff9729"/>
+  </g>
+</svg>

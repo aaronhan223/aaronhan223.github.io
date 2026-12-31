@@ -1,18 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 360 198">
-  <title>Text style variations</title>
-  <desc>A single message branches into casual, formal and urgent versions.</desc>
-  <g fill="none" stroke="#516a83" stroke-width="3" stroke-linejoin="round">
-    <path d="M110 99H176 M137 99V46Q137 33 150 33H176 M137 99V152Q137 165 150 165H176"/>
-    <path d="m166 26 10 7-10 7m0 52 10 7-10 7m0 52 10 7-10 7"/>
-  </g>
-  <rect x="5" y="64" width="104" height="70" rx="10" fill="#f3f6fa" stroke="#94a9c1" stroke-width="2"/>
-  <rect x="186" y="8" width="170" height="50" rx="9" fill="#def5ec" stroke="#61b89c" stroke-width="2"/>
-  <rect x="186" y="74" width="170" height="50" rx="9" fill="#e5edff" stroke="#80a6e1" stroke-width="2"/>
-  <rect x="186" y="140" width="170" height="50" rx="9" fill="#fff0e1" stroke="#efa568" stroke-width="2"/>
-  <g font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21">
-    <text x="57" y="106" fill="#293e53" font-size="24">Try it.</text>
-    <text x="271" y="40" fill="#0d6a57">Give it a go!</text>
-    <text x="271" y="106" fill="#2956a2">Please try it.</text>
-    <text x="271" y="172" fill="#a34c18">Try it now!</text>
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>One message, different writing styles</title>
+  <desc>A pen rewrites a thank-you note in different voices while keeping its meaning.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .friendly { animation: informal 6s ease-out -1s infinite; }
+      svg:not(:target) .polite { animation: formal 6s ease-out -1s infinite; }
+      svg:not(:target) .pen { animation: write 3s ease-in-out -1s infinite; }
+      svg:not(:target) .sparkle { animation: spark 3s ease-in-out -1s infinite; }
+    }
+    @keyframes informal {
+      0%,6%,55%,100% { opacity:0; transform:translateY(-8px) }
+      10%,52% { opacity:1; transform:translateY(0) }
+    }
+    @keyframes formal {
+      5%,56% { opacity:0; transform:translateY(-8px) }
+      0%,2%,60%,100% { opacity:1; transform:translateY(0) }
+    }
+    @keyframes write {
+      0%,45%,100% { transform:translate(0,-5px) rotate(0deg) }
+      12% { transform:translate(-24px,6px) rotate(-7deg) }
+      18% { transform:translate(-9px,3px) rotate(3deg) }
+      24% { transform:translate(-5px,8px) rotate(-3deg) }
+      30% { transform:translate(16px,0) rotate(5deg) }
+    }
+    @keyframes spark { 0%,12%,53%,100% {opacity:0} 27%,36% {opacity:1} }
+  </style>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#fcfeff"/><stop offset="1" stop-color="#d7e6f5"/>
+    </linearGradient>
+    <linearGradient id="ink" x2=".5" y2="1">
+      <stop stop-color="#62e4d0"/><stop offset="1" stop-color="#19a499"/>
+    </linearGradient>
+    <path id="star" d="M0-15Q2-2 14 0Q2 2 0 15Q-2 2-14 0Q-2-2 0-15"/>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="202" cy="218" rx="140" ry="9" fill="#e1ebf4"/>
+  <g fill="#102744" font-family="Arial, sans-serif" font-weight="bold" font-size="31">
+    <g stroke="#102744" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="15" y="28" width="205" height="73" rx="15" fill="url(#paper)"/>
+      <path d="M50 123V163Q50 174 61 174H94M81 160 95 174 81 188" fill="none" stroke="#557c9d" stroke-width="7"/>
+      <rect x="117" y="141" width="228" height="73" rx="15" fill="#cefaee"/>
+      <g transform="translate(224 115)">
+        <g class="pen">
+          <g transform="rotate(42)">
+            <rect x="-16" y="-114" width="32" height="85" rx="12" fill="url(#ink)"/>
+            <path d="M-7-96V-58" stroke="#baffef" stroke-width="4.5"/>
+            <path d="M0 0-16-23-11-38H11L16-23Z" fill="#ffbe55"/>
+            <path d="M0-17V-1" stroke-width="4"/>
+            <circle cy="-17" r="4" stroke="none"/>
+            <rect x="-19" y="-44" width="38" height="12" rx="5" fill="#ff9e31" stroke-width="4.5"/>
+          </g>
+        </g>
+      </g>
+      <g class="sparkle" fill="#ffaa32" stroke="#ff9823" stroke-width="3">
+        <use href="#star" x="317" y="90"/><use href="#star" transform="translate(289 116) scale(.62)"/>
+      </g>
+    </g>
+    <g text-anchor="middle">
+      <text x="118" y="75">Thank you.</text>
+      <text class="friendly" x="231" y="187" font-style="italic" font-size="29">Thanks a ton!</text>
+      <text class="polite" x="231" y="187" font-family="Georgia, serif" font-size="28" opacity="0">Much obliged.</text>
+    </g>
   </g>
 </svg>

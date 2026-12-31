@@ -2,8 +2,9 @@
 title: "On Expert Estimation in Hierarchical Mixture of Experts: Beyond Softmax Gating Functions"
 date: 2024-10-01
 id: hmoe24
-cover: /images/paper_images/hmoe24.png  # arXiv:2410.02935, Fig. 1b
-cover_alt: "Two levels of gates route time series, text and images to specialized experts."
+cover: /images/paper_images/hmoe24.svg
+cover_alt: "The first gate assigns weights to groups of experts. Each group’s gate then weights the experts within it."
+cover_animated: true
 topics: [foundations]
 authors:
   - "Huy Nguyen*"

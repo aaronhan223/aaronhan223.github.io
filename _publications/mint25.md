@@ -2,8 +2,9 @@
 title: "MINT: Multimodal Instruction Tuning with Multimodal Interaction Grouping"
 date: 2025-06-01
 id: mint25
-cover: /images/paper_images/mint25.png  # arXiv:2506.02308, Fig. 2
-cover_alt: "MINT groups tasks by redundancy, uniqueness and synergy between modalities."
+cover: /images/paper_images/mint25.svg
+cover_alt: "MINT groups tasks by whether the inputs share information, one input carries the key signal, or the task needs both inputs together."
+cover_animated: true
 topics: [multimodal]
 authors:
   - "Xiaojun Shan*"

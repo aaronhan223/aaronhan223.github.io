@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Measuring the time between interactions</title>
+  <desc>Messages move between people in a social graph. A linear timeline preserves both the short gap and the longer gap between events.</desc>
+  <defs>
+    <linearGradient id="teal" x2=".6" y2="1">
+      <stop stop-color="#60dbca"/><stop offset="1" stop-color="#26b5a9"/>
+    </linearGradient>
+    <linearGradient id="apricot" x2=".65" y2="1">
+      <stop stop-color="#ffc266"/><stop offset="1" stop-color="#ff902c"/>
+    </linearGradient>
+    <g id="first">
+      <path d="M8 75C8 42 20 31 35 31C53 31 63 51 61 75Z" fill="#39516a"/>
+      <path d="M35 58C12 58 5 75 5 88Q5 92 9 92H61Q65 92 65 88C65 75 58 58 35 58Z" fill="url(#teal)"/>
+      <path d="M16 86Q17 75 24 73" fill="none" stroke="#b1f7e6" stroke-width="4"/>
+      <path d="M35 10Q60 10 56 37C54 51 46 62 35 62S15 51 14 37Q12 10 35 10Z" fill="#ffcfa2"/>
+      <path d="M11 37C8 18 19 6 35 6S60 18 59 34Q45 32 37 21Q26 34 11 37Z" fill="#39516a"/>
+      <g stroke="none" fill="#102744"><circle cx="27" cy="41" r="2.7"/><circle cx="43" cy="41" r="2.7"/></g>
+      <path d="M31 50Q35 54 39 50" fill="none" stroke-width="3"/>
+    </g>
+    <g id="second">
+      <path d="M35 58C12 58 5 75 5 88Q5 92 9 92H61Q65 92 65 88C65 75 58 58 35 58Z" fill="url(#apricot)"/>
+      <path d="M16 86Q17 75 24 73" fill="none" stroke="#ffde97" stroke-width="4"/>
+      <path d="M35 10Q60 10 56 37C54 51 46 62 35 62S15 51 14 37Q12 10 35 10Z" fill="#ca8965"/>
+      <path d="M14 37Q5 32 11 24Q7 15 18 13Q20 3 31 7Q40 0 47 10Q58 9 58 19Q68 26 56 37L50 28Q41 30 37 24Q30 31 23 27Z" fill="#31465b"/>
+      <g stroke="none" fill="#102744"><circle cx="27" cy="41" r="2.7"/><circle cx="43" cy="41" r="2.7"/></g>
+      <path d="M31 50Q35 54 39 50" fill="none" stroke-width="3"/>
+    </g>
+    <linearGradient id="blue" x2=".4" y2="1">
+      <stop stop-color="#a1cbff"/><stop offset="1" stop-color="#5996e5"/>
+    </linearGradient>
+    <g id="third">
+      <path d="M35 58C12 58 5 75 5 88Q5 92 9 92H61Q65 92 65 88C65 75 58 58 35 58Z" fill="url(#blue)"/>
+      <path d="M16 86Q17 75 24 73" fill="none" stroke="#d3e6ff" stroke-width="4"/>
+      <path d="M35 10Q60 10 56 37C54 51 46 62 35 62S15 51 14 37Q12 10 35 10Z" fill="#f2b58e"/>
+      <path d="M13 37C7 13 18 7 36 7S64 16 56 37L48 24Q36 30 20 25Z" fill="#4b5363"/>
+      <g stroke="none" fill="#102744"><circle cx="27" cy="41" r="2.7"/><circle cx="43" cy="41" r="2.7"/></g>
+      <path d="M31 50Q35 54 39 50" fill="none" stroke-width="3"/>
+    </g>
+    <g id="message" stroke-width="4">
+      <rect x="-20" y="-14" width="40" height="28" rx="5" fill="url(#apricot)"/>
+      <path d="M-18-11 0 2 18-11" fill="#ffe7b5"/>
+    </g>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .mail { animation: pass 6s linear infinite; }
+      svg:not(:target) .time { animation: clock 6s linear infinite; }
+      svg:not(:target) .second { display: none; }
+    }
+    @keyframes pass {
+      0%, 8%, 87%, 100% { transform: translate(39px, 71px); }
+      15% { transform: translate(64px, 35px) rotate(-20deg); }
+      22% { transform: translate(89px, 23px); }
+      29% { transform: translate(114px, 35px) rotate(20deg); }
+      36% { transform: translate(139px, 71px); }
+      47.5% { transform: translate(180px, 35px) rotate(-14deg); }
+      59% { transform: translate(221px, 23px); }
+      70.5% { transform: translate(262px, 35px) rotate(14deg); }
+      82%, 86% { transform: translate(303px, 71px); }
+      8%, 82% { opacity: 1; }
+      0%, 86%, 100% { opacity: 0; }
+    }
+    @keyframes clock {
+      0%, 8%, 100% { transform: translateX(39px); }
+      82%, 91% { transform: translateX(303px); }
+      0%, 91%, 100% { opacity: 0; }
+      8%, 82% { opacity: 1; }
+    }
+  </style>
+  <rect width="360" height="240" fill="white"/>
+  <g stroke="#102744" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M39 71Q89-25 139 71 221-25 303 71" fill="none" stroke="#829ab5" stroke-dasharray="6 11"/>
+    <use class="mail" xlink:href="#message" transform="translate(89 23)"/>
+    <use class="second" xlink:href="#message" transform="translate(221 23)"/>
+    <g fill="#e4ebf1" stroke="none">
+      <ellipse cx="39" cy="126" rx="34" ry="5"/><ellipse cx="139" cy="126" rx="34" ry="5"/><ellipse cx="303" cy="126" rx="34" ry="5"/>
+    </g>
+    <use xlink:href="#first" x="4" y="32"/>
+    <use xlink:href="#second" x="104" y="32"/>
+    <use xlink:href="#third" x="268" y="32"/>
+    <path d="M10 149H347m-11-10 11 10-11 10" fill="none"/>
+    <circle cx="39" cy="149" r="8" fill="url(#teal)" stroke-width="4"/>
+    <circle cx="139" cy="149" r="8" fill="url(#apricot)" stroke-width="4"/>
+    <circle cx="303" cy="149" r="8" fill="url(#blue)" stroke-width="4"/>
+    <circle class="time" opacity="0" cy="149" r="14" fill="none" stroke="#ff902c" transform="translate(303 0)"/>
+    <path d="M39 172V182H134V172M144 172V182H303V172" fill="none" stroke="#547390" stroke-width="4.5"/>
+    <g font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#102744" stroke="none">
+      <text x="87" y="216">Short gap</text><text x="226" y="216">Long gap</text>
+    </g>
+  </g>
+</svg>

@@ -3,7 +3,9 @@ title: "ADMIT: Admissible Diffusion for Multimodal Interventional Trajectories"
 date: 2026-09-28
 id: admit26
 selected: false
-cover: /images/paper_images/ADMIT-logo.png
+cover: /images/paper_images/admit26.svg
+cover_alt: "Two simulated responses to different treatments start from the same patient history and stay within the dashed physiological limits."
+cover_animated: true
 topics: [multimodal, healthcare, sequences]
 authors:
   - "Xing Han*"

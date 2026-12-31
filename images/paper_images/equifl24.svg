@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="480" viewBox="0 0 360 240">
+  <title>Fairness across local and shared models</title>
+  <desc>A shared cloud model marked with an equals sign balances two local computers on the arms of a scale.</desc>
+  <defs>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#9bb4ca"/>
+    </linearGradient>
+    <linearGradient id="cloud" x2="0" y2="1">
+      <stop stop-color="#f3fbff"/><stop offset="1" stop-color="#c4e7fb"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#7194ad"/><stop offset="1" stop-color="#345376"/>
+    </linearGradient>
+    <g id="pan" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-61 171 0 72 61 171" fill="none" stroke-width="4.5" stroke="#5b748e"/>
+      <circle cy="72" r="9" fill="url(#metal)"/>
+      <rect x="-43" y="100" width="86" height="67" rx="9" fill="url(#metal)"/>
+      <rect x="-35" y="108" width="70" height="50" rx="3" stroke-width="3" fill="white"/>
+      <path d="M-22 157C-22 127 22 127 22 157Z" fill="currentColor" stroke-width="4"/>
+      <circle cy="126" r="11.5" fill="currentColor" stroke-width="4"/>
+      <path d="M-52 164H52V167Q52 178 41 178H-41Q-52 178-52 167Z" fill="url(#metal)" stroke-width="4.5"/>
+      <path d="M-11 165H11" stroke-width="6"/>
+      <path d="M-62 174H62Q55 196 29 196H-29Q-55 196-62 174Z" fill="currentColor"/>
+      <path d="M-48 181Q-40 188-27 188" fill="none" stroke="white" stroke-width="4" opacity=".62"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="180" cy="222" rx="111" ry="9" fill="#e0eaf2"/>
+  <g stroke="#102744" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M171 76H189L193 205H167Z" fill="url(#metal)"/>
+    <path d="M152 206Q165 196 167 179H193Q195 196 208 206Z" fill="url(#beam)"/>
+    <rect x="128" y="205" width="104" height="17" rx="8.5" fill="url(#metal)"/>
+    <rect x="70" y="57" width="220" height="15" rx="7.5" fill="url(#beam)"/>
+    <use xlink:href="#pan" x="70" color="#2bc4b2"/>
+    <use xlink:href="#pan" x="290" color="#ff9a33"/>
+    <path d="M139 90A25 25 0 0 1 134 40A36 36 0 0 1 202 34A23 23 0 0 1 235 55A18 18 0 0 1 226 90Z" fill="url(#cloud)"/>
+    <path d="M146 41Q153 22 173 23" fill="none" stroke="white" stroke-width="6"/>
+    <path d="M161 50H199M161 68H199" fill="none" stroke-width="9"/>
+  </g>
+</svg>

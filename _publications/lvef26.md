@@ -4,7 +4,8 @@ date: 2026-09-28
 id: lvef26
 selected: false
 cover: /images/paper_images/lvef26.svg
-cover_alt: "Schematic echo frames show the left ventricle shrinking from diastole to systole."
+cover_alt: "An ultrasound shows the left ventricle contracting. The dial shows the fraction of blood it pumps out in one beat."
+cover_animated: true
 topics: [healthcare]
 authors:
   - "Lin Lv"

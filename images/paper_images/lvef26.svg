@@ -1,38 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="432" viewBox="0 0 380 216">
-  <title>Left ventricular ejection over a heartbeat</title>
-  <desc>Two schematic ultrasound views show the left ventricle filling and contracting.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Estimating left ventricular ejection fraction</title>
+  <desc>An echo shows the left ventricle contracting inside its full outline. The dial represents the fraction of blood pumped out in a heartbeat.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .chamber { animation: pump 1.5s ease-in-out infinite; }
+      svg:not(:target) .heart { animation: pulse 1.5s ease-in-out infinite; }
+      svg:not(:target) .arc { animation: measure 6s ease-in-out infinite; }
+    }
+    @keyframes pump {
+      0%,13%,78%,100% { transform:scale(1) }
+      36%,41% { transform:scale(.69,.81) }
+      61% { transform:scale(.93,.96) }
+    }
+    @keyframes pulse {
+      0%,13%,51%,100% { transform:scale(1) }
+      24% { transform:scale(1.1) }
+      34% { transform:scale(.98) }
+      41% { transform:scale(1.04) }
+    }
+    @keyframes measure {
+      0%,3%,100% { stroke-dashoffset:179 }
+      12%,94% { stroke-dashoffset:0 }
+    }
+  </style>
   <defs>
-    <radialGradient id="sector" cx=".5" cy=".05" r=".9">
-      <stop stop-color="#c4cfd8"/><stop offset=".4" stop-color="#536379"/><stop offset="1" stop-color="#26374d"/>
+    <linearGradient id="shell" x2="0" y2="1">
+      <stop stop-color="#f3f8fc"/><stop offset="1" stop-color="#a7bfd5"/>
+    </linearGradient>
+    <radialGradient id="sector" cx=".48" cy=".06" r=".9">
+      <stop stop-color="#ecf5fc"/><stop offset=".52" stop-color="#8ca8c4"/><stop offset="1" stop-color="#476481"/>
     </radialGradient>
+    <linearGradient id="volume" x2="0" y2="1">
+      <stop stop-color="#6ce8d6"/><stop offset="1" stop-color="#10aa9c"/>
+    </linearGradient>
+    <linearGradient id="orange" x2=".4" y2="1">
+      <stop stop-color="#ffbc54"/><stop offset="1" stop-color="#ff7722"/>
+    </linearGradient>
     <clipPath id="fan">
-      <path d="M74 12Q82 5 90 12L160 125Q82 184 4 125Z"/>
+      <path d="M103 41Q114 35 125 41L201 152Q114 203 27 152Z"/>
     </clipPath>
-    <g id="echo">
-      <rect x="0" y="0" width="164" height="162" rx="10" fill="#122033"/>
-      <g clip-path="url(#fan)">
-        <rect width="164" height="162" fill="url(#sector)"/>
-        <g fill="#13243b" stroke="#a2b2c0" stroke-width="5">
-          <path d="M36 109Q35 78 62 47Q72 39 72 54Q65 75 65 99L56 96Z"/>
-          <path d="M32 114Q13 142 41 161L59 155Q70 131 61 111L52 117Z"/>
-          <path d="M82 117Q66 146 87 165L129 165Q147 147 122 111L108 119Z"/>
-        </g>
-        <path d="M39 102L52 117 68 99M77 101L107 124 124 103" fill="none" stroke="#d5dce3" stroke-width="3.5"/>
-        <path d="M11 110Q37 136 52 136M140 128Q144 84 108 48M36 72Q53 33 79 23" fill="none" stroke="#ccd4dd" stroke-opacity=".4" stroke-width="5"/>
-      </g>
-      <path d="M9 19h10m-10 16h6M9 51h10M9 67h6" stroke="#adbfce" stroke-width="2"/>
-    </g>
   </defs>
-  <g transform="translate(1 5)">
-    <use href="#echo"/>
-    <path d="M76 105C69 69 78 29 89 29C107 27 135 76 126 107Q103 100 76 105Z" stroke="#6ce9dd" stroke-width="4" fill="#155460"/>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="114" cy="213" rx="100" ry="9" fill="#e2ebf2"/>
+  <g stroke="#102744" stroke-linejoin="round" stroke-linecap="round" stroke-width="5.5">
+    <rect x="12" y="17" width="204" height="194" rx="16" fill="url(#shell)"/>
+    <rect x="23" y="28" width="182" height="157" rx="7" fill="#132e4b" stroke-width="4"/>
+    <path d="M35 42h14m-14 16h7M35 74h14m-14 16h7" stroke="#dcebf7" stroke-width="3"/>
+    <g clip-path="url(#fan)">
+      <rect x="23" y="34" width="182" height="150" fill="url(#sector)" stroke="none"/>
+      <g fill="#1a3856" stroke="#c3d5e4" stroke-width="4.5">
+        <path d="M53 135Q52 104 91 75Q104 66 102 83Q93 106 95 128L80 132Z"/>
+        <path d="M48 146Q38 165 55 181H90Q104 162 94 141L81 146Z"/>
+        <path d="M113 144Q96 173 122 188H159Q181 174 160 144L143 150Z"/>
+      </g>
+      <path d="M57 133L79 145 95 129M112 130L142 151 162 132M146 75Q180 108 171 142" fill="none" stroke="#ecf6fd" stroke-width="4"/>
+      <g transform="translate(135 131)">
+        <path d="M-27 0C-33-30-28-74-15-74C3-77 37-33 25 0Q0-7-27 0Z" fill="#325473" stroke="#f4fbff" stroke-width="3.5" stroke-dasharray="5 7"/>
+        <path class="chamber" transform="scale(.69 .81)" d="M-27 0C-33-30-28-74-15-74C3-77 37-33 25 0Q0-7-27 0Z" fill="url(#volume)" stroke="#8efff2" stroke-width="4"/>
+      </g>
+    </g>
+    <path d="M98 198h33" stroke-width="6"/>
+    <circle cx="191" cy="198" r="4" fill="#137e78" stroke="none"/>
+    <g transform="translate(61 181)">
+      <g class="heart">
+        <path d="M0 36-32 4C-56-22-22-50 0-25C22-50 56-22 32 4Z" fill="url(#orange)"/>
+        <path d="M-29-4H-16L-10-14 0 10 9-4H28" fill="none" stroke="white" stroke-width="5"/>
+      </g>
+    </g>
+    <g transform="translate(289 103)">
+      <circle r="59" fill="#f8fbfe"/>
+      <circle r="46" stroke="#dae5ef" stroke-width="16" fill="none"/>
+      <circle class="arc" r="46" transform="rotate(-90)" stroke="#10ad9f" stroke-width="16" stroke-dasharray="179 292" stroke-linecap="butt" fill="none"/>
+      <path d="M-12 16 12-16" stroke-width="7"/>
+      <circle cx="-13" cy="-12" r="6" fill="#ffaf3e"/>
+      <circle cx="13" cy="12" r="6" fill="#ffaf3e"/>
+    </g>
   </g>
-  <g transform="translate(215 5)">
-    <use href="#echo"/>
-    <path d="M86 104C80 79 84 47 93 46C103 45 119 83 116 104Z" stroke="#6ce9dd" stroke-width="4" fill="#155460"/>
-  </g>
-  <path d="M174 86h31m-12-12 12 12-12 12" stroke="#425e7d" stroke-width="5" stroke-linejoin="round" fill="none"/>
-  <g font-family="Arial, sans-serif" font-size="22" fill="#233e5a" text-anchor="middle" font-weight="bold">
-    <text x="83" y="198">Diastole</text><text x="297" y="198">Systole</text>
-  </g>
+  <text x="289" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="bold" fill="#102744">LVEF</text>
 </svg>

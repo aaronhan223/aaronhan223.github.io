@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="480" viewBox="0 0 360 240">
+  <title>Tracing a prediction back to a training example</title>
+  <desc>A teal arrow traces a model’s cat prediction to the cat image that influenced it.</desc>
+  <defs>
+    <linearGradient id="fur" x2="0" y2="1">
+      <stop stop-color="#ffc16c"/><stop offset="1" stop-color="#ff8f2b"/>
+    </linearGradient>
+    <linearGradient id="chip" x2="0" y2="1">
+      <stop stop-color="#fbfeff"/><stop offset="1" stop-color="#a9bed0"/>
+    </linearGradient>
+    <g id="cat" stroke-width="4">
+      <path d="M-30-4-30-28Q-29-34-23-30L-11-20Q0-24 11-20L23-30Q29-34 30-28L30-4C39 18 20 29 0 29S-39 18-30-4Z" fill="url(#fur)"/>
+      <path d="M-9 24Q-20 16-11 7Q0-1 11 7Q20 16 9 24Q0 27-9 24" fill="#fff3dc" stroke="none"/>
+      <path d="M-10-17-8-12M0-18V-10M10-17 8-12" stroke="#d86d24" stroke-width="3.5"/>
+      <path d="M-14-1V3M14-1V3" stroke-width="5"/>
+      <path d="M-3 9H3L0 11Z" fill="#102744" stroke-width="3"/>
+      <path d="M-7 14Q-5 17 0 12Q5 17 7 14M-23 7-37 5M-23 12-36 15M23 7 37 5M23 12 36 15" fill="none" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g stroke="#102744" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(70 149) rotate(6)" stroke="#658199" stroke-width="4.5">
+      <rect x="-49" y="-39" width="98" height="78" rx="10" fill="#eff5fa"/>
+      <path d="M-24-6Q-23-26 0-25Q23-26 24-6V5Q24 27 0 27Q-24 27-24 5Z" fill="#fff"/>
+      <path d="M-16-21C-19-27-27-24-34-13S-38 13-28 13Q-22 14-20 3ZM16-21C19-27 27-24 34-13S38 13 28 13Q22 14 20 3Z" fill="#a8bfd2"/>
+      <path d="M-10-4V0M10-4V0M-4 7H4L0 10Z" stroke-width="5"/>
+      <path d="M-7 14Q0 20 7 14" fill="none" stroke-width="3"/>
+    </g>
+    <g transform="translate(72 60) rotate(-6)">
+      <rect x="-54" y="-45" width="108" height="90" rx="11" fill="#d7f8f1" stroke-width="6" stroke="#0da696"/>
+      <use xlink:href="#cat"/>
+    </g>
+    <path d="M213 105H195Q172 105 172 127V136Q172 153 154 153H138" stroke="#abc0d1" stroke-width="5" stroke-dasharray="6 11" fill="none"/>
+    <path d="M211 105H194Q172 105 172 83V74Q172 56 153 56H141M154 43 141 56 154 69" stroke="#0ca797" stroke-width="7" fill="none"/>
+    <g transform="translate(277 105)">
+      <path d="M-31-69V69M0-69V69M31-69V69M-69-31H69M-69 0H69M-69 31H69" stroke-width="8"/>
+      <rect x="-56" y="-56" width="112" height="112" rx="16" fill="url(#chip)" stroke-width="6"/>
+      <rect x="-46" y="-46" width="92" height="92" rx="10" fill="white" stroke-width="4"/>
+      <use xlink:href="#cat" transform="scale(1.08)"/>
+    </g>
+  </g>
+  <g fill="#102744" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">
+    <text x="73" y="224">Training</text>
+    <text x="276" y="224">Prediction</text>
+  </g>
+</svg>

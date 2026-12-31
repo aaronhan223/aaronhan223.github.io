@@ -1,31 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 380 180">
-  <title>Sensing personality to predict job performance</title>
-  <desc>A phone and watch feed sensor signals into a personality profile, which informs a job performance prediction.</desc>
-  <g stroke="#244763" stroke-width="3.5">
-    <rect x="9" y="13" width="58" height="110" rx="10" fill="#e6f3fc"/>
-    <path d="M10 28h56M10 106h56M31 21h14" stroke-width="2"/>
-    <circle cx="38" cy="114" r="2.6" stroke="none" fill="#244763"/>
-    <path d="m15 64 7-6 5 12 8-24 7 33 7-14 7 1 6-9" stroke="#4281cc" fill="none" stroke-linejoin="round"/>
-    <path d="M65 78l4-30h25l4 30v19l-4 34H69l-4-34Z" fill="#69b5ab"/>
-    <rect x="57" y="66" width="49" height="47" rx="12" fill="#103652"/>
-    <path d="M63 90h8l5-10 7 19 6-13 5 4h6" stroke="#81edd7" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 360 240">
+  <title>From mobile sensors to work performance</title>
+  <desc>Phone and smartwatch signals help estimate personality traits, which inform a forecast of job performance.</desc>
+  <defs>
+    <linearGradient id="shell" x2=".15" y2="1">
+      <stop stop-color="#f6faff"/><stop offset="1" stop-color="#a5bfd7"/>
+    </linearGradient>
+    <linearGradient id="sky" x2=".25" y2="1">
+      <stop stop-color="#f0fbff"/><stop offset="1" stop-color="#bfe2f2"/>
+    </linearGradient>
+    <linearGradient id="sea" x2=".3" y2="1">
+      <stop stop-color="#5cdcc9"/><stop offset="1" stop-color="#13ab9e"/>
+    </linearGradient>
+    <linearGradient id="caramel" x2=".1" y2="1">
+      <stop stop-color="#ffbd58"/><stop offset="1" stop-color="#f88724"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g fill="#e3ebf3">
+    <ellipse cx="63" cy="206" rx="60" ry="7"/>
+    <ellipse cx="187" cy="206" rx="52" ry="7"/>
+    <ellipse cx="303" cy="206" rx="51" ry="7"/>
   </g>
-  <g stroke="#7392a8" stroke-width="3.5" stroke-linejoin="round" fill="none">
-    <path d="M115 76h22m-9-8 10 8-10 8M249 76h22m-9-8 10 8-10 8"/>
-  </g>
-  <g fill="none" stroke="#9bb4cc" stroke-width="1.6" transform="translate(194 74)">
-    <path d="M0-52 49-16 31 42H-31L-49-16Z" fill="#f2f7fd"/>
-    <path d="M0-31 29-10 19 25H-19L-29-10ZM0-52V0L49-16M31 42 0 0-31 42M-49-16 0 0"/>
-    <path d="M0-44 25-8 27 36-14 19-41-13Z" fill="#6ca5ed" fill-opacity=".45" stroke="#366db7" stroke-width="3"/>
-    <g fill="#265896" stroke="white"><circle cy="-44" r="4.4"/><circle cx="25" cy="-8" r="4.4"/><circle cx="27" cy="36" r="4.4"/><circle cx="-14" cy="19" r="4.4"/><circle cx="-41" cy="-13" r="4.4"/></g>
-  </g>
-  <g stroke="#244763" stroke-width="3.5" stroke-linejoin="round">
-    <path d="M315 45V31H346V45" fill="none"/>
-    <rect x="287" y="44" width="86" height="68" rx="8" fill="#def4ef"/>
-    <path d="M287 60h86" fill="none"/>
-  </g>
-  <path d="M302 96 318 81 330 89 357 71m-14 0h14v13" fill="none" stroke="#098777" stroke-width="5" stroke-linejoin="round"/>
-  <g font-family="Arial, sans-serif" text-anchor="middle" font-weight="bold" font-size="18" fill="#2b475f">
-    <text x="56" y="161">Sensors</text><text x="194" y="161">Personality</text><text x="327" y="161">Performance</text>
+  <g stroke="#102744" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+    <!-- A phone records movement and a watch records pulse. -->
+    <g transform="rotate(-5 52 117)">
+      <rect x="16" y="42" width="74" height="149" rx="14" fill="url(#shell)"/>
+      <rect x="23" y="50" width="60" height="131" rx="8" fill="url(#sky)" stroke-width="3"/>
+      <path d="M39 51H67L64 56H42Z" fill="#102744" stroke-width="3"/>
+      <path d="M30 151 70 144M28 105 77 90M32 89 46 121M51 140 57 172" stroke="white" stroke-width="5"/>
+      <path d="M33 159C27 139 57 141 57 129S28 120 52 104" fill="none" stroke="#198f8a" stroke-width="4" stroke-dasharray="4 7"/>
+      <path d="M52 108C45 99 37 91 37 83A15 15 0 1 1 67 83C67 91 59 99 52 108Z" fill="url(#caramel)" stroke-width="4"/>
+      <circle cx="52" cy="83" r="5" fill="white" stroke="none"/>
+      <circle cx="33" cy="160" r="5" fill="#28beae" stroke-width="3"/>
+    </g>
+    <g transform="translate(87 159) rotate(6)">
+      <rect x="-18" y="-47" width="36" height="93" rx="7" fill="url(#sea)"/>
+      <rect x="-29" y="-28" width="58" height="56" rx="13" fill="url(#shell)"/>
+      <rect x="-23" y="-22" width="46" height="44" rx="8" fill="#193754" stroke="none"/>
+      <path d="M-18 2H-10L-5-11 3 12 10-3 13 2H18" fill="none" stroke="#66efd9" stroke-width="4"/>
+    </g>
+    <path d="M103 92H128m-10-10 10 10-10 10M243 92H267m-10-10 10 10-10 10" fill="none" stroke-width="6"/>
+    <!-- Personality profile -->
+    <rect x="142" y="41" width="89" height="159" rx="13" fill="url(#shell)"/>
+    <rect x="149" y="48" width="75" height="143" rx="7" fill="white" stroke="none"/>
+    <rect x="170" y="31" width="33" height="22" rx="6" fill="url(#caramel)" stroke-width="4.5"/>
+    <path d="M181 41H192" stroke="white" stroke-width="4"/>
+    <g stroke-width="4">
+      <path d="M157 130Q157 102 186 101Q216 102 216 130Z" fill="url(#sea)"/>
+      <path d="M166 89Q166 71 186 71T207 89Q207 112 186 112T166 89Z" fill="#ffcb96"/>
+      <path d="M165 90Q162 65 186 65Q209 65 208 88Q197 89 189 78Q180 87 165 90Z" fill="#3e5872"/>
+      <path d="M179 92v1M194 92v1M183 100Q186 103 190 100" fill="none" stroke-width="3.4"/>
+    </g>
+    <g stroke-width="7">
+      <path d="M160 146H213M160 163H213M160 180H213" stroke="#dae7f0"/>
+      <path d="M160 146H201M160 180H207" stroke="#11ad9f"/>
+      <path d="M160 163H180" stroke="#ff902c"/>
+    </g>
+    <!-- Job performance -->
+    <path d="M284 134V122Q284 116 291 116H317Q325 116 325 122V134" fill="none" stroke-width="6"/>
+    <rect x="258" y="132" width="92" height="68" rx="11" fill="url(#caramel)"/>
+    <path d="M258 158Q304 174 350 158" fill="none"/>
+    <rect x="294" y="156" width="20" height="17" rx="4" fill="url(#shell)" stroke-width="4"/>
+    <path d="M280 95L300 71 315 80 342 47M322 48 342 47 344 67" fill="none" stroke="#0d9c92" stroke-width="8"/>
   </g>
 </svg>

@@ -250,7 +250,7 @@ div.lazy {
     }
 }
 
-.publication-demo {
+.publication-cover {
     align-self: center;
 }
 
@@ -348,7 +348,7 @@ div.lazy {
 }
 
 @media (max-width: 767.98px) {
-    .publication-demo .figure-link {
+    .publication-cover .figure-link {
         width: min(60%, 12rem);
         margin: 0 auto .75rem;
     }
@@ -356,25 +356,6 @@ div.lazy {
     .figure-link .fa-expand {
         right: -2.1rem;
         opacity: 1;
-    }
-}
-
-/* Keep the original paper figures as faint backdrops on narrow screens. */
-@media (max-width: 767.98px) {
-    .publication-item {
-        position: relative;
-        overflow: hidden;
-    }
-
-    .publication-cover:not(.publication-demo) {
-        position: absolute;
-        inset: 0;
-        opacity: .1;
-    }
-
-    .publication-cover:not(.publication-demo) img {
-        height: 100%;
-        object-fit: cover;
     }
 }
 

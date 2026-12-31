@@ -3,7 +3,8 @@ title: "SSL-DA: Semi- and Self-Supervised Learning with Dual Attention for Echoc
 date: 2025-03-01
 id: ssl_da25
 cover: /images/paper_images/ssl_da25.svg
-cover_alt: "An illustrated ultrasound sequence leads to a blue segmentation mask of the left ventricle."
+cover_alt: "A pencil marks the left ventricle in one ultrasound frame. The model learns to outline it in other frames."
+cover_animated: true
 topics: [healthcare]
 authors:
   - "Lin Lv"

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 360 240">
+  <title>A row of attention as a mixture of linear experts</title>
+  <desc>Three attention weights, shown in teal, orange and blue, determine the contribution of each linear expert to the output.</desc>
+  <defs>
+    <linearGradient id="frame" x2="0" y2="1">
+      <stop stop-color="#f8fcff"/><stop offset="1" stop-color="#deebf5"/>
+    </linearGradient>
+    <g id="axes">
+      <path d="M0-19V18H58" fill="none" stroke-width="4"/>
+    </g>
+    <g id="weight">
+      <rect x="0" y="-8" width="56" height="16" rx="8" fill="#eaf1f7" stroke="#b5c9da" stroke-width="2.5"/>
+      <circle cx="71" r="3.8" fill="#102744" stroke="none"/>
+    </g>
+    <g id="plus"><path d="M-8 0H8M0-8V8"/></g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g fill="#102744" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold">
+    <text x="79" y="32">Attention</text><text x="274" y="32">Experts</text>
+  </g>
+  <g stroke="#102744" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="16" y="67" width="126" height="132" rx="13" fill="url(#frame)"/>
+    <g stroke="none">
+      <path d="M28 79H58V107H28ZM100 159H130V187H100Z" fill="#93aec8"/>
+      <path d="M64 79H94V107H64ZM28 159H58V187H28Z" fill="#c7dae9"/>
+      <path d="M100 79H130V107H100ZM64 159H94V187H64Z" fill="#7595b2"/>
+    </g>
+    <rect x="8" y="111" width="142" height="44" rx="8" fill="white"/>
+    <rect x="17" y="119" width="37" height="28" rx="4" fill="#16b5a4" stroke="none"/>
+    <rect x="60.5" y="119" width="37" height="28" rx="4" fill="#ff992f" stroke="none"/>
+    <rect x="104" y="119" width="37" height="28" rx="4" fill="#548ee3" stroke="none"/>
+    <path d="M165 125H187M165 141H187" stroke-width="7"/>
+    <g transform="translate(203 66)">
+      <use href="#weight"/><use href="#axes" x="85"/>
+      <path d="M6 0H50M95 9 134-16" stroke="#16b5a4" stroke-width="8"/>
+      <use href="#plus" x="71" y="33.5"/>
+    </g>
+    <g transform="translate(203 133)">
+      <use href="#weight"/><use href="#axes" x="85"/>
+      <path d="M6 0H30M95-16 134 9" stroke="#ff8e21" stroke-width="8"/>
+      <use href="#plus" x="71" y="33.5"/>
+    </g>
+    <g transform="translate(203 200)">
+      <use href="#weight"/><use href="#axes" x="85"/>
+      <path d="M6 0H16M95 4 134-4" stroke="#548ee3" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Simulating responses to different treatment plans</title>
+  <desc>Two treatment plans for the same patient produce different trajectories. Both stay between the physiological limits marked by dashed lines.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .trajectory { animation: draw 6s linear infinite; }
+      svg:not(:target) .end { animation: finish 6s ease-in-out infinite; }
+      svg:not(:target) .limit { animation: constrain 6s ease-in-out infinite; }
+      svg:not(:target) .bags { animation: plans 6s ease-in-out infinite; }
+    }
+    @keyframes draw {
+      0%,14% {stroke-dashoffset:280;opacity:0}
+      15% {stroke-dashoffset:280;opacity:1}
+      70%,88% {stroke-dashoffset:0;opacity:1}
+      98%,100% {stroke-dashoffset:0;opacity:0}
+    }
+    @keyframes finish { 0%,64%,97%,100% {opacity:0} 70%,88% {opacity:1} }
+    @keyframes constrain { 0%,32%,57%,100% {stroke:#89a2bc} 41%,48% {stroke:#102744} }
+    @keyframes plans { 0%,100% {opacity:.38} 13%,90% {opacity:1} }
+  </style>
+  <defs>
+    <linearGradient id="blanket" x2=".3" y2="1">
+      <stop stop-color="#c4e1fa"/><stop offset="1" stop-color="#75a8d1"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#f8fcff"/><stop offset="1" stop-color="#aec2d5"/>
+    </linearGradient>
+    <linearGradient id="teal" x2=".4" y2="1">
+      <stop stop-color="#66e7d3"/><stop offset="1" stop-color="#10a599"/>
+    </linearGradient>
+    <linearGradient id="orange" x2=".3" y2="1">
+      <stop stop-color="#ffcc72"/><stop offset="1" stop-color="#ff8925"/>
+    </linearGradient>
+    <g id="plan" stroke-width="4.5">
+      <path d="M-7-26V-31Q-7-39 0-39T7-31V-26M0 29V37" fill="none"/>
+      <rect x="-22" y="-26" width="44" height="55" rx="9" fill="#f4faff"/>
+      <path d="M-15-7C-5-11 4-1 15-7V17Q15 22 10 22H-10Q-15 22-15 17Z" stroke="none"/>
+      <path d="M-12-15H-5M-12-4H-8M-12 7H-5" fill="none" stroke-width="3.5"/>
+    </g>
+    <path id="first" d="M129 120C159 120 174 105 195 85S223 49 245 57S269 95 296 87S317 64 338 69"/>
+    <path id="second" d="M129 120C159 120 174 135 195 151S218 193 244 183S271 137 292 144S315 169 338 156"/>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="65" cy="195" rx="61" ry="6" fill="#dfe9f1"/>
+  <g stroke="#102744" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.5">
+    <!-- Patient and bed -->
+    <rect x="20" y="61" width="81" height="77" rx="19" fill="url(#steel)"/>
+    <path d="M33 117Q18 74 38 74H84Q104 74 89 117" fill="white" stroke-width="4"/>
+    <path d="M54 121V107H68V121" fill="#f8bc85" stroke-width="4"/>
+    <path d="M41 90Q41 72 61 72T81 90Q81 113 61 113T41 90Z" fill="#ffcc99" stroke-width="4.5"/>
+    <path d="M40 92Q37 68 61 68Q85 68 82 92Q74 92 62 81Q53 91 40 92Z" fill="#38526c" stroke-width="4.5"/>
+    <path d="M49 96q3 3 6 0M67 96q3 3 6 0" fill="none" stroke-width="3.5"/>
+    <rect x="19" y="120" width="84" height="51" rx="14" fill="url(#blanket)"/>
+    <path d="M32 130H90" stroke="#edf8ff" stroke-width="6"/>
+    <path d="M20 169V192M102 169V192" stroke-width="10"/>
+    <rect x="10" y="149" width="102" height="30" rx="8" fill="url(#steel)"/>
+    <path d="M51 164H71M61 154V174" stroke-width="7" stroke="#109d91"/>
+    <!-- Alternatives and physiological bounds -->
+    <g class="bags">
+      <use xlink:href="#plan" x="152" y="53" fill="url(#teal)"/>
+      <use xlink:href="#plan" x="152" y="187" fill="url(#orange)"/>
+    </g>
+    <path class="limit" d="M196 35H347M196 205H347" stroke="#718eac" stroke-width="5" stroke-dasharray="10 10"/>
+    <g fill="none" stroke-width="6" stroke="#e1ebf4">
+      <use xlink:href="#first"/>
+      <use xlink:href="#second"/>
+    </g>
+    <g fill="none" stroke-width="8" stroke-dasharray="280 280">
+      <use class="trajectory" xlink:href="#first" stroke="#0fa598"/>
+      <use class="trajectory" xlink:href="#second" stroke="#fa8826"/>
+    </g>
+    <circle cx="129" cy="120" r="9" fill="white" stroke-width="5"/>
+    <g class="end" stroke-width="4">
+      <circle cx="338" cy="69" r="10" fill="url(#teal)"/>
+      <circle cx="338" cy="156" r="10" fill="url(#orange)"/>
+    </g>
+  </g>
+</svg>

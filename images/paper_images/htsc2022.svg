@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="480" viewBox="0 0 360 240">
+  <title>Clustering store sales for hierarchical forecasting</title>
+  <desc>Stores with similar sales patterns are grouped together. Their group forecasts roll up into a total forecast.</desc>
+  <defs>
+    <linearGradient id="teal" x2="0" y2="1">
+      <stop stop-color="#63ddcc"/><stop offset="1" stop-color="#1bafa4"/>
+    </linearGradient>
+    <linearGradient id="orange" x2="0" y2="1">
+      <stop stop-color="#ffbf63"/><stop offset="1" stop-color="#ff8a25"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#ceeaf8"/><stop offset="1" stop-color="#8cb6d1"/>
+    </linearGradient>
+    <g id="shop" stroke-width="4.5">
+      <ellipse cy="60" rx="38" ry="6" stroke="none" fill="#e3eaf2"/>
+      <rect x="-28" y="13" width="56" height="45" rx="4" fill="#f6fafc"/>
+      <path d="M-21 29H-1V48H-21ZM7 58V29H21V58Z" fill="url(#glass)" stroke-width="3.5"/>
+      <path d="m-16 39 5-5" stroke="#fff" stroke-width="3"/>
+      <path d="M-25-3H25L34 12Q34 26 21 20Q14 26 7 20Q0 26-7 20Q-14 26-21 20Q-34 26-34 12Z"/>
+      <path d="M-15-3-21 12V20Q-14 26-7 20V12L-5-3ZM15-3 21 12V20Q14 26 7 20V12L5-3Z" fill="white" stroke-width="3.5"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g fill="none" stroke="#102744" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+    <path d="M84 85V78Q84 66 96 66H120M276 79V78Q276 66 264 66H240M44 152V146Q44 137 53 137H115Q124 137 124 146V152M236 152V146Q236 137 245 137H307Q316 137 316 146V152" stroke="#64819b" stroke-width="4.5"/>
+    <path d="M129 65V47L153 26 178 30 202 13 231 17V65Z" fill="url(#orange)"/>
+    <path d="M129 65V55L153 42 178 50 202 31 231 23V65Z" fill="url(#teal)"/>
+    <path d="M41 121V111L62 98 84 106 105 87 127 79V121Z" fill="#aeebe2" stroke="none"/>
+    <path d="M41 111L62 98 84 106 105 87 127 79" stroke="#0ca397" stroke-width="7"/>
+    <path d="M233 121V103L254 95 276 92 297 93 319 109V121Z" fill="#ffdfad" stroke="none"/>
+    <path d="M233 103L254 95 276 92 297 93 319 109" stroke="#ff8926" stroke-width="7"/>
+    <path d="M39 121H129M231 121H321"/>
+    <use xlink:href="#shop" x="44" y="164" fill="url(#teal)"/>
+    <use xlink:href="#shop" x="124" y="164" fill="url(#teal)"/>
+    <use xlink:href="#shop" x="236" y="164" fill="url(#orange)"/>
+    <use xlink:href="#shop" x="316" y="164" fill="url(#orange)"/>
+  </g>
+</svg>

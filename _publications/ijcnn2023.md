@@ -3,7 +3,7 @@ title: "A Novel Control-Variates Approach for Performative Gradient-Based Learne
 date: 2023-06-18
 id: ijcnn2023
 cover: /images/paper_images/ijcnn2023.svg
-cover_alt: "A correction adjusts the gradient estimated from a dataset with missing entries."
+cover_alt: "With some data missing, a control variate corrects the average training update from the orange arrow to the teal arrow."
 topics: [trustworthy, foundations]
 authors:
   - "Xing Han"
