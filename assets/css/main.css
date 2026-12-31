@@ -133,16 +133,31 @@ div.lazy {
     gap: .5rem;
 }
 
-.publication-item .publication-star {
+.publication-highlight {
     display: none;
 }
 
-.publication-highlights .publication-star {
+.publication-highlights .publication-highlight {
     display: inline-block;
-    color: #b77906;
+    margin-right: .25em;
+    color: #cf142b;
     font-size: .8em;
+    font-weight: 700;
+    font-style: italic;
     vertical-align: .08em;
-    margin-right: .4em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .publication-highlights .publication-highlight {
+        animation: publication-wave 5s ease-in-out var(--highlight-delay) infinite;
+    }
+}
+
+@keyframes publication-wave {
+    0%, 18%, 100% { transform: none; }
+    5% { transform: translateY(-2px) rotate(-2deg); }
+    10% { transform: rotate(1deg); }
+    14% { transform: translateY(-1px); }
 }
 
 .publication-tldr {
