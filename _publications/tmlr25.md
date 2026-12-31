@@ -15,4 +15,6 @@ abstract: "Shows that the standard sinusoidal time encoder in dynamic graph lear
 links:
   Arxiv:
     url: "https://arxiv.org/abs/2504.08129"
+  Code:
+    url: "https://github.com/hsinghuan/dg-linear-time"
 ---

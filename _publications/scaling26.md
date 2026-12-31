@@ -15,4 +15,6 @@ abstract: "Shows that neural scaling laws are preserved under bijective, informa
 links:
   Arxiv:
     url: "https://arxiv.org/abs/2605.07546"
+  Code:
+    url: "https://github.com/aaronhan223/scaling_law"
 ---

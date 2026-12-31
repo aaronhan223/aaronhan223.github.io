@@ -14,4 +14,6 @@ abstract: "Groups instruction-tuning tasks by the type of multimodal interaction
 links:
   Arxiv:
     url: "https://arxiv.org/abs/2506.02308"
+  Code:
+    url: "https://github.com/sxj1215/MINT"
 ---

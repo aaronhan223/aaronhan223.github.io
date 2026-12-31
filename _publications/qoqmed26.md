@@ -21,4 +21,6 @@ abstract: "A robust multimodal clinical foundation model with reasoning that int
 links:
   Journal:
     url: "https://www.nature.com/articles/s41746-026-02945-3"
+  Code:
+    url: "https://github.com/DDVD233/qoq_med3"
 ---

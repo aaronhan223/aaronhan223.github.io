@@ -16,4 +16,6 @@ abstract: "A fixed-capacity mixture-of-experts framework with modality-specific 
 links:
   Arxiv:
     url: "https://arxiv.org/abs/2605.09355"
+  Code:
+    url: "https://github.com/FLAME-NeuRIPS2026/FLAME"
 ---
