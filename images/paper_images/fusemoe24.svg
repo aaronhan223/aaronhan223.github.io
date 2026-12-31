@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Fusing irregular streams even with one missing</title>
+  <desc>Samples from images, signals, and text arrive at different times. When the signal drops out, the other two still feed the model.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .samples { animation: transmit 6s linear infinite; }
+      svg:not(:target) .available { animation: live 6s ease-in-out infinite; }
+      svg:not(:target) .lost { animation: gap 6s ease-in-out infinite; }
+      svg:not(:target) .status { animation: valid 3s ease-in-out infinite; }
+    }
+    @keyframes transmit { to {stroke-dashoffset:-360} }
+    @keyframes live { 0%,23%,86%,100% {opacity:1} 30%,80% {opacity:.06} }
+    @keyframes gap { 0%,23%,86%,100% {opacity:0} 30%,80% {opacity:1} }
+    @keyframes valid { 0%,56%,80%,100% {transform:scale(1)} 68% {transform:scale(1.12)} }
+  </style>
+  <defs>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f8fbff"/><stop offset="1" stop-color="#c8d9eb"/>
+    </linearGradient>
+    <path id="top" d="M80 39H130C185 39 160 94 229 94"/>
+    <path id="bottom" d="M80 201H135C185 201 165 146 229 146"/>
+    <path id="mid" d="M80 120H229"/>
+  </defs>
+  <rect width="360" height="240" fill="#fff"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#c7d9e6" stroke-width="5">
+      <use href="#top"/><use href="#mid" stroke-dasharray="5 10"/><use href="#bottom"/>
+    </g>
+    <g class="samples" stroke-width="13">
+      <use href="#top" stroke="#179d97" stroke-dasharray="1 30 1 49 1 37 1 60"/>
+      <use href="#bottom" stroke="#ff902c" stroke-dasharray="1 60 1 27 1 38 1 51"/>
+      <use href="#mid" class="available" stroke="#648bd5" stroke-dasharray="1 42 1 32 1 60 1 42" opacity=".06"/>
+    </g>
+    <g class="lost" stroke="#c75048" stroke-width="5">
+      <path d="m133 110 20 20m0-20-20 20"/>
+    </g>
+    <g stroke="#102744" stroke-width="5">
+      <rect x="7" y="10" width="72" height="58" rx="9" fill="#dbf3fc"/>
+      <circle cx="57" cy="29" r="8" fill="#ffab3e" stroke-width="3.5"/>
+      <path d="M8 54 28 31 45 51 55 42 78 62Q76 68 70 68H16Q7 68 8 54Z" fill="#47cbbb" stroke-width="4"/>
+      <rect x="7" y="91" width="72" height="58" rx="9" fill="#e7f0ff"/>
+      <path d="M15 122H25L32 110 41 137 51 103 58 122H71" stroke="#4071c2" stroke-width="4.5"/>
+      <rect x="7" y="172" width="72" height="58" rx="9" fill="#ffe4bd"/>
+      <path d="M21 189h44m-44 12h44m-44 12h25" stroke-width="4.4"/>
+      <path d="M240 74V56m23 18V56m23 18V56m23 18V56M240 166v18m23-18v18m23-18v18m23-18v18M319 94h18m-18 26h18m-18 26h18M229 94H213m16 26H213m16 26H213" stroke-width="7"/>
+      <rect x="220" y="66" width="108" height="108" rx="16" fill="url(#chip)" stroke-width="6"/>
+      <rect x="231" y="77" width="86" height="86" rx="11" fill="#173a5c" stroke-width="4"/>
+      <path d="M247 98 294 120 247 142M247 120h47" stroke="white" stroke-width="4"/>
+      <circle cx="247" cy="98" r="8" fill="#5adaca" stroke="none"/>
+      <circle cx="247" cy="120" r="8" fill="#85b6ff" class="available" opacity=".06" stroke="none"/>
+      <circle cx="247" cy="142" r="8" fill="#ffac51" stroke="none"/>
+      <circle cx="294" cy="120" r="11" fill="white" stroke="none"/>
+      <g transform="translate(320 170)">
+        <g class="status">
+          <circle r="28" fill="#27c3a4"/>
+          <path d="m-13-1 9 10 18-20" stroke="white" stroke-width="7"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

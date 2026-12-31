@@ -3,7 +3,8 @@ title: "QoQ-Med3: Robust Multimodal Clinical Analysis Foundation Model with Reas
 date: 2026-01-01
 id: qoqmed26
 selected: true
-cover: /images/paper_images/QoQ-logo.png
+cover: /images/paper_images/qoqmed26.svg
+cover_alt: "Training across clinical modalities helps the model recognize findings in underrepresented images such as ultrasound."
 topics: [multimodal, agents, healthcare]
 authors:
   - "David Dai"

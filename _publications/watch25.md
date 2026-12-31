@@ -4,7 +4,9 @@ date: 2025-07-01
 id: watch25
 selected: true
 highlight_order: 5
-cover: /images/paper_images/WATCH-logo.png
+cover: /images/paper_images/watch25.svg
+cover_alt: "WATCH adapts to harmless fluctuations and sounds an alarm when evidence of harmful change crosses a threshold."
+cover_animated: true
 topics: [trustworthy]
 authors:
   - "Drew Prinster#"

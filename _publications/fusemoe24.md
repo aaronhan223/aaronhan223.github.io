@@ -4,7 +4,9 @@ date: 2024-12-01
 id: fusemoe24
 selected: true
 highlight_order: 3
-cover: /images/paper_images/FuseMoE-logo.png
+cover: /images/paper_images/fusemoe24.svg
+cover_alt: "Image, signal and text samples arrive at different times. FuseMoE keeps combining the available inputs when one stream drops out."
+cover_animated: true
 topics: [multimodal, healthcare]
 authors:
   - "Xing Han"

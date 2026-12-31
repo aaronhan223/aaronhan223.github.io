@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Robust attention downweights outliers</title>
+  <desc>A magnifying glass moves back to the cluster of reliable observations as the weight of a corrupted observation decreases.</desc>
+  <defs>
+    <linearGradient id="rim" x2=".4" y2="1">
+      <stop stop-color="#fff"/><stop offset=".65" stop-color="#c8d5e1"/><stop offset="1" stop-color="#aabdd0"/>
+    </linearGradient>
+    <linearGradient id="grip" x2="1" y2=".5">
+      <stop stop-color="#537393"/><stop offset="1" stop-color="#224264"/>
+    </linearGradient>
+    <linearGradient id="good" x2=".3" y2="1">
+      <stop stop-color="#51d8c3"/><stop offset="1" stop-color="#12ada3"/>
+    </linearGradient>
+    <linearGradient id="noise" x2=".3" y2="1">
+      <stop stop-color="#ffb44d"/><stop offset="1" stop-color="#ff771c"/>
+    </linearGradient>
+    <circle id="point" r="10" fill="url(#good)" stroke="#102744" stroke-width="4"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .lens { transform-origin: 99px 100px; animation: focus 6s ease-in-out infinite; }
+      svg:not(:target) .outlier { animation: contaminate 6s ease-in-out infinite; }
+      svg:not(:target) .weight { animation: downweight 6s ease-in-out infinite; }
+      svg:not(:target) .rays { animation: refocus 6s ease-in-out infinite; }
+    }
+    @keyframes focus {
+      0%, 14%, 67%, 100% { transform: translate(0, 0) rotate(0deg); animation-timing-function: ease-in; }
+      23.5%, 57% { transform: translate(75.5px, -14px) rotate(38deg); animation-timing-function: ease-out; }
+      33%, 47% { transform: translate(151px, 0) rotate(76deg); animation-timing-function: ease-in; }
+    }
+    @keyframes contaminate {
+      0%, 5%, 61%, 100% { transform: scale(1); opacity: .76; }
+      17%, 46% { transform: scale(1.65); opacity: 1; }
+    }
+    @keyframes downweight {
+      0%, 7%, 62%, 100% { transform: scaleX(.22); }
+      17%, 46% { transform: scaleX(1); }
+    }
+    @keyframes refocus {
+      0%, 16%, 60%, 87%, 100% { opacity: 0; }
+      68%, 78% { opacity: 1; }
+    }
+  </style>
+  <rect width="360" height="240" fill="white"/>
+  <g stroke="#102744" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M17 135C4 105 30 88 39 64S79 16 113 29 168 30 184 80 146 177 112 171 36 187 17 135Z" fill="#e4f8f6" stroke="none"/>
+    <path d="M57 135C31 109 49 91 62 68S103 43 126 55 161 81 150 111 116 147 97 144 72 150 57 135Z" fill="#bdeee5" stroke="none"/>
+    <use xlink:href="#point" x="20" y="133"/>
+    <use xlink:href="#point" x="62" y="114"/>
+    <use xlink:href="#point" x="69" y="77"/>
+    <use xlink:href="#point" x="105" y="63"/>
+    <use xlink:href="#point" x="100" y="100"/>
+    <use xlink:href="#point" x="133" y="89"/>
+    <use xlink:href="#point" x="124" y="126"/>
+    <use xlink:href="#point" x="87" y="139"/>
+    <use xlink:href="#point" x="176" y="59"/>
+    <use xlink:href="#point" x="53" y="180"/>
+    <g transform="translate(258 100)">
+      <g class="outlier" opacity=".76">
+        <circle r="21" fill="url(#noise)" stroke-width="4"/>
+        <path d="M-7-7 7 7M7-7-7 7" stroke="white" stroke-width="5.5"/>
+      </g>
+    </g>
+    <text x="267" y="22" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#994506" stroke="none">Outlier</text>
+    <g transform="translate(215 189)">
+      <rect width="102" height="15" rx="7.5" fill="#edf2f7" stroke="#8199b0" stroke-width="2.5"/>
+      <g transform="translate(1.5 1.5)">
+        <rect class="weight" transform="scale(.22 1)" width="99" height="12" rx="6" fill="url(#noise)" stroke="none"/>
+      </g>
+      <text x="51" y="39" font-family="Arial, sans-serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#304b64" stroke="none">Weight</text>
+    </g>
+    <g class="lens" stroke-width="5.5">
+      <path d="M136 152 157 140 174 169 155 183Z" fill="url(#rim)"/>
+      <path d="M148 179Q144 173 150 169L168 157Q174 154 178 160L193 185Q200 198 186 206L182 208Q171 214 163 202Z" fill="url(#grip)"/>
+      <path d="M158 177 171 197" fill="none" stroke="#8ca4bb" stroke-width="4"/>
+      <circle cx="99" cy="100" r="56" fill="#d4effa" opacity=".1" stroke="none"/>
+      <path fill="url(#rim)" fill-rule="evenodd" d="M31 100a68 68 0 1 0 136 0 68 68 0 1 0-136 0M42.5 100a56.5 56.5 0 1 0 113 0 56.5 56.5 0 1 0-113 0"/>
+      <path d="M51 99Q52 73 76 58" stroke-width="6" stroke="white" fill="none"/>
+    </g>
+    <path class="rays" d="M20 27 33 40M50 10 55 27M7 57 22 62" stroke-width="6" stroke="#15ae9b" fill="none"/>
+  </g>
+</svg>

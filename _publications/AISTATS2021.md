@@ -3,7 +3,8 @@ title: "Simultaneously Reconciled Quantile Forecasting of Hierarchically Related
 date: 2021-04-01
 id: aistats2021
 selected: true
-cover: /images/paper_images/sharq-logo.jpeg
+cover: /images/paper_images/AISTATS2021.svg
+cover_alt: "SHARQ keeps a population forecast consistent with forecasts for the individuals in that population."
 topics: [sequences]
 authors:
   - "Xing Han"

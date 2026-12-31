@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Adding a new task to compact memory</title>
+  <desc>An orange task card shrinks and slides into a fixed-size file box while its earlier blue and teal cards stay in place.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .incoming { animation: compress 6s ease-in-out infinite; }
+      svg:not(:target) .saved { animation: stored 6s ease-in-out infinite; }
+      svg:not(:target) .tick { animation: confirm 6s ease-in-out infinite; }
+      svg:not(:target) .arrow { animation: hint 6s ease-in-out infinite; }
+    }
+    @keyframes compress {
+      0%, 12%, 100% { transform: translate(64px,118px) rotate(-8deg); opacity:1; }
+      24% { transform: translate(62px,98px) rotate(-4deg); }
+      46% { transform: translate(185px,54px) scale(.7) rotate(8deg); }
+      60% { transform: translate(250px,87px) scale(.54); opacity:1; }
+      69%, 75% { transform: translate(250px,133px) scale(.54); opacity:0; }
+      76% { transform: translate(64px,126px) rotate(-8deg); opacity:0; }
+      90% { transform: translate(64px,118px) rotate(-8deg); opacity:1; }
+    }
+    @keyframes stored {
+      0%, 59% { transform: translateY(40px); opacity:0; }
+      64% { transform: translateY(-5px); opacity:1; }
+      71%, 94% { transform: translateY(0); opacity:1; }
+      100% { transform: translateY(40px); opacity:0; }
+    }
+    @keyframes confirm {
+      0%,60%,100% { transform:scale(.8); opacity:.25; }
+      69% { transform:scale(1.18); opacity:1; }
+      78%,93% { transform:scale(1); opacity:1; }
+    }
+    @keyframes hint { 0%,18%,92%,100% {opacity:1} 29%,79% {opacity:.25} }
+  </style>
+  <defs>
+    <linearGradient id="box" x1="0" y1="0" x2="0.2" y2="1">
+      <stop stop-color="#f5f9fd"/><stop offset="1" stop-color="#bccfe1"/>
+    </linearGradient>
+    <linearGradient id="card" x2="0" y2="1">
+      <stop stop-color="#ffbb64"/><stop offset="1" stop-color="#ff902c"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" fill="#fff"/>
+  <ellipse cx="248" cy="193" rx="99" ry="9" fill="#d9e6ef"/>
+  <g stroke="#102744" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M152 119 171 66Q173 60 181 60H317Q323 60 326 68L344 119V150H152Z" fill="#758faa"/>
+    <rect x="184" y="33" width="128" height="94" rx="12" fill="#a2cbff"/>
+    <path d="M199 50h28m-28 11h53" stroke="#365e8b" stroke-width="4"/>
+    <path d="m280 53 6 6 12-14" fill="none"/>
+    <rect x="175" y="73" width="146" height="79" rx="12" fill="#54d3c0"/>
+    <path d="M192 91h31m-31 11h47" stroke="#166b72" stroke-width="4"/>
+    <path d="m286 92 6 6 12-14" fill="none"/>
+    <g class="saved">
+      <rect x="169" y="108" width="158" height="57" rx="10" fill="url(#card)"/>
+      <path d="M185 122h43" stroke="#a95517" stroke-width="4"/>
+    </g>
+    <path class="arrow" d="M89 39Q121 3 162 42m-21-1 21 1-3-20" fill="none" stroke="#f08221" stroke-width="6"/>
+    <g transform="translate(64 118) rotate(-8)" fill="none" stroke="#ebad69" stroke-width="4">
+      <path d="M-35-58H21L47-32V48Q47 58 36 58H-35Q-47 58-47 46V-46Q-47-58-35-58Z" fill="#fff8ee" stroke-dasharray="9 7"/>
+      <path d="M-27 6H-16L-8-7 1 17 9 2 15 6H26"/>
+    </g>
+    <g class="incoming" transform="translate(64 118) rotate(-8)">
+      <path d="M-35-58H21L47-32V48Q47 58 36 58H-35Q-47 58-47 46V-46Q-47-58-35-58Z" fill="url(#card)"/>
+      <path d="M21-58V-41Q21-32 30-32H47" fill="#ffe5b5" stroke-width="4"/>
+      <rect x="-32" y="-17" width="64" height="42" rx="7" stroke="none" fill="#fff9ec"/>
+      <path d="M-27 6H-16L-8-7 1 17 9 2 15 6H26" fill="none" stroke-width="4.5"/>
+      <path d="M-27 40h36" stroke="#aa5413" stroke-width="4"/>
+    </g>
+    <path d="M152 119H186L199 136H295L309 119H344L336 178Q335 192 321 192H175Q161 192 160 179Z" fill="url(#box)"/>
+    <path d="M170 174Q170 182 180 182H317Q325 182 326 174" fill="none" stroke="#a4b9d0" stroke-width="6"/>
+    <rect x="218" y="149" width="60" height="15" rx="6" fill="white" stroke-width="4"/>
+    <g transform="translate(314 169)">
+      <g class="tick">
+        <circle r="27" fill="#24ba9b"/>
+        <path d="m-12 0 8 9 17-19" stroke="white" stroke-width="6" fill="none"/>
+      </g>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#102744">
+    <text x="65" y="227">New task</text><text x="248" y="227">Memory</text>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Monitoring a deployed model for harmful change</title>
+  <desc>Ordinary fluctuations stay below a dashed threshold. A sustained change crosses it and rings the alarm.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .history { animation: observe 6s linear infinite; }
+      svg:not(:target) .drift { animation: alert 6s linear infinite; }
+      svg:not(:target) .alarm { animation: ring 6s ease-in-out infinite; }
+      svg:not(:target) .sound { animation: sound 6s ease-out infinite; }
+      svg:not(:target) .metal { animation: warn 6s ease-in-out infinite; }
+    }
+    @keyframes observe {
+      0% {stroke-dashoffset:100}
+      42%,90% {stroke-dashoffset:0; opacity:1}
+      97%,100% {stroke-dashoffset:0; opacity:0}
+    }
+    @keyframes alert {
+      0%,42% {stroke-dashoffset:100}
+      59%,90% {stroke-dashoffset:0; opacity:1}
+      97%,100% {stroke-dashoffset:0; opacity:0}
+    }
+    @keyframes ring {
+      0%,48%,58%,68%,79%,100% {transform:rotate(0)}
+      51%,62% {transform:rotate(14deg)}
+      56%,66% {transform:rotate(-13deg)}
+      72% {transform:rotate(6deg)}
+      76% {transform:rotate(-5deg)}
+    }
+    @keyframes sound { 0%,47%,60%,72%,88%,100% {opacity:0} 53%,66%,78% {opacity:1} }
+    @keyframes warn { 0%,46%,100% {fill:#dbe7f1} 51%,90% {fill:#ffae39} }
+  </style>
+  <defs>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#e8f0f9"/><stop offset="1" stop-color="#aabed6"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="128" cy="213" rx="91" ry="8" fill="#e1eaf3"/>
+  <g stroke="#102744" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M107 165H153L159 204H101Z" fill="#91aac3"/>
+    <rect x="66" y="197" width="129" height="17" rx="7" fill="url(#rim)"/>
+    <rect x="10" y="26" width="237" height="151" rx="14" fill="url(#rim)"/>
+    <rect x="21" y="37" width="215" height="117" rx="7" stroke-width="4" fill="#f8fcff"/>
+    <circle cx="129" cy="165" r="3.6" fill="#102744" stroke="none"/>
+    <g fill="none">
+      <path d="M35 63H221M35 96H221M35 129H221M64 48V142M111 48V142M158 48V142M205 48V142" stroke="#dce6f0" stroke-width="2"/>
+      <path d="M33 80H223" stroke="#c15135" stroke-dasharray="9 10" stroke-width="3.6"/>
+      <path class="history" d="M34 124 49 117 66 127 84 103 99 119 114 108 128 121 144 108 156 115 165 103" stroke-dasharray="100 100" pathLength="100" stroke="#119a8e" stroke-width="7"/>
+      <path class="drift" d="m165 103 14-34 13 9 13-24 15-3" stroke-dasharray="100 100" pathLength="100" stroke="#e04c27" stroke-width="7"/>
+    </g>
+    <g transform="translate(287 102)">
+      <g class="alarm">
+        <circle cy="79" r="13" fill="#de6e27"/>
+        <circle cy="8" r="10" fill="#ffbf58"/>
+        <path class="metal" d="M-46 66C-32 52-39 42-32 27C-18-2 18-2 32 27C39 42 32 52 46 66Q52 77 40 77H-40Q-52 77-46 66Z" fill="#ffae39"/>
+        <path d="M-19 37Q-17 23-5 22" fill="none" stroke="#fff5c9" stroke-width="7"/>
+        <path d="M-40 64H40" stroke="#d86a1b" stroke-width="4"/>
+      </g>
+      <path class="sound" d="M-26-4Q-47 6-49 29M-38-17Q-64-3-65 25M26-4Q47 6 49 29M38-17Q64-3 65 25" stroke="#ef7b20" stroke-width="6" fill="none"/>
+    </g>
+  </g>
+</svg>

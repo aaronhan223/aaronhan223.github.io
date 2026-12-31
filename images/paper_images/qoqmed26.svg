@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 360 240">
+  <title>Multimodal clinical reasoning</title>
+  <desc>A magnifying glass highlights a finding on an ultrasound image alongside a chest radiograph and an ECG.</desc>
+  <defs>
+    <linearGradient id="film" x1="0" y1="0" x2=".4" y2=".9">
+      <stop stop-color="#f5faff"/><stop offset="1" stop-color="#c3d3e3"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ebf3f8"/><stop offset=".52" stop-color="#a4bad0"/><stop offset="1" stop-color="#53708d"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1=".2" x2=".7" y2="1">
+      <stop stop-color="#759bb3"/><stop offset="1" stop-color="#c2e6ee"/>
+    </linearGradient>
+    <clipPath id="field"><circle cx="240" cy="114" r="51"/></clipPath>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke="#102744" stroke-width="5.5">
+    <!-- Chest radiograph -->
+    <g transform="translate(6 44) rotate(-11)">
+      <rect width="132" height="167" rx="10" fill="url(#film)"/>
+      <rect x="10" y="10" width="112" height="147" rx="5" fill="#334f6c" stroke="none"/>
+      <path d="M60 41C50 23 28 46 24 83S25 133 41 122Q60 119 60 96Z
+               M72 41C82 23 104 46 108 83S107 133 91 122Q72 119 72 96Z" fill="#aec9de" stroke="none"/>
+      <path d="M66 18V133" stroke="#7f9db8" stroke-width="5"/>
+      <path d="M24 31 57 43M108 31 75 43" stroke="#eef6fc" stroke-width="5"/>
+      <path d="M21 65Q29 49 55 57M18 82Q31 65 55 72M18 100Q35 80 55 89M20 119Q38 99 54 105
+               M111 65Q103 49 77 57M114 82Q101 65 77 72M114 100Q97 80 77 89M112 119Q94 99 78 105" stroke="#e0eef7" stroke-width="4" fill="none"/>
+      <path d="M51 99C51 82 82 79 92 105S81 131 62 123Q49 118 51 99Z" fill="#7797b7" stroke="none"/>
+    </g>
+    <!-- Ultrasound -->
+    <g transform="translate(121 17) rotate(4)">
+      <rect x="2" y="5" width="172" height="175" rx="11" fill="#a6bad0"/>
+      <rect width="172" height="175" rx="11" fill="url(#film)"/>
+      <rect x="10" y="10" width="152" height="146" rx="5" fill="#142e4e" stroke="none"/>
+      <path d="M75 27Q86 20 97 27L158 124Q86 175 14 124Z" fill="url(#scan)" stroke="none"/>
+      <path d="M21 28h12m-12 14h6M21 56h12M21 70h6" stroke="white" stroke-width="3"/>
+      <path d="M47 85Q71 105 103 95M33 110Q59 124 86 125" fill="none" stroke="#dde9f1" stroke-width="5"/>
+      <path d="M25 117Q51 138 87 133" stroke="#304b66" stroke-width="6" fill="none"/>
+    </g>
+    <!-- ECG strip -->
+    <g transform="translate(18 147) rotate(4)">
+      <rect y="4" width="145" height="72" rx="9" fill="#b5c5d6"/>
+      <rect width="145" height="72" rx="9" fill="white"/>
+      <path d="M20 9V63M40 9V63M60 9V63M80 9V63M100 9V63M120 9V63M9 19H136M9 37H136M9 55H136" stroke="#dce8f4" stroke-width="2"/>
+      <path d="M11 40H26L34 30 43 40H54L65 13 76 59 88 26 96 40H109L116 34 123 40H134" stroke="#119b93" stroke-width="6" fill="none"/>
+    </g>
+    <!-- Detail in the scan -->
+    <path d="M277 159 300 181" stroke-width="22"/>
+    <path d="M277 159 300 181" stroke="#adbed0" stroke-width="11"/>
+    <path d="M294 190Q289 185 295 179L306 168Q312 162 318 168L348 198Q361 211 347 224Q335 236 323 224Z" fill="#ff902c"/>
+    <path d="M303 186 330 216Q337 223 344 215" stroke="#d96a14" stroke-width="5" fill="none"/>
+    <path d="M313 174 341 201" stroke="#ffc276" stroke-width="5"/>
+    <circle cx="240" cy="114" r="63" fill="#26b5a9"/>
+    <circle cx="240" cy="114" r="51" fill="url(#lens)" stroke-width="4"/>
+    <g clip-path="url(#field)">
+      <path d="M167 114Q207 57 246 83T321 69M176 147Q208 108 249 136T315 130" stroke="#f3f9ff" stroke-width="7" fill="none"/>
+      <path d="M167 135Q208 82 251 109T304 90M182 161Q216 128 242 149T315 156" stroke="#4b6e86" stroke-width="6" fill="none"/>
+      <path d="M219 111C227 93 251 91 260 105S263 130 248 136C235 141 210 130 219 111Z" fill="#ff902c" stroke-width="5"/>
+      <path d="M230 111Q235 104 244 105" stroke="#ffda9b" stroke-width="4" fill="none"/>
+      <path d="M202 104Q208 85 225 80" stroke="white" stroke-width="6" fill="none"/>
+    </g>
+    <path d="M194 79Q207 62 228 58" stroke="#93eee3" stroke-width="4" fill="none"/>
+  </g>
+</svg>

@@ -4,7 +4,9 @@ date: 2026-05-01
 id: scaling26
 selected: true
 highlight_order: 4
-cover: /images/paper_images/scaling-law-logo.png
+cover: /images/paper_images/scaling26.svg
+cover_alt: "Losing detail through pixelation shifts the scaling curve. The model predicts how the loss will change as the dataset grows."
+cover_animated: true
 topics: [foundations]
 authors:
   - "Xing Han"

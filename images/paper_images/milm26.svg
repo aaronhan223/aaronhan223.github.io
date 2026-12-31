@@ -1,0 +1,95 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 360 240" id="still">
+  <title>Learning from the timing of lab tests</title>
+  <desc>Five samples with equal fill levels arrive at shorter intervals. The risk estimate rises as testing becomes more frequent.</desc>
+  <defs>
+    <linearGradient id="glass">
+      <stop stop-color="#e0ecf7"/><stop offset=".46" stop-color="#fafdff"/><stop offset="1" stop-color="#acc5db"/>
+    </linearGradient>
+    <linearGradient id="sample">
+      <stop stop-color="#51d3c4"/><stop offset=".7" stop-color="#26b5a9"/><stop offset="1" stop-color="#129389"/>
+    </linearGradient>
+    <linearGradient id="area">
+      <stop stop-color="#d5f4ee"/><stop offset=".58" stop-color="#d5f4ee"/><stop offset=".92" stop-color="#ffe1c1"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#168b89"/><stop offset=".52" stop-color="#168b89"/><stop offset=".9" stop-color="#f47713"/>
+    </linearGradient>
+    <g id="vial" stroke="#102744" stroke-width="5" stroke-linejoin="round">
+      <path d="M-15 2v62a15 15 0 0 0 30 0V2Z" fill="url(#glass)"/>
+      <rect x="-19" y="-5" width="38" height="15" rx="5" fill="#f6fbff"/>
+      <path d="M-14 4h27" fill="none" stroke="#b1c4d6" stroke-width="3"/>
+    </g>
+    <path id="liquid" d="M-12.5 32Q-7 35 0 32T12.5 32V64a12.5 12.5 0 0 1-25 0Z" fill="url(#sample)"/>
+    <g id="shine" fill="none" stroke-linecap="round">
+      <path d="M-7 21v36" stroke="#fff" stroke-width="4" opacity=".86"/>
+      <path d="M7 22h6M7 35h6M7 48h6" stroke="#102744" stroke-width="3"/>
+    </g>
+    <path id="trend" d="M30 83C77 83 116 81 144 79S192 77 223 68S263 57 281 46S314 25 330 13"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .trend { animation: trace 6s linear infinite; }
+      svg:not(:target) .fill, svg:not(:target) .point {
+        transform-box: fill-box;
+        transform-origin: center bottom;
+        animation: var(--arrival) 6s ease-in-out infinite;
+      }
+      .two { --arrival: second; }
+      .three { --arrival: third; }
+      .four { --arrival: fourth; }
+      .five { --arrival: fifth; }
+    }
+    @keyframes second {
+      0%, 22% { transform: scaleY(0); }
+      30%, 94% { transform: scaleY(1); }
+      100% { transform: scaleY(0); }
+    }
+    @keyframes third {
+      0%, 43% { transform: scaleY(0); }
+      51%, 94% { transform: scaleY(1); }
+      100% { transform: scaleY(0); }
+    }
+    @keyframes fourth {
+      0%, 59% { transform: scaleY(0); }
+      67%, 94% { transform: scaleY(1); }
+      100% { transform: scaleY(0); }
+    }
+    @keyframes fifth {
+      0%, 73% { transform: scaleY(0); }
+      81%, 94% { transform: scaleY(1); }
+      100% { transform: scaleY(0); }
+    }
+    @keyframes trace {
+      0%, 6% { clip-path: inset(0 90% 0 0); opacity: 1; }
+      30% { clip-path: inset(0 60% 0 0); }
+      51% { clip-path: inset(0 38% 0 0); }
+      67% { clip-path: inset(0 22% 0 0); }
+      81%, 94% { clip-path: inset(0); opacity: 1; }
+      100% { clip-path: inset(0); opacity: 0; }
+    }
+  </style>
+  <rect width="360" height="240" fill="white"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M28 51 11 34C-3 20 17 5 28 20 39 5 59 20 45 34Z" fill="#ff902c" stroke="#102744" stroke-width="4.5"/>
+    <path d="M13 31h9l4-7 6 13 4-6h8" stroke="white" stroke-width="3.5"/>
+    <text x="59" y="43" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#102744">Risk</text>
+    <use xlink:href="#trend" stroke="#c0cfdb" stroke-width="4" stroke-dasharray="6 9"/>
+    <g class="trend">
+      <path d="M30 83C77 83 116 81 144 79S192 77 223 68S263 57 281 46S314 25 330 13V93H30Z" fill="url(#area)"/>
+      <use xlink:href="#trend" stroke="url(#signal)" stroke-width="7"/>
+    </g>
+    <g stroke="#102744" stroke-width="4" fill="#26b5a9">
+      <circle cx="30" cy="83" r="8"/>
+      <circle class="point two" cx="144" cy="79" r="8"/>
+      <circle class="point three" cx="223" cy="68" r="8"/>
+      <circle class="point four" cx="281" cy="46" r="8" fill="#ff902c"/>
+      <circle class="point five" cx="330" cy="13" r="9" fill="#ff902c"/>
+    </g>
+    <path d="M12 217H354m-11-10 11 10-11 10M30 209v16m114-16v16m79-16v16m58-16v16m49-16v16" stroke="#102744" stroke-width="5"/>
+  </g>
+  <g transform="translate(30 111)"><use xlink:href="#vial"/><use xlink:href="#liquid"/><use xlink:href="#shine"/></g>
+  <g transform="translate(144 111)"><use xlink:href="#vial"/><use xlink:href="#liquid" class="fill two"/><use xlink:href="#shine"/></g>
+  <g transform="translate(223 111)"><use xlink:href="#vial"/><use xlink:href="#liquid" class="fill three"/><use xlink:href="#shine"/></g>
+  <g transform="translate(281 111)"><use xlink:href="#vial"/><use xlink:href="#liquid" class="fill four"/><use xlink:href="#shine"/></g>
+  <g transform="translate(330 111)"><use xlink:href="#vial"/><use xlink:href="#liquid" class="fill five"/><use xlink:href="#shine"/></g>
+</svg>

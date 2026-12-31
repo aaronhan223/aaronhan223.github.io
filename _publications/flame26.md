@@ -4,7 +4,9 @@ date: 2026-05-01
 id: flame26
 selected: true
 highlight_order: 2
-cover: /images/paper_images/FLAME-logo.png
+cover: /images/paper_images/flame26.svg
+cover_alt: "FLAME compresses each new task into a fixed memory while retaining knowledge from earlier tasks."
+cover_animated: true
 topics: [multimodal, healthcare]
 authors:
   - "Xing Han"

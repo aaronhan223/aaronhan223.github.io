@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="480" viewBox="0 0 360 240">
+  <title>Reconciling individual and population forecasts</title>
+  <desc>Individual forecasts in teal and orange combine to give the population forecast shown as a stack of the same two series.</desc>
+  <defs>
+    <linearGradient id="teal" x2=".6" y2="1">
+      <stop stop-color="#60dbca"/><stop offset="1" stop-color="#26b5a9"/>
+    </linearGradient>
+    <linearGradient id="apricot" x2=".65" y2="1">
+      <stop stop-color="#ffc266"/><stop offset="1" stop-color="#ff902c"/>
+    </linearGradient>
+    <g id="first">
+      <path d="M8 75C8 42 20 31 35 31C53 31 63 51 61 75Z" fill="#39516a"/>
+      <path d="M35 58C12 58 5 75 5 88Q5 92 9 92H61Q65 92 65 88C65 75 58 58 35 58Z" fill="url(#teal)"/>
+      <path d="M16 86Q17 75 24 73" fill="none" stroke="#b1f7e6" stroke-width="4"/>
+      <path d="M35 10Q60 10 56 37C54 51 46 62 35 62S15 51 14 37Q12 10 35 10Z" fill="#ffcfa2"/>
+      <path d="M11 37C8 18 19 6 35 6S60 18 59 34Q45 32 37 21Q26 34 11 37Z" fill="#39516a"/>
+      <g stroke="none" fill="#102744"><circle cx="27" cy="41" r="2.7"/><circle cx="43" cy="41" r="2.7"/></g>
+      <path d="M31 50Q35 54 39 50" fill="none" stroke-width="3"/>
+    </g>
+    <g id="second">
+      <path d="M35 58C12 58 5 75 5 88Q5 92 9 92H61Q65 92 65 88C65 75 58 58 35 58Z" fill="url(#apricot)"/>
+      <path d="M16 86Q17 75 24 73" fill="none" stroke="#ffde97" stroke-width="4"/>
+      <path d="M35 10Q60 10 56 37C54 51 46 62 35 62S15 51 14 37Q12 10 35 10Z" fill="#ca8965"/>
+      <path d="M14 37Q5 32 11 24Q7 15 18 13Q20 3 31 7Q40 0 47 10Q58 9 58 19Q68 26 56 37L50 28Q41 30 37 24Q30 31 23 27Z" fill="#31465b"/>
+      <g stroke="none" fill="#102744"><circle cx="27" cy="41" r="2.7"/><circle cx="43" cy="41" r="2.7"/></g>
+      <path d="M31 50Q35 54 39 50" fill="none" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="#fff"/>
+  <g stroke="#102744" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="#e4ebf1" stroke="none">
+      <ellipse cx="36" cy="106" rx="34" ry="5"/><ellipse cx="36" cy="226" rx="34" ry="5"/>
+      <ellipse cx="282" cy="103" rx="63" ry="6"/>
+    </g>
+    <use xlink:href="#first" x="2" y="10"/>
+    <use xlink:href="#second" x="2" y="130"/>
+    <use xlink:href="#first" x="215" y="7"/>
+    <use xlink:href="#second" x="279" y="7"/>
+    <!-- Separate signals and their aligned sum. -->
+    <path d="M78 71L102 44L128 54L154 30V90H78Z" fill="#b3ebe3" stroke="none"/>
+    <path d="M78 71L102 44L128 54L154 30" fill="none" stroke="#149e93" stroke-width="8"/>
+    <path d="M78 163L102 182L128 159L154 171V210H78Z" fill="#ffdfad" stroke="none"/>
+    <path d="M78 163L102 182L128 159L154 171" fill="none" stroke="#f8871c" stroke-width="8"/>
+    <path d="M78 90H156M78 210H156" fill="none"/>
+    <path d="M167 60Q182 60 182 77V169Q182 186 167 186M182 123H207M198 113L209 123L198 133" fill="none" stroke-width="6"/>
+    <path d="M225 155L263 148L303 135L343 123V216H225Z" fill="url(#apricot)"/>
+    <path d="M225 198L263 173L303 182L343 160V216H225Z" fill="url(#teal)"/>
+  </g>
+</svg>

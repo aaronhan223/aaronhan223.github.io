@@ -4,7 +4,9 @@ date: 2026-04-01
 id: mmfm26
 selected: true
 highlight_order: 1
-cover: /images/paper_images/MERGE-logo.png
+cover: /images/paper_images/mmfm26.svg
+cover_alt: "Signals can overlap, carry unique information, or reveal a pattern only together. MERGE routes each case to a different expert."
+cover_animated: true
 topics: [multimodal, healthcare]
 authors:
   - "Xing Han"

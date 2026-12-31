@@ -3,7 +3,9 @@ title: "MILM: Large Language Models for Multimodal Irregular Time Series with In
 date: 2027-01-01
 id: milm26
 selected: true
-cover: /images/paper_images/milm-logo.png
+cover: /images/paper_images/milm26.svg
+cover_alt: "Even with the lab values hidden, shorter intervals between tests can signal a change in patient risk."
+cover_animated: true
 topics: [multimodal, sequences, healthcare]
 authors:
   - "Hsing-Huan Chung"

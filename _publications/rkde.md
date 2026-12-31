@@ -3,7 +3,9 @@ title: "Designing Robust Transformers using Robust Kernel Density Estimation"
 date: 2023-12-01
 id: rkde
 selected: true
-cover: /images/paper_images/RKDE-logo.png
+cover: /images/paper_images/rkde.svg
+cover_alt: "As a corrupted observation loses influence, attention shifts back to the cluster of reliable observations."
+cover_animated: true
 topics: [trustworthy, foundations]
 authors:
   - "Xing Han"

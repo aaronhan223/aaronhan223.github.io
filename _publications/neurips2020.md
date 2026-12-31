@@ -3,7 +3,8 @@ title: "Certified Monotonic Neural Networks"
 date: 2020-12-01
 id: neurips2020
 selected: true
-cover: /images/paper_images/monotonic_nn.png
+cover: /images/paper_images/neurips2020.svg
+cover_alt: "A certificate verifies that increasing a chosen input can never lower the prediction when the other inputs stay fixed."
 topics: [trustworthy, foundations]
 authors:
   - "Xingchao Liu"

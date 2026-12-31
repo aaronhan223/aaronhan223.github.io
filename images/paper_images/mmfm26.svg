@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>Routing information to three specialized experts</title>
+  <desc>Matching signals, a signal from just one source, and two complementary puzzle pieces each travel to a different expert.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .packet { animation: route 6s ease-in-out var(--delay) infinite; }
+      svg:not(:target) .expert { animation: receive 6s ease-in-out var(--delay) infinite; }
+      svg:not(:target) .piece { animation: join 6s ease-in-out infinite; }
+    }
+    @keyframes route {
+      0%, 4% { transform: translateX(-55px); opacity: 0; }
+      7%, 21% { opacity: 1; }
+      24%, 100% { transform: translateX(56px); opacity: 0; }
+    }
+    @keyframes receive {
+      0%, 19%, 32%, 100% { transform: translateY(0); }
+      24% { transform: translateY(-6px); }
+      28% { transform: translateY(1px); }
+    }
+    @keyframes join {
+      0%, 50%, 100% { transform: translateX(9px); }
+      67%, 90% { transform: translateX(0); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="shell" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#d8e4ee"/>
+    </linearGradient>
+    <g id="head" stroke="#102744" stroke-width="4.5" stroke-linejoin="round">
+      <path d="M0-15V-25" stroke-linecap="round"/>
+      <circle cy="-27" r="5.5" fill="currentColor"/>
+      <rect x="-37" y="-8" width="74" height="25" rx="9" fill="currentColor"/>
+      <rect x="-30" y="-20" width="60" height="47" rx="16" fill="url(#shell)"/>
+      <rect x="-23" y="-11" width="46" height="26" rx="11" fill="#102744" stroke-width="2"/>
+      <path d="M-10-2V5M10-2V5" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="lane">
+      <path d="M133 12H259M248 2l11 10-11 10" stroke="#54718a" stroke-width="4.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="312" cy="31" rx="28" ry="4" fill="#e3ebf1"/>
+    </g>
+    <g id="monitor" stroke="#102744" stroke-width="4.5" stroke-linejoin="round">
+      <rect x="-24" y="-22" width="48" height="44" rx="9" fill="currentColor"/>
+      <path d="M-16 2H-9L-4-10 3 11 8 2H16" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#102744" text-anchor="middle">
+    <g transform="translate(0 43)" style="--delay:0s">
+      <use href="#monitor" x="30" color="#72ded1"/><use href="#monitor" x="91" color="#ffbf78"/>
+      <text x="194" y="-3">Shared</text><use href="#lane"/>
+      <g class="packet"><circle cx="186" cy="12" r="8" fill="#26b5a9" stroke="white" stroke-width="2"/><circle cx="202" cy="12" r="8" fill="#ff902c" stroke="white" stroke-width="2"/></g>
+      <g class="expert"><use href="#head" x="312" color="#52dac8"/></g>
+    </g>
+    <g transform="translate(0 121)" style="--delay:-4s">
+      <rect x="6" y="-22" width="48" height="44" rx="9" fill="#eef4fa" stroke="#91a7bd" stroke-width="4"/>
+      <path d="M18 0H42" stroke="#91a7bd" stroke-width="4" stroke-linecap="round"/>
+      <use href="#monitor" x="91" color="#ffbf78"/>
+      <text x="194" y="-3">Unique</text><use href="#lane"/>
+      <g class="packet"><circle cx="194" cy="12" r="9" fill="#ff902c" stroke="white" stroke-width="2"/></g>
+      <g class="expert"><use href="#head" x="312" color="#ffad4e"/></g>
+    </g>
+    <g transform="translate(0 199)" style="--delay:-2s">
+      <g stroke="#102744" stroke-width="4.5" stroke-linejoin="round">
+        <path d="M9-19H56V-8C74-19 74 19 56 8V21H9Z" fill="#51cebd"/>
+        <path class="piece" d="M56-19H104V21H56V8C74 19 74-19 56-8Z" fill="#ffac54"/>
+      </g>
+      <text x="194" y="-3">Synergy</text><use href="#lane"/>
+      <g class="packet" stroke="white" stroke-width="2"><path fill="#648de6" d="m194 0 12 12-12 12-12-12Z"/></g>
+      <g class="expert"><use href="#head" x="312" color="#85b9ff"/></g>
+    </g>
+  </g>
+</svg>

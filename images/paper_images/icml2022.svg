@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="480" viewBox="0 0 360 240">
+  <title>Training across different neural architectures</title>
+  <desc>A laptop and phone run networks of different shapes and exchange feature representations through a shared server.</desc>
+  <defs>
+    <linearGradient id="shell" x2="0" y2="1">
+      <stop stop-color="#f8fafc"/><stop offset="1" stop-color="#afbdce"/>
+    </linearGradient>
+    <linearGradient id="cloud" x2="0" y2="1">
+      <stop stop-color="#f4fcff"/><stop offset="1" stop-color="#cee6f6"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#65dece"/><stop offset="1" stop-color="#12ab9d"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffbf63"/><stop offset="1" stop-color="#ff8823"/>
+    </linearGradient>
+    <circle id="neuron" r="9.5" stroke-width="3.8"/>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="104" cy="223" rx="98" ry="8" fill="#e3ebf2"/>
+  <ellipse cx="293" cy="223" rx="62" ry="7" fill="#e3ebf2"/>
+  <g stroke="#102744" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Local architectures exchange representations through the server. -->
+    <g fill="none" stroke-width="5">
+      <path d="M55 89V67Q55 47 76 47H110m-10-10 10 10-10 10" stroke="#109b91"/>
+      <path d="M109 67H91Q77 67 77 80V91m-10-10 10 10 10-10" stroke="#109b91"/>
+      <path d="M311 73V55Q311 36 291 36H250m10-10-10 10 10 10" stroke="#f4801b"/>
+      <path d="M252 56H274Q288 56 288 71V74m-10-10 10 10 10-10" stroke="#f4801b"/>
+    </g>
+    <path d="M142 85a24 24 0 0 1-4-47 34 34 0 0 1 65-6 20 20 0 0 1 29 18A18 18 0 0 1 224 85Z" fill="url(#cloud)"/>
+    <path d="M148 38Q154 17 174 19" fill="none" stroke="white" stroke-width="6"/>
+    <g stroke-width="3">
+      <rect x="147" y="51" width="13" height="19" rx="3" fill="url(#sun)"/>
+      <rect x="167" y="34" width="13" height="36" rx="3" fill="url(#sea)"/>
+      <rect x="187" y="43" width="13" height="27" rx="3" fill="url(#sun)"/>
+      <rect x="207" y="55" width="13" height="15" rx="3" fill="url(#sea)"/>
+    </g>
+    <!-- Laptop, with a 2–3–2 network. -->
+    <rect x="21" y="102" width="169" height="109" rx="11" fill="url(#shell)"/>
+    <rect x="31" y="112" width="149" height="89" rx="4" stroke-width="3" fill="#effbfb"/>
+    <g stroke="#487a89" stroke-width="3" fill="none">
+      <path d="M52 137L105 126 158 137 105 157 52 137 105 187 158 137M52 176 105 126 158 176 105 157 52 176 105 187 158 176"/>
+    </g>
+    <g fill="url(#sea)">
+      <use xlink:href="#neuron" x="52" y="137"/><use xlink:href="#neuron" x="52" y="176"/>
+      <use xlink:href="#neuron" x="105" y="126"/><use xlink:href="#neuron" x="105" y="157"/><use xlink:href="#neuron" x="105" y="187"/>
+      <use xlink:href="#neuron" x="158" y="137"/><use xlink:href="#neuron" x="158" y="176"/>
+    </g>
+    <path d="M6 208H205L201 215Q197 222 188 222H23Q14 222 10 215Z" fill="url(#shell)"/>
+    <path d="M89 209H122" stroke-width="7"/>
+    <!-- Phone, with a smaller vertical network. -->
+    <rect x="241" y="86" width="103" height="136" rx="17" fill="url(#shell)"/>
+    <rect x="249" y="94" width="87" height="120" rx="10" fill="#fff7e9" stroke-width="3"/>
+    <path d="M276 94h33l-4 6h-25Z" fill="#102744"/>
+    <path d="M266 119L276 157 319 119 309 157 266 119M276 157 293 192 309 157" stroke="#a56a36" stroke-width="3" fill="none"/>
+    <g fill="url(#sun)">
+      <use xlink:href="#neuron" x="266" y="119"/><use xlink:href="#neuron" x="319" y="119"/>
+      <use xlink:href="#neuron" x="276" y="157"/><use xlink:href="#neuron" x="309" y="157"/>
+      <use xlink:href="#neuron" x="293" y="192"/>
+    </g>
+  </g>
+</svg>

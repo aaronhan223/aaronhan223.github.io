@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 360 240">
+  <title>What if one piece of evidence changed?</title>
+  <desc>An agent compares two versions of a case. Changing one finding leads the agent to reconsider the answer.</desc>
+  <defs>
+    <linearGradient id="metal" x2=".15" y2="1">
+      <stop stop-color="white"/><stop offset=".6" stop-color="#e1eff7"/><stop offset="1" stop-color="#acc3d9"/>
+    </linearGradient>
+    <g id="case">
+      <rect x="-46" y="-60" width="92" height="120" rx="10" fill="currentColor"/>
+      <rect x="-38" y="-51" width="76" height="101" rx="5" fill="#fff" stroke-width="3"/>
+      <rect x="-20" y="-66" width="40" height="22" rx="6" fill="url(#metal)" stroke-width="4"/>
+      <path d="M-23-26h44M-23-11H6" stroke="#6f89a0"/>
+      <circle cy="20" r="19" fill="currentColor" stroke="none"/>
+    </g>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <ellipse cx="180" cy="221" rx="131" ry="10" fill="#e0ebf4"/>
+  <g stroke="#102744" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M47 77Q107-15 180 36Q245-12 315 77" fill="none" stroke-dasharray="8 12" stroke="#6091b5"/>
+    <path d="M294 71 315 77 317 56" fill="none" stroke="#6091b5"/>
+    <rect x="108" y="8" width="144" height="47" rx="23" fill="#e6f4fe" stroke="none"/>
+    <text x="180" y="41" text-anchor="middle" fill="#102744" font-family="Arial, sans-serif" font-size="28" font-weight="bold" stroke="none">What if?</text>
+    <path d="M128 217Q124 167 159 149H201Q236 167 232 217Z" fill="url(#metal)"/>
+    <path d="M180 176v22m-11-11h22" stroke="#1aab9e" stroke-width="8"/>
+    <g transform="translate(180 117) rotate(5)">
+      <path d="M0-35V-51"/><circle cy="-52" r="9" fill="#ff9c36"/>
+      <rect x="-70" y="-17" width="140" height="42" rx="12" fill="#4fcfbe"/>
+      <rect x="-57" y="-41" width="114" height="89" rx="29" fill="url(#metal)"/>
+      <rect x="-46" y="-25" width="92" height="55" rx="20" fill="#102744" stroke="none"/>
+      <path d="M-23-4v12M20-4v12" stroke-width="11" stroke="#68ead8"/>
+      <path d="M-29-13l12-5" stroke-width="3" stroke="#68ead8"/>
+    </g>
+    <g transform="translate(62 153) rotate(-10)" color="#ff9947">
+      <use href="#case"/>
+      <path d="M-8 12 8 28M8 12-8 28" stroke="white"/>
+      <rect x="32" y="14" width="24" height="31" rx="10" fill="url(#metal)"/>
+    </g>
+    <g transform="translate(298 153) rotate(10)" color="#24b9a7">
+      <use href="#case"/>
+      <path d="m-10 20 7 8 13-16" stroke="white" fill="none"/>
+      <rect x="-56" y="14" width="24" height="31" rx="10" fill="url(#metal)"/>
+    </g>
+  </g>
+</svg>

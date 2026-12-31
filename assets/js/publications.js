@@ -42,12 +42,70 @@
             const group = document.getElementById(link.hash.slice(1));
             link.hidden = group.hidden = !group.querySelector('.publication-item:not([hidden])');
         });
+        updateMotion();
         // Let Bootstrap initialize from the page's data-offset before refreshing.
         const scrollspy = window.jQuery?.(document.body).data('bs.scrollspy');
         if (scrollspy) scrollspy.refresh();
         const label = active.firstChild.textContent.trim();
         filters.querySelector('[role="status"]').textContent = label + ', ' + count + ' results';
         return active;
+    }
+
+    // A static SVG fragment also works without JavaScript and with reduced motion.
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const switches = section.querySelectorAll('.publication-motion');
+    const preview = section.querySelector('.publication-preview');
+    const largeFigure = preview.querySelector('img');
+    let motion = true;
+    let currentFigure;
+
+    function updateMotion() {
+        const playing = motion && !reducedMotion.matches;
+        section.classList.toggle('motion-off', !playing);
+        const hasAnimations = section.querySelector('.publication-item:not([hidden]) img[data-animated]');
+        switches.forEach(control => {
+            const relevant = preview.contains(control) ? currentFigure?.hasAttribute('data-animated') : hasAnimations;
+            control.hidden = reducedMotion.matches || !relevant;
+            control.setAttribute('aria-checked', String(playing));
+        });
+        section.querySelectorAll('img[data-animated]').forEach(img => {
+            const src = img.src.split('#')[0] + (playing ? '' : '#still');
+            if (img.src !== src) img.src = src;
+        });
+        if (currentFigure) largeFigure.src = currentFigure.src;
+    }
+
+    switches.forEach(control => control.addEventListener('click', () => {
+        motion = !motion;
+        updateMotion();
+    }));
+    reducedMotion.addEventListener('change', updateMotion);
+
+    if (preview.showModal) {
+        section.querySelectorAll('.figure-link').forEach(link => {
+            link.addEventListener('click', event => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                currentFigure = link.querySelector('img');
+                preview.querySelector('h2').textContent = link.closest('article').querySelector('.publication-title').textContent;
+                preview.querySelector('p').textContent = currentFigure.alt;
+                updateMotion();
+                preview.showModal();
+            });
+        });
+        preview.querySelector('.close').addEventListener('click', () => preview.close());
+        preview.addEventListener('click', event => {
+            if (event.target !== preview) return;
+            const rect = preview.getBoundingClientRect();
+            if (event.clientX < rect.left || event.clientX > rect.right ||
+                event.clientY < rect.top || event.clientY > rect.bottom) preview.close();
+        });
+        preview.addEventListener('close', () => {
+            // A queued close event can arrive after the next figure has opened.
+            if (preview.open) return;
+            currentFigure = null;
+            largeFigure.removeAttribute('src');
+        });
     }
 
     filters.hidden = false;

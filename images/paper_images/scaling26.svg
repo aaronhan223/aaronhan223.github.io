@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="720" height="480" viewBox="0 0 360 240">
+  <title>How data quality changes scaling laws</title>
+  <desc>A clear mountain scene becomes pixelated. The projected orange curve approaches a higher loss floor than the original teal curve as the dataset grows.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      svg:not(:target) .source {
+        stroke-dasharray: 350;
+        animation: fit 6s ease-in-out infinite;
+      }
+      svg:not(:target) .arrow { animation: shift 6s ease-in-out infinite; }
+      svg:not(:target) .pixels { animation: pixelate 6s ease-in-out infinite; }
+      svg:not(:target) .trace {
+        stroke-dasharray: 350;
+        animation: project 6s ease-in-out infinite;
+      }
+      svg:not(:target) .tip { animation: appear 6s ease-in-out infinite; }
+    }
+    @keyframes fit {
+      0%, 100% { stroke-dashoffset: 350; }
+      22%, 93% { stroke-dashoffset: 0; }
+      0%, 93% { opacity: 1; }
+      98%, 100% { opacity: 0; }
+    }
+    @keyframes shift {
+      0%, 15%, 100% { transform: translateX(-6px); opacity: .5; }
+      28%, 89% { transform: translateX(3px); opacity: 1; }
+    }
+    @keyframes pixelate {
+      0%, 21%, 100% { opacity: .22; }
+      36%, 90% { opacity: 1; }
+    }
+    @keyframes project {
+      0%, 34% { stroke-dashoffset: 350; }
+      66%, 100% { stroke-dashoffset: 0; }
+      0%, 34%, 88% { opacity: 1; }
+      98%, 100% { opacity: 0; }
+    }
+    @keyframes appear {
+      0%, 59%, 98%, 100% { opacity: 0; }
+      64%, 88% { opacity: 1; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#9fd8fa"/><stop offset="1" stop-color="#ecf9ff"/>
+    </linearGradient>
+    <mask id="projection" maskUnits="userSpaceOnUse" x="30" y="22" width="320" height="128">
+      <path class="trace" d="M58 53C80 103 157 131 321 131" fill="none" stroke="white" stroke-width="20"/>
+    </mask>
+  </defs>
+  <rect width="360" height="240" fill="white"/>
+  <g fill="#102744" font-family="Arial, sans-serif" font-size="23" font-weight="bold">
+    <text x="10" y="31">Loss</text>
+    <text x="231" y="230">Data size</text>
+  </g>
+  <g stroke="#102744" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.5">
+    <!-- The same scene before and after a lossy change in resolution. -->
+    <rect x="100" y="11" width="94" height="72" rx="9" fill="url(#sky)"/>
+    <circle cx="127" cy="34" r="11" fill="#ffbe4f" stroke="none"/>
+    <path d="M103 65L130 43L152 60L175 42L191 56V76H103Z" fill="#7298b7" stroke="none"/>
+    <path d="M115 78L155 26L192 76V78Z" fill="#315470" stroke="none"/>
+    <path d="M139 47L155 26L168 44L159 42L154 48L148 43Z" fill="#fff" stroke="none"/>
+    <path d="M103 59Q126 58 144 68Q167 55 191 58V75Q191 80 184 80H109Q103 80 103 75Z" fill="#4fc4ab" stroke="none"/>
+    <path d="M104 73Q132 57 191 76Q191 80 184 80H109Q104 80 104 73" fill="#10968e" stroke="none"/>
+    <rect x="100" y="11" width="94" height="72" rx="9" fill="none"/>
+    <path class="arrow" d="M209 46H238M226 34L239 46L226 58" fill="none" stroke-width="6.5"/>
+    <g class="pixels">
+      <rect x="255" y="11" width="94" height="72" rx="9" fill="#b6e1f6"/>
+      <g stroke="none">
+        <path d="M269 23H290V44H269Z" fill="#ffbe4f"/>
+        <path d="M258 55H269V45H291V55H334V44H345V76H258Z" fill="#7298b7"/>
+        <path d="M280 76V56H291V45H302V34H323V45H334V56H345V76Z" fill="#315470"/>
+        <path d="M291 45V34H302V23H313V34H323V45H313V40H302V45Z" fill="#fff"/>
+        <path d="M258 56H280V66H313V56H346V77H258Z" fill="#ffbc59"/>
+        <path d="M258 68H302V73H346V80H258Z" fill="#ff902c"/>
+      </g>
+      <rect x="255" y="11" width="94" height="72" rx="9" fill="none"/>
+    </g>
+    <!-- The two illustrative learning curves have different limiting losses. -->
+    <path d="M30 57V194H339M19 65L30 49L41 65M329 183L344 194L329 205" fill="none"/>
+    <g fill="none" stroke-width="8.5">
+      <path d="M58 94C77 157 152 172 321 172" stroke="#cbefe9"/>
+      <path class="source" d="M58 94C77 157 152 172 321 172" stroke="#13a89a"/>
+      <path d="M58 53C80 103 157 131 321 131" mask="url(#projection)" stroke="#ff8820" stroke-dasharray="14 15"/>
+    </g>
+    <circle cx="321" cy="172" r="7.5" fill="#26b5a9" stroke-width="4"/>
+    <circle class="tip" cx="321" cy="131" r="7.5" fill="#ff902c" stroke-width="4"/>
+  </g>
+</svg>

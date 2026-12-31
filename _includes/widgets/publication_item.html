@@ -3,9 +3,17 @@
          {% if item.highlight_order %}data-highlight-order="{{ item.highlight_order }}"{% endif %}
          data-topics="{{ item.topics | join: ' ' }}"{% if item.selected %} data-selected{% elsif include.compact %} hidden{% endif %}>
     <div class="row no-gutters p-3">
-        <div class="publication-cover col-md-3 col-xl-2 pr-md-3">
+        <div class="publication-cover col-md-3 col-xl-2 pr-md-3{% if item.selected %} publication-demo{% endif %}">
             {%- if item.cover -%}
-            <img src="{{ item.cover | relative_url }}" alt="{{ item.cover_alt | escape }}" loading="lazy" class="w-100 rounded-sm">
+            {%- if item.selected -%}
+            <a href="{{ item.cover | relative_url }}" class="figure-link" aria-label="Enlarge figure for {{ item.title | escape }}">
+            {%- endif -%}
+            <img src="{{ item.cover | relative_url }}{% if item.cover_animated %}#still{% endif %}" alt="{{ item.cover_alt | escape }}"
+                 {% if item.cover_animated %}data-animated{% endif %} loading="lazy" class="w-100 rounded-sm"{% if item.selected %} width="720" height="480"{% endif %}>
+            {%- if item.selected -%}
+                <i class="fas fa-expand" aria-hidden="true"></i>
+            </a>
+            {%- endif -%}
             {%- else -%}
             {%- assign pub_id = item.id | default: item.path | default: item.title | slugify -%}
             <svg class="bubble-visual-hash w-100 rounded-sm d-none d-md-block" aria-hidden="true" data-bubble-visual-hash="{{ pub_id }}" viewBox="0 0 300 200"></svg>
@@ -16,7 +24,7 @@
                 {%- if item.highlight_order -%}
                 <span class="publication-highlight" style="--highlight-delay: {{ item.highlight_order | minus: 1 | times: 300 }}ms">Highlight</span>
                 {% endif -%}
-                {{ item.title }}
+                <span class="publication-title">{{ item.title }}</span>
             </h3>
             <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
             <p class="mt-0 mb-0 small">{{item.pub_pre}}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} {{ item.pub_last }}</p>

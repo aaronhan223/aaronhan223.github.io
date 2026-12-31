@@ -3,7 +3,8 @@ title: "Counterfactual Self-Evolving Agents for Evidence-Grounded Reasoning"
 date: 2026-09-26
 id: evomed26
 selected: true
-cover: /images/paper_images/CF-Evolve-logo.png
+cover: /images/paper_images/evomed26.svg
+cover_alt: "An agent checks how changing a single piece of evidence could change its decision."
 topics: [agents, healthcare, trustworthy]
 authors:
   - "Xing Han"

@@ -2,6 +2,7 @@
     <div class="publication-views">
         <a href="?pubs=selected#publications" data-view="selected">Selected Publications</a>
         <a href="?pubs=all#publications" data-view="all">All Publications</a>
+        <button type="button" class="publication-motion" role="switch" aria-checked="true" hidden>Motion</button>
     </div>
     <div class="publication-topics" role="group" aria-label="Browse all publications by topic">
         {% for topic in site.data.publication_topics %}
@@ -14,7 +15,16 @@
     </div>
     <span class="sr-only" role="status"></span>
 </nav>
+<dialog class="publication-preview" aria-labelledby="figure-heading" aria-describedby="figure-description">
+    <div class="d-flex align-items-start">
+        <h2 class="h5 mb-0" id="figure-heading"></h2>
+        <button type="button" class="close ml-3" aria-label="Close figure" autofocus>&times;</button>
+    </div>
+    <img alt="">
+    <p class="mb-0" id="figure-description"></p>
+    <button type="button" class="publication-motion mt-2" role="switch" aria-checked="true" hidden>Motion</button>
+</dialog>
 <noscript>
     <h2 class="h6 p-3 mb-0">{% if include.default_view == 'selected' %}Selected Publications{% else %}All Publications{% endif %}</h2>
 </noscript>
-<script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/publications.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
