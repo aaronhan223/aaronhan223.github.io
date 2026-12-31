@@ -4,6 +4,21 @@
     const views = Array.from(filters.querySelectorAll('[data-view]'));
     const papers = section.querySelectorAll('.publication-item');
     const years = section.querySelectorAll('#navbar-year a');
+    const highlights = section.querySelector('.publication-highlights');
+    const ranked = Array.from(section.querySelectorAll('[data-highlight-order]'))
+        .sort((a, b) => a.dataset.highlightOrder - b.dataset.highlightOrder);
+
+    // Move the same cards back to their chronological slots for All and topic views.
+    function positionHighlights(selected) {
+        if (selected && !highlights.children.length) {
+            highlights.append(...ranked);
+        } else if (!selected && highlights.children.length) {
+            ranked.forEach(paper => {
+                const slot = section.querySelector(`[data-highlight-slot="${paper.dataset.highlightOrder}"]`);
+                slot.after(paper);
+            });
+        }
+    }
 
     function showView() {
         const requested = new URLSearchParams(location.search).get('pubs');
@@ -14,6 +29,7 @@
 
         views.forEach(link => link.removeAttribute('aria-current'));
         active.setAttribute('aria-current', 'true');
+        positionHighlights(view === 'selected');
         // A topic always searches the entire collection, including unselected papers.
         papers.forEach(paper => {
             const matches = view === 'all' || (view === 'selected'

@@ -3,6 +3,7 @@ title: "FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task L
 date: 2026-05-01
 id: flame26
 selected: true
+highlight_order: 2
 cover: /images/paper_images/FLAME-logo.png
 topics: [multimodal, healthcare]
 authors:

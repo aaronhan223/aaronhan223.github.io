@@ -3,6 +3,7 @@ title: "On the Invariance and Generality of Neural Scaling Laws"
 date: 2026-05-01
 id: scaling26
 selected: true
+highlight_order: 4
 cover: /images/paper_images/scaling-law-logo.png
 topics: [foundations]
 authors:

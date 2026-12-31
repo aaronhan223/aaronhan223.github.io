@@ -3,6 +3,7 @@ title: "WATCH: Adaptive Monitoring for AI Deployments via Weighted-Conformal Mar
 date: 2025-07-01
 id: watch25
 selected: true
+highlight_order: 5
 cover: /images/paper_images/WATCH-logo.png
 topics: [trustworthy]
 authors:

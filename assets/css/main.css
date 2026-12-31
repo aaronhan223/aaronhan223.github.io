@@ -133,6 +133,18 @@ div.lazy {
     gap: .5rem;
 }
 
+.publication-item .publication-star {
+    display: none;
+}
+
+.publication-highlights .publication-star {
+    display: inline-block;
+    color: #b77906;
+    font-size: .8em;
+    vertical-align: .08em;
+    margin-right: .4em;
+}
+
 .publication-tldr {
     font-size: .9rem;
     line-height: 1.45;
@@ -193,7 +205,8 @@ div.lazy {
     outline-offset: 2px;
 }
 
-#publications > .publication-item {
+#publications > .publication-item,
+#publications > .publication-highlights > .publication-item {
     border-top: 1px solid #edf0f3;
 }
 

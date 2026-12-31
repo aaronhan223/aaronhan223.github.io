@@ -15,10 +15,14 @@ body_attr: >-
     </div>
     <div class="row">
         <div class="col-12 col-lg-10">
+            <div class="publication-highlights"></div>
             {% for year in pubs_by_year %}
             <section class="publication-year" id="year-{{ year.name }}">
                 <h2 class="pt-4">{{ year.name }}</h2>
                 {% for item in year.items %}
+                    {% if item.highlight_order %}
+                        <template data-highlight-slot="{{ item.highlight_order }}"></template>
+                    {% endif %}
                     {% include widgets/publication_item.html item=item %}
                 {% endfor %}
             </section>

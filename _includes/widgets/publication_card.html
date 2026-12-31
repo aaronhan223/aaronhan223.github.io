@@ -1,8 +1,18 @@
 <section id="publications" class="my-3 bg-white shadow-sm rounded-xl" aria-label="Publications">
     {% include widgets/publication_filters.html default_view="selected" %}
     {% assign publications = site.publications | sort: "date" | reverse %}
+    {% assign highlights = publications | where_exp: "paper", "paper.highlight_order" | sort: "highlight_order" %}
+    <div class="publication-highlights">
+        {% for item in highlights %}
+            {% include widgets/publication_item.html item=item compact=true %}
+        {% endfor %}
+    </div>
     {% for item in publications %}
-        {% include widgets/publication_item.html item=item compact=true %}
+        {% if item.highlight_order %}
+            <template data-highlight-slot="{{ item.highlight_order }}"></template>
+        {% else %}
+            {% include widgets/publication_item.html item=item compact=true %}
+        {% endif %}
     {% endfor %}
     <div class="p-3 text-right">
         <a href="{{ '/publications/' | relative_url }}">All publications by year <i class="fas fa-angle-double-right" aria-hidden="true"></i></a>
