@@ -139,25 +139,34 @@ div.lazy {
 
 .publication-highlights .publication-highlight {
     display: inline-block;
-    margin-right: .25em;
-    color: #cf142b;
-    font-size: .8em;
+    margin-right: .3em;
+    padding: .12em .48em .17em;
+    border: 1px solid #ff9b9f;
+    border-radius: .4em;
+    background-color: #fff7f7;
+    color: #e5000b;
+    font-size: .76em;
     font-weight: 700;
-    font-style: italic;
-    vertical-align: .08em;
+    line-height: 1.1;
+    vertical-align: .1em;
 }
 
 @media (prefers-reduced-motion: no-preference) {
     .publication-highlights .publication-highlight {
-        animation: publication-wave 5s ease-in-out var(--highlight-delay) infinite;
+        /* Sweep the glow and its bright lower edge together, behind the text. */
+        background-image:
+            linear-gradient(108deg, transparent 36%, #ff233336 48%, #fff 51%, #ff23331a 54%, transparent 63%),
+            linear-gradient(90deg, transparent 34%, #ff0015 48%, #ff0015 52%, transparent 66%);
+        background-size: 240% 100%, 240% 2px;
+        background-repeat: no-repeat;
+        background-position: 100% 100%;
+        animation: highlight-sweep 2.8s ease-in-out var(--highlight-delay) infinite;
     }
 }
 
-@keyframes publication-wave {
-    0%, 18%, 100% { transform: none; }
-    5% { transform: translateY(-2px) rotate(-2deg); }
-    10% { transform: rotate(1deg); }
-    14% { transform: translateY(-1px); }
+@keyframes highlight-sweep {
+    0% { background-position: 100% 100%; }
+    60%, 100% { background-position: 0% 100%; }
 }
 
 .publication-tldr {
