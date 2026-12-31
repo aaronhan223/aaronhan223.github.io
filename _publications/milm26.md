@@ -1,7 +1,9 @@
 ---
 title: "MILM: Large Language Models for Multimodal Irregular Time Series with Informative Sampling"
-date: 2026-05-01
+date: 2027-01-01
 id: milm26
+selected: true
+cover: /images/paper_images/milm-logo.png
 authors:
   - "Hsing-Huan Chung"
   - "Shijun Li"
@@ -9,7 +11,7 @@ authors:
   - "Xing Han"
   - "Suchi Saria"
   - "Joydeep Ghosh"
-pub: "Preprint"
+pub: "International Conference on Learning Representations (ICLR) 2027"
 abstract: "Encodes irregular multimodal clinical series as time-ordered XML triplets and fine-tunes an LLM in two stages, starting from value-redacted data, so the model learns from when and what clinicians choose to measure rather than recorded values alone."
 links:
   Arxiv:
