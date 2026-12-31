@@ -2,6 +2,7 @@
 title: "MINT: Multimodal Instruction Tuning with Multimodal Interaction Grouping"
 date: 2025-06-01
 id: mint25
+topics: [multimodal]
 authors:
   - "Xiaojun Shan*"
   - "Qi Cao*"

@@ -90,3 +90,158 @@ div.lazy {
     font-family: Source Code Pro, monospace;
 }
 
+
+/* Publication views and research topics */
+#publications, .publication-year {
+    scroll-margin-top: 4.5rem;
+}
+
+.publication-views, .publication-topics, .publication-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.publication-views {
+    padding: 0 1rem;
+    gap: 1.5rem;
+    border-bottom: 1px solid #e5e9ed;
+}
+
+.publication-views a {
+    padding: .85rem 0 .7rem;
+    border-bottom: 3px solid transparent;
+    color: #536171;
+    font-weight: 700;
+}
+
+.publication-views a:hover, .publication-views a[aria-current] {
+    color: #075fae;
+    border-color: currentColor;
+    text-decoration: none;
+}
+
+.publication-filters a span {
+    margin-left: .3em;
+    font-size: .87em;
+    font-weight: 400;
+    font-variant-numeric: lining-nums tabular-nums;
+}
+
+.publication-topics {
+    padding: .85rem 1rem;
+    gap: .5rem;
+}
+
+.publication-meta {
+    gap: .35rem;
+    margin-top: .45rem;
+}
+
+.publication-meta .abstract-links {
+    margin-right: .35rem;
+}
+
+[data-view="multimodal"]  { --ink: #165893; --tint: #e7f2ff; }
+[data-view="agents"]      { --ink: #69429e; --tint: #f2ebff; }
+[data-view="trustworthy"] { --ink: #116655; --tint: #def5ef; }
+[data-view="foundations"] { --ink: #855014; --tint: #fff2d9; }
+[data-view="sequences"]   { --ink: #3d507e; --tint: #e9edf9; }
+[data-view="healthcare"]  { --ink: #973950; --tint: #fcebf0; }
+
+.publication-topic {
+    display: inline-block;
+    padding: .22rem .55rem;
+    border-radius: .45rem;
+    color: var(--ink, #3e5364);
+    background: var(--tint, #edf3f7);
+    font-size: .78rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.publication-topics .publication-topic {
+    padding: .4rem .72rem;
+    font-size: .85rem;
+}
+
+.publication-topic:hover {
+    color: var(--ink, #3e5364);
+    box-shadow: inset 0 0 0 1px currentColor;
+    text-decoration: none;
+}
+
+.publication-topic[aria-current] {
+    color: white;
+    background: var(--ink, #3e5364);
+}
+
+.publication-filters a:focus-visible, .publication-topic:focus-visible {
+    outline: 2px solid #125da1;
+    outline-offset: 2px;
+}
+
+#publications > .publication-item {
+    border-top: 1px solid #edf0f3;
+}
+
+@media (max-width: 1199.98px) {
+    .publication-topics {
+        display: grid;
+        align-items: stretch;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .publication-topics .publication-topic {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: .5rem;
+    }
+}
+
+/* Use the same paper artwork as a faint backdrop on narrow screens. */
+@media (max-width: 767.98px) {
+    .publication-item {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .publication-item .publication-cover {
+        position: absolute;
+        inset: 0;
+        opacity: .1;
+    }
+
+    .publication-cover img {
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 639.98px) {
+    .publication-topics {
+        grid-template-columns: repeat(2, 1fr);
+        gap: .4rem;
+        padding: .75rem;
+    }
+
+    .publication-topics .publication-topic {
+        font-size: .8rem;
+        min-height: 2.5rem;
+    }
+
+    .publication-views {
+        justify-content: space-around;
+        gap: .5rem;
+        padding: 0 .75rem;
+        font-size: .875rem;
+    }
+}
+
+@media (max-width: 374.98px) {
+    .publication-views span {
+        display: none;
+    }
+}

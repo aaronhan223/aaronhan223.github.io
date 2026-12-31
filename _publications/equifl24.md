@@ -2,6 +2,7 @@
 title: "Achieving Fairness Across Local and Global Models in Federated Learning"
 date: 2024-06-01
 id: equifl24
+topics: [trustworthy, foundations]
 authors:
   - "Disha Makhija"
   - "Xing Han"

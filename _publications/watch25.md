@@ -4,6 +4,7 @@ date: 2025-07-01
 id: watch25
 selected: true
 cover: /images/paper_images/WATCH-logo.png
+topics: [trustworthy]
 authors:
   - "Drew Prinster#"
   - "Xing Han#"

@@ -2,6 +2,7 @@
 title: "Split Localized Conformal Prediction"
 date: 2021-07-01
 id: conformal
+topics: [trustworthy]
 authors:
   - "Xing Han"
   - "Ziyang Tang"

@@ -1,0 +1,3 @@
+{% for key in include.topics %}
+<a class="publication-topic" data-view="{{ key }}" href="{{ include.base }}?pubs={{ key }}#publications">{{ site.data.publication_topics[key] | escape }}</a>
+{% endfor %}

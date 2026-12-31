@@ -2,6 +2,7 @@
 title: "EvoMed-Agent: Self-Evolving Reasoners for Multimodal Clinical Sequences via Active Counterfactual Verification"
 date: 2026-06-01
 id: evomed26
+topics: [agents, healthcare]
 authors:
   - "Xing Han"
   - "Yuxin Wang"

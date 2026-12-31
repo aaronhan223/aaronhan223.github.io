@@ -2,6 +2,7 @@
 title: "SSL-DA: Semi- and Self-Supervised Learning with Dual Attention for Echocardiogram Segmentation"
 date: 2025-03-01
 id: ssl_da25
+topics: [healthcare]
 authors:
   - "Lin Lv"
   - "Xing Han"

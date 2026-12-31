@@ -1,0 +1,21 @@
+{% assign selected = site.publications | where: "selected", true %}
+<nav class="publication-filters" aria-label="Filter publications" data-default-view="{{ include.default_view }}" hidden>
+    <div class="publication-views">
+        <a href="?pubs=selected#publications" data-view="selected">Selected Publications <span>({{ selected.size }})</span></a>
+        <a href="?pubs=all#publications" data-view="all">All Publications <span>({{ site.publications.size }})</span></a>
+    </div>
+    <div class="publication-topics" role="group" aria-label="Browse all publications by topic">
+        {% for topic in site.data.publication_topics %}
+        {% assign key = topic[0] %}
+        {% assign matches = site.publications | where_exp: "paper", "paper.topics contains key" %}
+        {% if matches.size > 0 %}
+        <a class="publication-topic" data-view="{{ key }}" href="?pubs={{ key }}#publications">{{ topic[1] | escape }} <span>{{ matches.size }}</span></a>
+        {% endif %}
+        {% endfor %}
+    </div>
+    <span class="sr-only" role="status"></span>
+</nav>
+<noscript>
+    <h2 class="h6 p-3 mb-0">{% if include.default_view == 'selected' %}Selected Publications{% else %}All Publications{% endif %}</h2>
+</noscript>
+<script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>

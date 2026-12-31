@@ -4,6 +4,7 @@ date: 2024-12-01
 id: fusemoe24
 selected: true
 cover: /images/paper_images/FuseMoE-logo.png
+topics: [multimodal, healthcare]
 authors:
   - "Xing Han"
   - "Huy Nguyen"

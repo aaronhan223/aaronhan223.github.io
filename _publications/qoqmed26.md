@@ -4,6 +4,7 @@ date: 2026-01-01
 id: qoqmed26
 selected: true
 cover: /images/paper_images/QoQ-logo.png
+topics: [multimodal, agents, healthcare]
 authors:
   - "David Dai"
   - "Jeannie She"

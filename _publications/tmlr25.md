@@ -2,6 +2,7 @@
 title: "Between Linear and Sinusoidal: Rethinking the Time Encoder in Dynamic Graph Learning"
 date: 2025-04-01
 id: tmlr25
+topics: [sequences]
 authors:
   - "Hsing-Huan Chung"
   - "Shravan Chaudhari"

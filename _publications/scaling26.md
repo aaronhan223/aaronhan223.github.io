@@ -4,6 +4,7 @@ date: 2026-05-01
 id: scaling26
 selected: true
 cover: /images/paper_images/scaling-law-logo.png
+topics: [foundations]
 authors:
   - "Xing Han"
   - "Ziyin Liu"

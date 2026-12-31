@@ -4,6 +4,7 @@ date: 2026-05-01
 id: flame26
 selected: true
 cover: /images/paper_images/FLAME-logo.png
+topics: [multimodal, healthcare]
 authors:
   - "Xing Han"
   - "Shravan Chaudhari"

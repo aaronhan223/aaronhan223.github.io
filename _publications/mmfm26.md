@@ -4,6 +4,7 @@ date: 2026-04-01
 id: mmfm26
 selected: true
 cover: /images/paper_images/MERGE-logo.png
+topics: [multimodal, healthcare]
 authors:
   - "Xing Han"
   - "Hsing-Huan Chung"

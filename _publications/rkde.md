@@ -4,6 +4,7 @@ date: 2023-12-01
 id: rkde
 selected: true
 cover: /images/paper_images/RKDE-logo.png
+topics: [trustworthy, foundations]
 authors:
   - "Xing Han"
   - "Tongzheng Ren"

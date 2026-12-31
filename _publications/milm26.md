@@ -4,6 +4,7 @@ date: 2027-01-01
 id: milm26
 selected: true
 cover: /images/paper_images/milm-logo.png
+topics: [multimodal, sequences, healthcare]
 authors:
   - "Hsing-Huan Chung"
   - "Shijun Li"

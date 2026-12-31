@@ -4,6 +4,7 @@ date: 2020-12-01
 id: neurips2020
 selected: true
 cover: /images/paper_images/monotonic_nn.png
+topics: [trustworthy, foundations]
 authors:
   - "Xingchao Liu"
   - "Xing Han"

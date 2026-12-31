@@ -2,6 +2,7 @@
 title: "Dynamic Combination of Heterogeneous Models for Hierarchical Time Series"
 date: 2022-11-01
 id: dychem
+topics: [sequences]
 authors:
   - "Xing Han"
   - "Jing Hu"

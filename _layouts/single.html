@@ -59,6 +59,10 @@ layout: default
         {% if site.data.ui-text[site.locale].meta_label %}
           <h4 class="page__meta-title">{{ site.data.ui-text[site.locale].meta_label }}</h4>
         {% endif %}
+        {% if page.collection == 'publications' %}
+          {% assign archive_url = '/publications/' | relative_url %}
+          <div class="publication-meta">{% include widgets/publication_topics.html topics=page.topics base=archive_url %}</div>
+        {% endif %}
         {% include page__taxonomy.html %}
       </footer>
 

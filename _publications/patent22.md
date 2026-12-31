@@ -2,6 +2,7 @@
 title: "Machine-learning based generation of text style variations for digital content items"
 date: 2022-08-04
 id: patent22
+topics: [sequences]
 authors:
   - "Jessica Lundin"
   - "Owen Winne Schoppe"

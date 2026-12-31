@@ -9,23 +9,28 @@ body_attr: >-
 
 {% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
 
-<div class="row">
-    <div class="col-12 col-lg-10">
-        {% for year in pubs_by_year %}
-        <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }}</h2>
-        {% for item in year.items %}
-        <div class="my-3 bg-white shadow-sm rounded-xl">
-            {% include widgets/publication_item.html item=item hide_bottom_border=false first=false last=false %}
-        </div>
-        {% endfor %}
-        {% endfor %}
+<section id="publications" aria-label="Publications">
+    <div class="bg-white shadow-sm rounded-xl">
+        {% include widgets/publication_filters.html default_view="all" %}
     </div>
-
-    <div class="col-2 d-none d-lg-block">
-        <div id="navbar-year" class="nav nav-pills flex-column sticky-top" style="top: 80px">
+    <div class="row">
+        <div class="col-12 col-lg-10">
             {% for year in pubs_by_year %}
-            <a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>
+            <section class="publication-year" id="year-{{ year.name }}">
+                <h2 class="pt-4">{{ year.name }}</h2>
+                {% for item in year.items %}
+                    {% include widgets/publication_item.html item=item %}
+                {% endfor %}
+            </section>
             {% endfor %}
         </div>
+
+        <div class="col-2 d-none d-lg-block">
+            <nav id="navbar-year" aria-label="Publication years" class="nav nav-pills flex-column sticky-top mt-4" style="top: 80px">
+                {% for year in pubs_by_year %}
+                <a class="nav-link" href="#year-{{ year.name }}">{{ year.name }}</a>
+                {% endfor %}
+            </nav>
+        </div>
     </div>
-</div>
+</section>

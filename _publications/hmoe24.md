@@ -2,6 +2,7 @@
 title: "On Expert Estimation in Hierarchical Mixture of Experts: Beyond Softmax Gating Functions"
 date: 2024-10-01
 id: hmoe24
+topics: [foundations]
 authors:
   - "Huy Nguyen*"
   - "Xing Han*"

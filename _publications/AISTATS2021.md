@@ -4,6 +4,7 @@ date: 2021-04-01
 id: aistats2021
 selected: true
 cover: /images/paper_images/sharq-logo.jpeg
+topics: [sequences]
 authors:
   - "Xing Han"
   - "Sambarta Dasgupta"
