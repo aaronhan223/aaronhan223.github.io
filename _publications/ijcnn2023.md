@@ -8,6 +8,7 @@ authors:
   - "Jing Hu"
   - "Joydeep Ghosh"
 pub: "2023 International Joint Conference on Neural Networks (IJCNN)"
+tldr: "A statistical correction keeps training updates unbiased even when estimates of missing values are inaccurate."
 abstract: "A control-variates correction that turns any imputation model, even a biased one, into unbiased gradient estimates for models learned on data with missing values, with proven improvements in SGD convergence."
 links:
   Conference:

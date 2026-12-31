@@ -9,6 +9,7 @@ authors:
   - "Joydeep Ghosh"
   - "Yejin Kim"
 pub: "Preprint"
+tldr: "EquiFL reduces bias in both the shared model and each participant’s local model."
 abstract: "EquiFL adds a fairness term to each client's local objective together with a coordination mechanism that blocks bias from propagating during aggregation, improving fairness at both the local and global level."
 links:
   Arxiv:

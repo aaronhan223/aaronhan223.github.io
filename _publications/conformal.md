@@ -9,6 +9,7 @@ authors:
   - "Joydeep Ghosh"
   - "Qiang Liu"
 pub: "ICML 2021 DFUQ Workshop"
+tldr: "Prediction intervals adapt to nearby examples while retaining their overall coverage guarantee."
 abstract: "A modified non-conformity score that uses kernel density estimation to locally approximate the conditional distribution, tightening prediction intervals while retaining the simplicity and coverage guarantee of split conformal prediction."
 links:
   Arxiv:

@@ -18,6 +18,7 @@ authors:
   - "Paul Pu Liang"
   - "Suchi Saria"
 pub: "In submission to ICML 2027"
+tldr: "Agents use verified what-if scenarios to decide when to revise an answer."
 abstract: "A trained agent proposes small changes to the evidence in a case and explains how each change could affect the answer. A second agent uses verified examples from memory to reconsider its decisions in clinical reasoning, fact verification, and business analysis."
 links:
   arXiv:

@@ -133,6 +133,18 @@ div.lazy {
     gap: .5rem;
 }
 
+.publication-tldr {
+    font-size: .9rem;
+    line-height: 1.45;
+}
+
+.publication-tldr strong {
+    margin-right: .25rem;
+    color: #075fae;
+    font-size: .78rem;
+    letter-spacing: .035em;
+}
+
 .publication-meta {
     gap: .35rem;
     margin-top: .45rem;

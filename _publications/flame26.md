@@ -12,6 +12,7 @@ authors:
   - "Rama Chellappa"
   - "Suchi Saria"
 pub: "Neural Information Processing Systems (NeurIPS) 2026"
+tldr: "FLAME compresses knowledge from earlier tasks to reduce forgetting as it learns new ones."
 abstract: "A fixed-capacity mixture-of-experts framework with modality-specific routers that pretrains across flexible modality combinations and continually absorbs new tasks by compressing accumulated expert knowledge into low-rank memory subspaces, alleviating catastrophic forgetting."
 links:
   Arxiv:

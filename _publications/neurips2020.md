@@ -12,7 +12,8 @@ authors:
   - "Qiang Liu"
 pub: "34th Conference on Neural Information Processing Systems (NeurIPS 2020)"
 pub_post: >-
-  <span style="display:block;color:#B22222;font-weight:600;">Spotlight presentation (280/9454 ~ 2.96%) · <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Vejou24AAAAJ&amp;citation_for_view=Vejou24AAAAJ:2osOgNQ5qMEC" style="color:inherit" target="_blank" rel="noopener">222 citations</a> (Google Scholar, December 31, 2026)</span>
+  <span style="display:block;color:#B22222;font-weight:600;">Spotlight presentation (280/9454 ~ 2.96%) · <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Vejou24AAAAJ&amp;citation_for_view=Vejou24AAAAJ:2osOgNQ5qMEC" style="color:inherit" target="_blank" rel="noopener">222 citations</a> as of December 2026</span>
+tldr: "The method can prove that increasing a chosen input never lowers a network’s prediction."
 abstract: "Certifies monotonicity of general piecewise-linear networks via mixed-integer linear programming, so monotonicity can be encouraged heuristically during training and then verified exactly afterwards."
 links:
   Arxiv:

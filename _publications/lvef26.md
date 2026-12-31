@@ -16,6 +16,7 @@ authors:
   - "Feng-Rong Sun"
   - "Jianping Xing"
 pub: "Journal of Imaging Informatics in Medicine"
+tldr: "The model estimates the fraction of blood pumped per heartbeat from ultrasound videos."
 abstract: "A contrastive learning framework estimates left ventricular ejection fraction (LVEF) from echocardiogram videos. It learns to recover anatomical features from masked and noisy frames, then fine-tunes the model so that videos with similar LVEF values have similar representations."
 links:
   DOI:

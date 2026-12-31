@@ -12,6 +12,7 @@ authors:
   - "Paul Pu Liang"
   - "Suchi Saria"
 pub: "In submission to ICML 2027"
+tldr: "ADMIT uses physiological limits to simulate patient responses to different treatment plans."
 abstract: "ADMIT uses multimodal patient histories and a diffusion model to simulate how clinical trajectories might change under different treatment plans. It applies physiological constraints at each step and evaluates compliance with those constraints separately from the accuracy of estimated treatment effects."
 links:
   arXiv:

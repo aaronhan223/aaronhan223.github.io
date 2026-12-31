@@ -11,6 +11,7 @@ authors:
   - "Suchi Saria"
   - "Joydeep Ghosh"
 pub: "Transactions on Machine Learning Research (TMLR)"
+tldr: "A simple linear time scale helps graph models learn how far apart events occur."
 abstract: "Shows that the standard sinusoidal time encoder in dynamic graph learning discards information, and that a simple linear encoder lets self-attention learn time spans itself, with consistent gains across benchmarks."
 links:
   Arxiv:

@@ -8,6 +8,7 @@ authors:
   - "Jing Hu"
   - "Joydeep Ghosh"
 pub: "ICDM 2022 Workshop"
+tldr: "DYCHEM learns which forecasting models to combine for each time series."
 abstract: "DYCHEM dynamically combines heterogeneous expert forecasters per series, learns the aggregation hierarchy during training, and produces coherent probabilistic forecasts across it."
 links:
   Arxiv:

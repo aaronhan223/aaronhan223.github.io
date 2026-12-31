@@ -18,6 +18,7 @@ authors:
   - "Feng-rong Sun"
   - "Jianping Xing"
 pub: "Journal of Imaging Informatics in Medicine"
+tldr: "SSL-DA learns to outline the heart’s left ventricle from just a few labeled video frames."
 abstract: "A two-phase framework pairing self-supervised pre-training with temporal masking and semi-supervised segmentation with dual attention, enabling accurate left-ventricle segmentation in echocardiogram video from only sparse annotations."
 links:
   DOI:

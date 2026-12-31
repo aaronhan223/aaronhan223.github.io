@@ -10,6 +10,7 @@ authors:
   - "Sambarta Dasgupta"
   - "Joydeep Ghosh"
 pub: "Proceedings of the 24th International Conference on Artificial Intelligence and Statistics (AISTATS) 2021"
+tldr: "SHARQ keeps forecasts consistent across levels, from individual stores to entire regions."
 abstract: "A nonlinear model trained with quantile regression loss and coherency regularization that produces probabilistic forecasts for hierarchically related time series while keeping them consistent across aggregation levels."
 links:
   Arxiv:

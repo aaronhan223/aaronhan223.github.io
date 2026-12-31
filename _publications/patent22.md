@@ -13,6 +13,7 @@ authors:
   - "David J. Woodward"
   - "Sonke Rohde"
 pub: "US Patent 2022/0245322 A1"
+tldr: "The system automatically rewrites the same text in different styles."
 abstract: "An online system that generates style variations of a reference content item by applying machine-learned style transfer models, so digital content can be re-rendered in different textual styles."
 links:
   Patent:

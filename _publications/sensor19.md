@@ -8,6 +8,7 @@ authors:
   - "Stephen M. Mattingly"
   - "Xing Han"
 pub: "CHI Future of Work Workshop 2019"
+tldr: "Personality estimates from phones and wearables help predict job performance."
 abstract: "Applies machine learning to continuously collected wearable and smartphone sensor data to infer personality traits, and uses them to help predict individual job performance in the workplace."
 links:
   Paper:

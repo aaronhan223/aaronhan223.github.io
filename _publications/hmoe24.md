@@ -10,6 +10,7 @@ authors:
   - "Nhat Ho"
   - "Suchi Saria"
 pub: "In submission to JMLR"
+tldr: "A new routing rule helps expert models learn from fewer examples."
 abstract: "Replaces softmax with a Laplace gating function at both levels of a hierarchical mixture of experts, provably eliminating the harmful parameter interactions that slow expert estimation."
 links:
   Arxiv:

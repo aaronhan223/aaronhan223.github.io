@@ -11,6 +11,7 @@ authors:
   - "Anqi Liu"
   - "Suchi Saria"
 pub: "International Conference on Machine Learning (ICML) 2025"
+tldr: "WATCH distinguishes harmless data shifts from changes that threaten a deployed model’s performance."
 abstract: "Introduces weighted conformal test martingales for anytime-valid post-deployment monitoring, adapting online to benign covariate shift while flagging harmful shifts and diagnosing whether the cause is covariate, concept, or out-of-support."
 links:
   Arxiv:

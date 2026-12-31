@@ -13,6 +13,7 @@ authors:
   - "Joydeep Ghosh"
   - "Nhat Ho"
 pub: "37th Conference on Neural Information Processing Systems (NeurIPS 2023)"
+tldr: "Robust attention helps Transformers give less weight to corrupted inputs."
 abstract: "Reformulates self-attention using robust kernel density estimation, yielding a family of attention mechanisms that down-weight contaminated samples and plug into diverse Transformer architectures."
 links:
   Arxiv:

@@ -14,9 +14,10 @@
             <h3 class="h5 mt-0 mb-1 font-weight-normal">{{ item.title }}</h3>
             <p class="mt-0 mb-0 small">{% include widgets/author_list.html authors=item.authors %}</p>
             <p class="mt-0 mb-0 small">{{item.pub_pre}}<i>{{ item.pub }}</i>{{ item.pub_post }} {{ item.pub_date }} {{ item.pub_last }}</p>
-            {% unless include.compact %}
-            <p class="mt-0 mb-0 small text-muted">{{ item.abstract }}</p>
-            {% endunless %}
+            {% include widgets/publication_tldr.html text=item.tldr %}
+            {% if item.abstract and include.compact != true %}
+            <p class="mt-1 mb-0 small text-muted">{{ item.abstract }}</p>
+            {% endif %}
             <div class="publication-meta">
                 {% if item.links.size > 0 %}
                 <span class="small abstract-links">
