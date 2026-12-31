@@ -2,6 +2,8 @@
 title: "Machine-learning based generation of text style variations for digital content items"
 date: 2022-08-04
 id: patent22
+cover: /images/paper_images/patent22.svg
+cover_alt: "A single message is rewritten in casual, formal and urgent styles."
 topics: [sequences]
 authors:
   - "Jessica Lundin"

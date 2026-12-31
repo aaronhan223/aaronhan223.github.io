@@ -2,6 +2,8 @@
 title: "Split Localized Conformal Prediction"
 date: 2021-07-01
 id: conformal
+cover: /images/paper_images/conformal.png  # arXiv:2206.13092, Fig. 1a
+cover_alt: "Localized prediction intervals widen as the observations become more variable."
 topics: [trustworthy]
 authors:
   - "Xing Han"

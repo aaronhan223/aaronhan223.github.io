@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 380 180">
+  <title>Sensing personality to predict job performance</title>
+  <desc>A phone and watch feed sensor signals into a personality profile, which informs a job performance prediction.</desc>
+  <g stroke="#244763" stroke-width="3.5">
+    <rect x="9" y="13" width="58" height="110" rx="10" fill="#e6f3fc"/>
+    <path d="M10 28h56M10 106h56M31 21h14" stroke-width="2"/>
+    <circle cx="38" cy="114" r="2.6" stroke="none" fill="#244763"/>
+    <path d="m15 64 7-6 5 12 8-24 7 33 7-14 7 1 6-9" stroke="#4281cc" fill="none" stroke-linejoin="round"/>
+    <path d="M65 78l4-30h25l4 30v19l-4 34H69l-4-34Z" fill="#69b5ab"/>
+    <rect x="57" y="66" width="49" height="47" rx="12" fill="#103652"/>
+    <path d="M63 90h8l5-10 7 19 6-13 5 4h6" stroke="#81edd7" stroke-width="3" stroke-linejoin="round" fill="none"/>
+  </g>
+  <g stroke="#7392a8" stroke-width="3.5" stroke-linejoin="round" fill="none">
+    <path d="M115 76h22m-9-8 10 8-10 8M249 76h22m-9-8 10 8-10 8"/>
+  </g>
+  <g fill="none" stroke="#9bb4cc" stroke-width="1.6" transform="translate(194 74)">
+    <path d="M0-52 49-16 31 42H-31L-49-16Z" fill="#f2f7fd"/>
+    <path d="M0-31 29-10 19 25H-19L-29-10ZM0-52V0L49-16M31 42 0 0-31 42M-49-16 0 0"/>
+    <path d="M0-44 25-8 27 36-14 19-41-13Z" fill="#6ca5ed" fill-opacity=".45" stroke="#366db7" stroke-width="3"/>
+    <g fill="#265896" stroke="white"><circle cy="-44" r="4.4"/><circle cx="25" cy="-8" r="4.4"/><circle cx="27" cy="36" r="4.4"/><circle cx="-14" cy="19" r="4.4"/><circle cx="-41" cy="-13" r="4.4"/></g>
+  </g>
+  <g stroke="#244763" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M315 45V31H346V45" fill="none"/>
+    <rect x="287" y="44" width="86" height="68" rx="8" fill="#def4ef"/>
+    <path d="M287 60h86" fill="none"/>
+  </g>
+  <path d="M302 96 318 81 330 89 357 71m-14 0h14v13" fill="none" stroke="#098777" stroke-width="5" stroke-linejoin="round"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" font-weight="bold" font-size="18" fill="#2b475f">
+    <text x="56" y="161">Sensors</text><text x="194" y="161">Personality</text><text x="327" y="161">Performance</text>
+  </g>
+</svg>

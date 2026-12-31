@@ -5,7 +5,7 @@
     <div class="row no-gutters p-3">
         <div class="publication-cover col-md-3 col-xl-2 pr-md-3">
             {%- if item.cover -%}
-            <img src="{{ item.cover | relative_url }}" alt="" loading="lazy" class="w-100 rounded-sm">
+            <img src="{{ item.cover | relative_url }}" alt="{{ item.cover_alt | escape }}" loading="lazy" class="w-100 rounded-sm">
             {%- else -%}
             {%- assign pub_id = item.id | default: item.path | default: item.title | slugify -%}
             <svg class="bubble-visual-hash w-100 rounded-sm d-none d-md-block" aria-hidden="true" data-bubble-visual-hash="{{ pub_id }}" viewBox="0 0 300 200"></svg>

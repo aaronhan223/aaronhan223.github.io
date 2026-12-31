@@ -2,6 +2,8 @@
 title: "A Novel Control-Variates Approach for Performative Gradient-Based Learners with Missing Data"
 date: 2023-06-18
 id: ijcnn2023
+cover: /images/paper_images/ijcnn2023.svg
+cover_alt: "A correction adjusts the gradient estimated from a dataset with missing entries."
 topics: [trustworthy, foundations]
 authors:
   - "Xing Han"

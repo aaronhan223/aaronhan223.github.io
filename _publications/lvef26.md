@@ -3,6 +3,8 @@ title: "Unified Structural Contrastive Learning for LVEF Estimation in Echocardi
 date: 2026-09-28
 id: lvef26
 selected: false
+cover: /images/paper_images/lvef26.svg
+cover_alt: "Schematic echo frames show the left ventricle shrinking from diastole to systole."
 topics: [healthcare]
 authors:
   - "Lin Lv"

@@ -2,6 +2,8 @@
 title: "SSL-DA: Semi- and Self-Supervised Learning with Dual Attention for Echocardiogram Segmentation"
 date: 2025-03-01
 id: ssl_da25
+cover: /images/paper_images/ssl_da25.svg
+cover_alt: "An illustrated ultrasound sequence leads to a blue segmentation mask of the left ventricle."
 topics: [healthcare]
 authors:
   - "Lin Lv"

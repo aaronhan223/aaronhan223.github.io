@@ -2,6 +2,8 @@
 title: "Achieving Fairness Across Local and Global Models in Federated Learning"
 date: 2024-06-01
 id: equifl24
+cover: /images/paper_images/equifl24.png  # arXiv:2406.17102, Fig. 2
+cover_alt: "Four clients share updates with a server and selectively apply the aggregated model."
 topics: [trustworthy, foundations]
 authors:
   - "Disha Makhija"

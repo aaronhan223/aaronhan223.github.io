@@ -2,6 +2,8 @@
 title: "Sensing Personality to Predict Job Performance"
 date: 2019-05-02
 id: sensor19
+cover: /images/paper_images/sensor19.svg
+cover_alt: "Phone and watch signals inform a personality profile used to predict job performance."
 topics: [sequences]
 authors:
   - "Suwen Lin"

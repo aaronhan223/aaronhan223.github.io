@@ -2,6 +2,8 @@
 title: "Model-Agnostic Explanations using Minimal Forcing Subsets"
 date: 2021-07-18
 id: ijcnn2021
+cover: /images/paper_images/ijcnn2021.png  # arXiv:2011.00639v3, Fig. 1a–b
+cover_alt: "The decision boundary shifts after influential training examples are removed."
 topics: [trustworthy]
 authors:
   - "Xing Han"

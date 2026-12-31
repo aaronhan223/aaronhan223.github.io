@@ -2,6 +2,8 @@
 title: "Between Linear and Sinusoidal: Rethinking the Time Encoder in Dynamic Graph Learning"
 date: 2025-04-01
 id: tmlr25
+cover: /images/paper_images/tmlr25.png  # arXiv:2504.08129, Fig. 1
+cover_alt: "A timeline of interactions shows two possible future connections in a dynamic graph."
 topics: [sequences]
 authors:
   - "Hsing-Huan Chung"

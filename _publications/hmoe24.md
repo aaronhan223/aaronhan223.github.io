@@ -2,6 +2,8 @@
 title: "On Expert Estimation in Hierarchical Mixture of Experts: Beyond Softmax Gating Functions"
 date: 2024-10-01
 id: hmoe24
+cover: /images/paper_images/hmoe24.png  # arXiv:2410.02935, Fig. 1b
+cover_alt: "Two levels of gates route time series, text and images to specialized experts."
 topics: [foundations]
 authors:
   - "Huy Nguyen*"

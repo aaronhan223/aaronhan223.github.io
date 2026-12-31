@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 360 198">
+  <title>Correcting a gradient estimate with missing data</title>
+  <desc>Holes in a data matrix lead to an imputed gradient in orange. Adding the blue correction gives the teal update.</desc>
+  <defs>
+    <rect id="entry" width="21" height="21" rx="3"/>
+    <g id="absent">
+      <use href="#entry" fill="#fff6e7" stroke="#d67d2d" stroke-width="1.7" stroke-dasharray="4 2"/>
+      <text x="10.5" y="17" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#b2580c">?</text>
+    </g>
+  </defs>
+  <rect x="4" y="25" width="135" height="110" rx="7" fill="#f3f6fb" stroke="#bccee1" stroke-width="1.6"/>
+  <g transform="translate(11 32)" fill="#87addd">
+    <use href="#entry"/><use href="#entry" x="25" fill="#416bb2"/><use href="#absent" x="50"/><use href="#entry" x="75"/><use href="#entry" x="100" fill="#b7cfe9"/>
+    <use href="#absent" y="25"/><use href="#entry" x="25" y="25"/><use href="#entry" x="50" y="25" fill="#416bb2"/><use href="#entry" x="75" y="25" fill="#b7cfe9"/><use href="#entry" x="100" y="25"/>
+    <use href="#entry" y="50" fill="#416bb2"/><use href="#entry" x="25" y="50" fill="#b7cfe9"/><use href="#entry" x="50" y="50"/><use href="#absent" x="75" y="50"/><use href="#entry" x="100" y="50" fill="#416bb2"/>
+    <use href="#entry" y="75"/><use href="#absent" x="25" y="75"/><use href="#entry" x="50" y="75" fill="#b7cfe9"/><use href="#entry" x="75" y="75"/><use href="#entry" x="100" y="75"/>
+  </g>
+  <path d="M150 80h30m-10-9 10 9-10 9" fill="none" stroke="#627d97" stroke-width="3.5" stroke-linejoin="round"/>
+  <g stroke="#dce4ed" fill="none" stroke-width="1.6">
+    <path d="M200 15v126h151M200 41h149M200 74h149M200 107h149M236 16v125M273 16v125M310 16v125M347 16v125"/>
+  </g>
+  <path d="m208 132 117-31" stroke="#df8125" stroke-width="5"/>
+  <path d="m337 98-18-4 4 15Z" fill="#df8125"/>
+  <path d="M337 98 298 37" stroke="#3d67ba" stroke-width="4" stroke-dasharray="7 5"/>
+  <path d="m291 26 2 18 13-8Z" fill="#3d67ba"/>
+  <path d="m208 132 74-94" stroke="#008674" stroke-width="6"/>
+  <path d="m291 26-21 10 15 12Z" fill="#008674"/>
+  <circle cx="208" cy="132" r="6.5" fill="#223f5b"/>
+  <g font-family="Arial, sans-serif" font-weight="bold" font-size="18" text-anchor="middle" fill="#294861">
+    <text x="72" y="175">Missing data</text><text x="268" y="175">Gradient update</text>
+  </g>
+</svg>

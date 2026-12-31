@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 360 198">
+  <title>Text style variations</title>
+  <desc>A single message branches into casual, formal and urgent versions.</desc>
+  <g fill="none" stroke="#516a83" stroke-width="3" stroke-linejoin="round">
+    <path d="M110 99H176 M137 99V46Q137 33 150 33H176 M137 99V152Q137 165 150 165H176"/>
+    <path d="m166 26 10 7-10 7m0 52 10 7-10 7m0 52 10 7-10 7"/>
+  </g>
+  <rect x="5" y="64" width="104" height="70" rx="10" fill="#f3f6fa" stroke="#94a9c1" stroke-width="2"/>
+  <rect x="186" y="8" width="170" height="50" rx="9" fill="#def5ec" stroke="#61b89c" stroke-width="2"/>
+  <rect x="186" y="74" width="170" height="50" rx="9" fill="#e5edff" stroke="#80a6e1" stroke-width="2"/>
+  <rect x="186" y="140" width="170" height="50" rx="9" fill="#fff0e1" stroke="#efa568" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" font-size="21">
+    <text x="57" y="106" fill="#293e53" font-size="24">Try it.</text>
+    <text x="271" y="40" fill="#0d6a57">Give it a go!</text>
+    <text x="271" y="106" fill="#2956a2">Please try it.</text>
+    <text x="271" y="172" fill="#a34c18">Try it now!</text>
+  </g>
+</svg>
