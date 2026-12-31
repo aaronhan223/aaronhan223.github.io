@@ -14,7 +14,7 @@ authors:
 pub: "Neural Information Processing Systems (NeurIPS) 2024"
 pub_post: >-
   <span style="display:block;color:#B22222;font-weight:600;"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Vejou24AAAAJ&amp;citation_for_view=Vejou24AAAAJ:7PzlFSSx8tAC" style="color:inherit" target="_blank" rel="noopener">216 citations</a> as of December 2026</span>
-tldr: "FuseMoE combines data streams even when some are missing or arrive at different times."
+tldr: "A Laplace-gated MoE that fuses any mix of missing or irregularly sampled modalities, with a convergence guarantee"
 abstract: "A mixture-of-experts Transformer whose Laplace gating fuses an arbitrary and variable number of asynchronous modalities while handling missing data and irregular sampling, backed by a convergence-rate guarantee."
 links:
   Arxiv:
