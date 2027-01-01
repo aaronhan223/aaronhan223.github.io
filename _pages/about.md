@@ -12,17 +12,7 @@ About Me
 
 Research Interests
 ======
-I build multimodal foundation models and agents that acquire the core competencies of human experts: integrating heterogeneous evidence as it unfolds over time, reasoning about "what-if" trajectories, and staying reliable as the situation evolves. My work bridges core machine learning methodology with high-stakes applications such as medicine.
-
- - **Multimodal foundation models**: multimodal fusion, cross-modal interactions, clinical foundation models.
-
- - **Counterfactual reasoning & simulation**: counterfactual simulation, physiology-constrained generative models.
-
- - **Trustworthy & enduring deployment**: uncertainty quantification, sequential monitoring, continual learning.
-
- - **Foundations of machine learning**: neural scaling laws, time-series sequence models, interpretability.
-
-<span style="color:#B22222;font-weight:700;">I am on 2026 - 2027 job market, would love to connect to discuss about futures!</span><br/><span style="color:#B22222;font-size:0.88em;">No visa sponsorship is required for my academic or industry employment in the United States.</span>
+{{ site.data.profile.short_bio }}
 
 Recent News
 ======

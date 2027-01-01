@@ -21,19 +21,14 @@ bio_intro: >-
   I've also worked with Professors [Nhat Ho](https://nhatptnk8912.github.io/) and [Qiang Liu](https://www.cs.utexas.edu/~lqiang/) on interesting research problems.
   I received my bachelor’s degree in electronics and electrical engineering from [<span class="no-break"><img class="bio-logo" src="/images/logos/uoe-logo.png" alt=""/> The University</span> of Edinburgh](https://www.ed.ac.uk/).
 
-short_bio: >-
-  I design multimodal foundation models and agents capable of human-expert reasoning in high-stakes environments. My research bridges core machine learning with real-world deployment such as healthcare. My vision is to build trustworthy, self-improving AI systems that seamlessly integrate into workflows to improve outcomes, topics include:
+short_bio: |-
+  My research vision is to build AI that **learns to integrate information from complex, heterogeneous data and knows when to question its own conclusions**. I aim to improve human well-being by translating advances in AI into practical tools for high-stakes fields such as medicine.
 
-  - **Multimodal Foundation Models**: multimodal fusion, cross-modal interactions, medical foundation models.
+  - **Learning from heterogeneous evidence.** What can an image, a note, and a series of measurements reveal together that none can reveal alone?
+  - **Building knowledge over time.** How can a model use what it learns on a new task to correct a mistake it made on an earlier one?
+  - **Testing the limits of knowledge.** Which conclusions still hold in a new setting, and which would change if we had acted differently?
 
-  - **Self-Evolving Agentic System**: self-play methods, memory and knowledge evolution, counterfactual simulation.
-
-  - **Trustworthy & Enduring Deployment**: uncertainty quantification, sequential monitoring, interpretability.
-
-  - **Foundations of Machine Learning**: time-series sequence models, ensemble models, neural scaling laws.
-
-
-  <span style="color:#B22222;font-weight:700;">I am on 2026 - 2027 job market, would love to connect to discuss about futures!</span><br/><span style="color:#B22222;font-size:0.88em;">No visa sponsorship is required for my academic or industry employment in the United States.</span>
+  <span style="color:#B22222;font-weight:700;">I am on the 2026–2027 academic job market and would love to connect about future opportunities!</span>
 
 portrait_url: /images/IMG_6514.PNG
 
