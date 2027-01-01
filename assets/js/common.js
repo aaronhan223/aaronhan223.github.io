@@ -39,4 +39,20 @@ $(function () {
     $(".lazy").on("load", function () {
         $grid.masonry('layout');
     });
-})
+});
+
+// Trace each example into its two publication topics once, as it comes into view.
+(() => {
+    const themes = document.querySelectorAll('.research-theme');
+    if (!themes.length || !('IntersectionObserver' in window) ||
+        matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const observer = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+            if (entry.intersectionRatio < 0.5) continue;
+            entry.target.classList.add('in-view');
+            observer.unobserve(entry.target);
+        }
+    }, { threshold: 0.5 });
+    themes.forEach(theme => observer.observe(theme));
+})();

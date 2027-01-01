@@ -12,7 +12,8 @@ About Me
 
 Research Interests
 ======
-{{ site.data.profile.short_bio }}
+{% assign publication_base = '/publications/' | relative_url %}
+{% include widgets/research_overview.html base=publication_base %}
 
 Recent News
 ======

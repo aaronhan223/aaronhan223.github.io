@@ -111,7 +111,8 @@
     filters.hidden = false;
     showView();
     window.addEventListener('popstate', showView);
-    section.addEventListener('click', event => {
+
+    function selectView(event) {
         const link = event.target.closest('a[data-view]');
         if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
 
@@ -122,5 +123,8 @@
             active.focus({ preventScroll: true });
             section.scrollIntoView();
         }
-    });
+    }
+
+    section.addEventListener('click', selectView);
+    document.querySelector('.research-overview')?.addEventListener('click', selectView);
 })();

@@ -1,0 +1,23 @@
+<div class="research-questions">
+{{ site.data.profile.short_bio | markdownify }}
+</div>
+
+<figure class="research-overview">
+    <figcaption>Learning from heterogeneous, interacting, multimodal data streams</figcaption>
+    {% for theme in site.data.profile.research_themes %}
+    <div class="research-theme">
+        <h3><span>{{ forloop.index }}.</span> {{ theme.title | escape }}</h3>
+        {% include widgets/ehr_chart.html chart=theme.chart %}
+        <p>{{ theme.caption | escape }}</p>
+        <div class="research-topics">
+            <svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 320 24">
+                <path pathLength="1" d="M160 0V5 Q160 11 154 11 H86 Q80 11 80 17 V24"/>
+                <path pathLength="1" d="M160 0V5 Q160 11 166 11 H234 Q240 11 240 17 V24"/>
+            </svg>
+            {% include widgets/publication_topics.html topics=theme.topics base=include.base %}
+        </div>
+    </div>
+    {% endfor %}
+</figure>
+
+<p style="color:#B22222;font-weight:700;">{{ site.data.profile.job_market | escape }}</p>

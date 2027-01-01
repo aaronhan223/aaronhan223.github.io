@@ -24,11 +24,25 @@ bio_intro: >-
 short_bio: |-
   My research vision is to build AI that **learns to integrate information from complex, heterogeneous data and knows when to question its own conclusions**. I aim to improve human well-being by translating advances in AI into practical tools for high-stakes fields such as medicine.
 
-  - **Learning from heterogeneous evidence.** What can an image, a note, and a series of measurements reveal together that none can reveal alone?
-  - **Building knowledge over time.** How can a model use what it learns on a new task to correct a mistake it made on an earlier one?
-  - **Testing the limits of knowledge.** Which conclusions still hold in a new setting, and which would change if we had acted differently?
+  1. **Learning from diverse evidence.** What can an image, a note, and a series of measurements reveal together that none can reveal alone?
+  2. **Building knowledge over time.** How can a model use what it learns on a new task to correct a mistake it made on an earlier one?
+  3. **Testing the limits of knowledge.** Which conclusions still hold in a new setting, and which would change if we had acted differently?
 
-  <span style="color:#B22222;font-weight:700;">I am on the 2026–2027 academic job market and would love to connect about future opportunities!</span>
+job_market: "I am on the 2026–2027 academic job market and would love to connect about future opportunities!"
+
+research_themes:
+  - title: Multimodal learning
+    chart: evidence
+    caption: What does the timing of lab tests add to the note, X‑ray, and pulse trend?
+    topics: [multimodal, healthcare]
+  - title: Reasoning across cases
+    chart: cases
+    caption: Can an agent replay past cases to see how different decisions might change outcomes?
+    topics: [agents, sequences]
+  - title: Testing generalization
+    chart: settings
+    caption: Can a model spot a rare disease when patient populations and hospital policies change?
+    topics: [trustworthy, foundations]
 
 portrait_url: /images/IMG_6514.PNG
 

@@ -1,0 +1,84 @@
+{% case include.chart %}
+{% when 'evidence' %}
+<svg class="ehr-chart" viewBox="0 0 340 194" role="img" aria-label="Case A. A chest X-ray, a note about breathlessness, a pulse trend, and lab tests at 8, 12, 14, 15 and 16 hours.">
+    <!-- Chest Xray PA 3-8-2010 by Stillwaterising, CC0. https://commons.wikimedia.org/wiki/File:Chest_Xray_PA_3-8-2010.png -->
+    <image x="12" y="12" width="104" height="84" href="{{ '/images/research/chest-xray.webp' | relative_url }}"/>
+    <text class="ehr-label" x="130" y="29">CASE A · 08:00 NOTE</text>
+    <text x="130" y="55">“Short of breath</text>
+    <text x="130" y="76">since last night.”</text>
+    <path class="ehr-rule" d="M12 105H328"/>
+    <text x="12" y="131">Pulse</text>
+    <path d="M78 128 L90 126 101 130 115 122 129 124 146 120 157 125 172 123 185 118 198 120 211 121 222 116 236 118 247 113 261 119 273 115 284 120 299 113 312 115 320 111" stroke="#186a98" fill="none" stroke-width="2.6"/>
+    <text x="12" y="159">Labs</text>
+    <path class="ehr-rule" d="M80 154H320"/>
+    <g class="ehr-draws">
+        <circle cx="80" cy="154" r="5"/><circle cx="200" cy="154" r="5"/>
+        <g class="ehr-hourly"><circle cx="260" cy="154" r="5"/><circle cx="290" cy="154" r="5"/><circle cx="320" cy="154" r="5"/></g>
+    </g>
+    <g class="ehr-time" text-anchor="middle">
+        <text x="80" y="181">08:00</text><text x="200" y="181">12:00</text><text x="316" y="181">16:00</text>
+    </g>
+</svg>
+{% when 'cases' %}
+<svg class="ehr-chart" viewBox="0 0 340 194" role="img" aria-label="In case A, a late referral was followed by a late diagnosis. The agent asks whether an immediate referral might have led to an earlier diagnosis.">
+    <g stroke="#317092" stroke-width="2" fill="none" stroke-linejoin="round">
+        <path d="M15 63H42L52 73V107H15Z" fill="white"/>
+        <path d="M42 63V73H52M22 74H35M22 81H43M21 94H26L30 89 35 99 39 94H46"/>
+    </g>
+    <text x="33" y="130" text-anchor="middle" font-weight="700">Case A</text>
+    <g fill="none" stroke="#297599" stroke-width="2.5">
+        <path d="M52 85H62C76 85 66 58 85 58M173 58H196M190 52L196 58 190 64"/>
+        <g class="ehr-alternative" stroke="#ad5415">
+            <path stroke-dasharray="5 4" d="M62 85C76 85 66 155 85 155M173 155H196"/>
+            <path d="M190 149L196 155 190 161"/>
+        </g>
+    </g>
+    <circle cx="62" cy="85" r="4" fill="#297599"/>
+    <text class="ehr-label" x="91" y="36">OBSERVED</text>
+    <text x="91" y="63">Refer later</text>
+    <text x="205" y="63">Late diagnosis</text>
+    <text class="ehr-label" x="91" y="133" style="fill:#994711">WHAT IF?</text>
+    <text x="91" y="160">Refer now</text>
+    <text x="205" y="160">Earlier diagnosis?</text>
+</svg>
+{% when 'settings' %}
+<svg class="ehr-chart" viewBox="0 0 340 194" role="img" aria-label="A rare disease appears among mostly older adults at a referral center and mostly younger adults at a new community hospital. Can the model recognize it in both populations?">
+    <defs>
+        <g id="patient-column">
+            {% for row in (0..4) %}<circle cy="{{ row | times: 17 }}" r="5.2"/>{% endfor %}
+        </g>
+        <g id="patient-majority">
+            {% for column in (0..5) %}<use href="#patient-column" x="{{ column | times: 16 }}"/>{% endfor %}
+        </g>
+        <path id="rare-case" d="M0 -8L8 0 0 8 -8 0Z" fill="#c35b15" paint-order="stroke"/>
+    </defs>
+    <g text-anchor="middle">
+        <text class="ehr-label" x="80" y="25">TRAINING SITE</text>
+        <text x="80" y="47">Referral center</text>
+        <text class="ehr-label" x="260" y="25">NEW SITE</text>
+        <text x="260" y="47">Community hospital</text>
+    </g>
+    <g transform="translate(24 68)">
+        <use href="#patient-majority" class="ehr-older"/>
+        <use href="#patient-column" class="ehr-younger" x="96"/>
+        <use href="#patient-column" class="ehr-younger" x="112"/>
+        <use href="#rare-case" class="ehr-rare" x="48" y="17"/>
+    </g>
+    <path d="M156 102H184M177 95L184 102 177 109" fill="none" stroke="#52768b" stroke-width="2.5"/>
+    <g transform="translate(204 68)">
+        <use href="#patient-column" class="ehr-older"/>
+        <use href="#patient-column" class="ehr-older" x="16"/>
+        <use href="#patient-majority" class="ehr-younger" x="32"/>
+        <use href="#rare-case" class="ehr-rare" x="80" y="51" style="--lag: .5s"/>
+    </g>
+    <path class="ehr-rule" d="M12 152H328"/>
+    <g font-size="14">
+        <circle class="ehr-older" cx="18" cy="173" r="5.2"/>
+        <text x="29" y="178">Older adults</text>
+        <circle class="ehr-younger" cx="121" cy="173" r="5.2"/>
+        <text x="132" y="178">Younger adults</text>
+        <use href="#rare-case" x="245" y="173"/>
+        <text x="256" y="178">Rare case</text>
+    </g>
+</svg>
+{% endcase %}
