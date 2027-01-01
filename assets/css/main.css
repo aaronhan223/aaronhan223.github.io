@@ -75,12 +75,6 @@ h1, h2, h3, h4, h5, h6,
     text-align: left;
 }
 
-.research-overview figcaption {
-    grid-column: 1 / -1;
-    font-weight: 700;
-    text-wrap: balance;
-}
-
 .research-theme {
     display: flex;
     flex-direction: column;
