@@ -13,10 +13,15 @@ twitter: "xinghan0"
 linkedin: "xing-han-628653b6"
 
 short_bio_text_justify: false
+bio_intro: >-
+  I am currently a Postdoctoral Fellow in the Department of Computer Science at <span class="no-break"><img class="bio-logo bio-logo-jhu" src="/images/logos/jhu-logo.jpeg" alt=""/> Johns Hopkins</span> University, working with [Professor Suchi Saria](https://suchisaria.jhu.edu/){: .no-break}.
+  Previously, I was a visiting researcher at <span class="no-break"><img class="bio-logo bio-logo-mit" src="/images/logos/mit-logo.svg" alt=""/> MIT</span>, working with [Professor Paul Liang](https://pliang279.github.io/){: .no-break}.
+  I earned my Ph.D. from the <span class="no-break"><img class="bio-logo" src="/images/logos/UT-Austin-logo.svg" alt=""/> University of Texas</span> at Austin, where I was associated with [IDEAL](https://www.ideal.ece.utexas.edu/index.html), [WNCG](https://www.wncg.org/) and [IFML](https://www.ifml.institute/).
+  I was advised by [Professor Joydeep Ghosh](https://www.ideal.ece.utexas.edu/~ghosh/).
+  I've also worked with Professors [Nhat Ho](https://nhatptnk8912.github.io/) and [Qiang Liu](https://www.cs.utexas.edu/~lqiang/) on interesting research problems.
+  I received my bachelor’s degree in electronics and electrical engineering from [<span class="no-break"><img class="bio-logo" src="/images/logos/uoe-logo.png" alt=""/> The University</span> of Edinburgh](https://www.ed.ac.uk/).
+
 short_bio: >-
-  I am currently a Postdoctoral Fellow at Department of Computer Science of Johns Hopkins University, working with [Prof. Suchi Saria](https://suchisaria.jhu.edu/). I graduated with Ph.D. at University of Texas at Austin, where I was associated with [IDEAL](https://www.ideal.ece.utexas.edu/index.html), [WNCG](https://www.wncg.org/) and [IFML](https://www.ifml.institute/). I was advised by [Prof. Joydeep Ghosh](https://www.ideal.ece.utexas.edu/~ghosh/). I've also worked with Profs. [Paul Liang](https://pliang279.github.io/), [Nhat Ho](https://nhatptnk8912.github.io/) and [Qiang Liu](https://www.cs.utexas.edu/~lqiang/) on interesting research problems. I got my Bachelor's degree in electronics and electrical engineering from [The University of Edinburgh](https://www.ed.ac.uk/).
-
-
   I design multimodal foundation models and agents capable of human-expert reasoning in high-stakes environments. My research bridges core machine learning with real-world deployment such as healthcare. My vision is to build trustworthy, self-improving AI systems that seamlessly integrate into workflows to improve outcomes, topics include:
 
   - **Multimodal Foundation Models**: multimodal fusion, cross-modal interactions, medical foundation models.

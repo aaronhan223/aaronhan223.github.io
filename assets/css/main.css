@@ -42,6 +42,24 @@ h1, h2, h3, h4, h5, h6,
     font-weight: 400;
 }
 
+.bio-logo {
+    width: 1.3em;
+    height: 1.3em;
+    vertical-align: -.29em;
+}
+
+/* The Hopkins shield has extra white space inside the image. */
+.bio-logo-jhu {
+    clip-path: inset(15%);
+    transform: scale(1.55);
+}
+
+.bio-logo-mit {
+    width: 1.89em;
+    height: 1em;
+    vertical-align: -.14em;
+}
+
 .navbar {
     opacity: 0.95;
 }
